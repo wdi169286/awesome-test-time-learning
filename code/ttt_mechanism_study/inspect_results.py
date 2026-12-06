@@ -1,4 +1,4 @@
-"""Small descriptive development report. No development scores enter the article."""
+"""Summarize development-cohort predictions."""
 import gzip,json
 from pathlib import Path
 import numpy as np

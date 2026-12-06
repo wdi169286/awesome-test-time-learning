@@ -1,4 +1,4 @@
-"""Auditable E4-context and fixed-controller E5A implementation."""
+"""E4 contextual reuse and fixed-controller E5A producer transfer."""
 
 import os
 

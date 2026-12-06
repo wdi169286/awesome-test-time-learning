@@ -1,8 +1,7 @@
 """Natural-image cache applicability with matched budgets and disjoint probes.
 
-CIFAR-10.1 is an independent collection, not an adversarially strong domain shift.
-The observed router uses unlabeled source-development features only. True domain
-identity is available solely to an explicitly extra-information oracle reference.
+CIFAR-10.1 supplies an independent collection. The observed router uses unlabeled
+source-development features. An oracle reference receives collection identity.
 """
 from pathlib import Path
 import argparse,copy,json,math,operator,time,urllib.request
@@ -49,8 +48,7 @@ def feature_bank(out,gpu,pilot):
         if not path.exists():urllib.request.urlretrieve('https://raw.githubusercontent.com/modestyachts/CIFAR-10.1/master/datasets/'+path.name,path)
         arrays.append(np.load(path,allow_pickle=False))
     datasets=[(cifar.data,np.array(cifar.targets)),tuple(arrays)]
-    # Remove every image used by the earlier CIFAR mechanism transfers. Selection
-    # is independent of correctness and does not remove CIFAR-10.1 identities.
+    # Exclude reserved CIFAR-10 identities before sampling the current cohorts.
     previous=set()
     for extension in ['v1','v2','v3']:
         root=OLD/f'extensions_20261129_{extension}/results'

@@ -15,12 +15,10 @@ at prediction time. The catalog links the original benchmark references.
 | Memory-dependent actions | RoboMME, RMBench | Historical cue availability, observation/action memory, episode starts and strict completion |
 | Adaptation and control | LIBERO, SimplerEnv | Task suite/subset, embodiment, source demonstrations, environment changes and branch-specific rollouts |
 
-The released visual intervention uses 500 eligible Oxford-IIIT Pet test
-identities after a disjoint development cohort, with trimaps used to construct
-interventions rather than as model inputs. VSR in the E5A protocol uses a custom
-predicate-family split inside a pinned random split; it is not the official
-zero-shot benchmark. The two-task robot study is a subset of RoboMME and must
-not be presented as an all-task benchmark result.
+The visual intervention uses 500 eligible Oxford-IIIT Pet test identities
+after a disjoint development cohort. Trimaps define foreground interventions.
+E5A uses a custom predicate-family split inside VSR's pinned random split.
+The robot study evaluates two RoboMME tasks.
 
 [Browse benchmark references](catalog.md#benchmarks) or consult the frozen
 [protocols](../experiments/protocols/) and [cohort bindings](../experiments/cohorts/).

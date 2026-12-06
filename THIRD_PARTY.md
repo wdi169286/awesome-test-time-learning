@@ -1,8 +1,8 @@
 # Third-party research and assets
 
 Original collection text, orchestration scripts and author-written experiment
-code are provided under the root MIT license. That license does not relicense
-third-party papers, software, pretrained models, benchmark images or annotations.
+code are provided under the root MIT license. Third-party papers, software,
+pretrained models, benchmark images and annotations retain their original terms.
 
 | Resource | Acquisition / identity | Terms |
 | --- | --- | --- |
@@ -13,8 +13,6 @@ third-party papers, software, pretrained models, benchmark images or annotations
 | Image and language benchmarks | Original publisher links in the catalog and experiment bindings | Follow each dataset's use and redistribution terms. |
 | Published measurements | Source URL, locator, metric, reference and caveat in the extraction records | Attribution remains with the original authors. |
 
-This repository distributes author-run numerical observations and identity-only
-bindings for verification. It contains no third-party paper PDFs, pretrained
-weights or dataset image archives. Dataset content is acquired separately.
-Historical source and environment records retain original filesystem labels for
-provenance; portable launchers resolve new asset locations explicitly.
+The release contains author-run numerical observations and identity bindings.
+Official publishers distribute the source papers, datasets and pretrained
+weights. The run guide describes asset acquisition and path configuration.

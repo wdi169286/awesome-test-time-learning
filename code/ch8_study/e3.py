@@ -1,9 +1,8 @@
-"""Domain change x explicitly signaled label-codebook change x state management.
+"""Cross collection shifts, signaled output-codebook changes and state management.
 
-The codebook maps semantic classes into output IDs. EVERY method sees the current
-codebook. Unfiltered historical outputs are intentionally stale; selective reuse
-rebinds semantic memory to the new codebook. Thus an unobserved task switch is
-never used to manufacture a memory failure.
+Every method receives the current semantic-class to output-ID mapping.
+Retention preserves stored output IDs. Selective reuse rebinds semantic memory
+to the current codebook.
 """
 from pathlib import Path
 import copy,math

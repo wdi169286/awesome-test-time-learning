@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "binding": {
+    "operation": "audit_data",
+    "protocol_sha256": "fbe337f4569c2f4548bc6244a56a2cc5424fa16dc97b210a2d7efb86f6565691",
+    "source_sha256": "5d398a72a0f6098c0c90f2a2b33ed6fa2e38ea27588321a2063ac194497cc5f6",
+    "source_files": {
+      "__init__.py": "ad4003cdb83a3cf24a62c83f5ed0f36563037d2eadb502e62ae6337a7bd4670d",
+      "__main__.py": "ab68752cb22a42a4a2a160dc8d334072a813919ca8fc0dbf6c9c33d4d3fe4c0c",
+      "analysis.py": "aa7d9244811a08a8fd15d01edc65c6c7488f1fe493fcd64c65135b021e5d0d99",
+      "assets.py": "e0c1cd9b6ec1b22927b1cd096602bc3f1e4ce49520c648e1b633a66eae6e7de7",
+      "components.py": "d6659107994f7b7673b2174c75f844639419b24b5fd0925f541d98c8c91d0b89",
+      "data.py": "2cc5b8d700bfbc68a594b74d004611d14dbf916b1ce4d5a7bfb6de8c2a9cef72",
+      "dataaudit.py": "1ba4bfcb88ee20b3fa961e436408eb52b177cd2234bf7da02e3d4409147b2a34",
+      "e4_context.py": "e2504de965e8647f87defd98f5cd42bc4172366914e8413cf76914a4f8434abd",
+      "metrics.py": "e9c979b115eca51c6075a74182ae98b21011269baa34be339f72c421ca14f189",
+      "model.py": "3105d0f9b078768a2062278c944ecde43323ccbca7ca3c7f39aad1d0a7b8fb6d",
+      "qualification.py": "c9c1e9d3be22bc4751b8f66ac4fec48af4833423b5e0efe59d62bf356748a2fc",
+      "queue.py": "84fd5f553e9b7a350890d33c008d5c728dee1c760750a5189148fd3e130d26f3",
+      "retrieval.py": "f4f8ccaa8cb79e4b684f7809ce7bac456ef9a3109ae608d9415313b8b0f8857d",
+      "runtime.py": "46ee8f3d280e6c457f3017376914c1cf692810186436373579b0c91f01876f45",
+      "study.py": "2aa23d4b0d7122f3334c4315947af3d45a37e641546583ad92166c3c1047d1aa",
+      "tasks.py": "1e732d4d3d829161273092b791df3638ab238977a136b297939395af020c293c",
+      "tests.py": "81c5451e6187ee9368b2843547a9c15b14f99eae12d48c25b845bb718aa50087",
+      "validation.py": "81cee178bbd6621b505693dad2d9f6713fd05dd2bd20aca74a70761ee554232e"
+    },
+    "modality": "vision",
+    "data_sha256": "8a2bb1aca7b511d56aee3d034f5484a81960b37b740ad97a046a185acf96ec2e"
+  },
+  "rows": 1408,
+  "partitions": 34,
+  "protected_predictions": 0,
+  "all_image_pairs_checked": 990528,
+  "image_conflicts": 0,
+  "includes_within_phase_and_development_support_query": true
+}

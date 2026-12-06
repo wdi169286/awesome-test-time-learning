@@ -22,3 +22,5 @@ jobs:
         run: python -m pip install -r requirements-replay.txt
       - name: Replay completed paired comparisons
         run: python scripts/replay_results.py
+      - name: Replay completed producer lineages
+        run: python scripts/replay_e5a.py

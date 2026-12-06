@@ -1,0 +1,9 @@
+job,seed,feedback,group,history,episodes,queries,frozen_accuracy,initial_accuracy,evolved_accuracy,context_accuracy,producer_effect_pp
+e5a_vision_7201_verified,7201,verified,same_family,False,8,256,0.78515625,0.796875,0.81640625,0.78125,1.953125
+e5a_vision_7201_verified,7201,verified,same_family,True,8,256,0.78515625,0.796875,0.80078125,0.78515625,0.390625
+e5a_vision_7201_verified,7201,verified,new_family,False,8,256,0.8046875,0.78125,0.8203125,0.78125,3.90625
+e5a_vision_7201_verified,7201,verified,new_family,True,8,256,0.8046875,0.78125,0.8125,0.76953125,3.125
+e5a_vision_7201_corrupted,7201,corrupted,same_family,False,8,256,0.78515625,0.80078125,0.76171875,0.78515625,-3.90625
+e5a_vision_7201_corrupted,7201,corrupted,same_family,True,8,256,0.78515625,0.796875,0.7734375,0.7890625,-2.34375
+e5a_vision_7201_corrupted,7201,corrupted,new_family,False,8,256,0.8046875,0.78125,0.73828125,0.7734375,-4.296875
+e5a_vision_7201_corrupted,7201,corrupted,new_family,True,8,256,0.8046875,0.78125,0.80078125,0.76953125,1.953125

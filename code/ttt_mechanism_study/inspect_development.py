@@ -1,4 +1,4 @@
-"""Engineering cohort readout only, never read unfinished final-cohort outcomes."""
+"""Summarize the disjoint development cohort."""
 from pathlib import Path
 import gzip,json,sys
 import numpy as np

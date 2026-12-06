@@ -1,11 +1,9 @@
 # Research catalog
 
-The index contains 100 references. Each has one primary navigation group;
-method variants can support several learning goals. Year follows the
-recorded bibliographic entry; primary URLs identify the inspected source.
-A blank code link means that this release does not list a verified official
-implementation. Inspection depth is available in [the machine-readable
-index](../data/papers.csv) and [source ledger](../review/sources.csv).
+The 100 references are organized by primary research role. Each entry links
+its primary source and available official implementation. Variant-level
+learning goals appear in [the coding records](../review/task_goals.csv).
+[The source ledger](../review/sources.csv) records inspected versions and coverage.
 
 ## Language models
 
@@ -141,4 +139,3 @@ index](../data/papers.csv) and [source ledger](../review/sources.csv).
 | **ottasurvey** · In Search of Lost Online Test-Time Adaptation: A Survey | 2025 | Complementary review; consult its stated model and evaluation scope. | [Primary source](https://link.springer.com/article/10.1007/s11263-024-02213-5) |
 | **rewardssurvey** · Sailing by the Stars: A Survey on Reward Models and Learning Strategies for Learning from Rewards | 2025 | Complementary review; consult its stated model and evaluation scope. | [Primary source](https://arxiv.org/abs/2505.02686v2) |
 | **beyondsurvey** · Beyond Model Adaptation at Test Time: A Survey | 2024 | Complementary review; consult its stated model and evaluation scope. | [Primary source](https://arxiv.org/abs/2411.03687) |
-

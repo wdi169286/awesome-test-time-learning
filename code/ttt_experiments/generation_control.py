@@ -27,7 +27,7 @@ def parse_answer(response, classes):
 
 
 def parse_answer_prefix(response, classes):
-    """Secondary response normalization, added after inspecting answer prefixes."""
+    """Secondary parser for an explicit Answer prefix."""
     prediction, status = parse_answer(response, classes)
     if prediction >= 0:
         return prediction, status

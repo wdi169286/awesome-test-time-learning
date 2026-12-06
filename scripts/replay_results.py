@@ -1,7 +1,7 @@
 """Recompute principal paired effects from raw records, with the original uncertainty units."""
 from pathlib import Path
 from collections import defaultdict
-import gzip,hashlib,importlib.util,json,subprocess,sys
+import csv,gzip,hashlib,importlib.util,json,subprocess,sys
 import numpy as np
 R=Path(__file__).resolve().parents[1]
 spec=importlib.util.spec_from_file_location('frozen_core',R/'code/ch8_study/core.py');core=importlib.util.module_from_spec(spec);spec.loader.exec_module(core)
@@ -89,6 +89,15 @@ for split in ['fresh','shift']:
  np.testing.assert_allclose([got['mean'],*got['ci95']],[exp[0],*exp[1]],atol=1e-12,rtol=0)
  out.append({'contrast':'E4 updated-minus-context/'+split,**got})
 
+with (R/'results/principal_effects.csv').open(encoding='utf-8', newline='') as stream:
+ published = list(csv.DictReader(stream))
+assert len(published) == len(out)
+for row, result in zip(published, out, strict=True):
+ np.testing.assert_allclose(
+  [float(row['effect_pp']), float(row['ci95_low_pp']), float(row['ci95_high_pp'])],
+  [100*result['mean'], 100*result['ci95'][0], 100*result['ci95'][1]], atol=1e-12, rtol=0)
+ assert int(row['seeds_or_orders']) == result['seeds']
+ assert int(row['paired_units']) == result.get('units', result.get('queries_per_seed'))
 (R/'replay_output').mkdir(exist_ok=True)
 (R/'replay_output/principal_effects.json').write_text(json.dumps({'status':'passed','contrasts':out},indent=2),encoding='utf-8')
 print(json.dumps({'status':'passed','raw_contrasts_replayed':len(out),'context_predictions':768}))

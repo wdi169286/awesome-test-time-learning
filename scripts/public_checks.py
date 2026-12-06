@@ -160,6 +160,27 @@ def check_git_history():
     return count
 
 
+def check_e5a_inventory():
+    from replay_e5a import analyze
+    summary, curves = analyze()
+    expected = json.loads((ROOT / 'results/e5a/lineage_summary.json').read_text(encoding='utf-8'))
+    require(summary == expected['lineages'], 'E5A endpoint summary mismatch')
+    with (ROOT / 'results/e5a/lineage_summary.csv').open(encoding='utf-8', newline='') as stream:
+        saved = list(csv.DictReader(stream))
+    require(len(saved) == len(summary), 'E5A endpoint row count differs')
+    for actual, row in zip(summary, saved, strict=True):
+        require(all(str(value) == row[key] for key, value in actual.items()), 'E5A CSV endpoint differs')
+    with (ROOT / 'results/e5a/learning_curves.csv').open(encoding='utf-8', newline='') as stream:
+        saved = list(csv.DictReader(stream))
+    require(len(saved) == len(curves), 'E5A curve count differs')
+    for actual, row in zip(curves, saved, strict=True):
+        require(all(str(value) == row[key] for key, value in actual.items()), 'E5A learning curve differs')
+    release = json.loads((ROOT / 'release.json').read_text(encoding='utf-8'))
+    require(release['completed_e5a_lineages'] == 2 and release['e5a_producer_seeds'] == 1,
+            'E5A released cohort scope differs')
+    return 2, 482, len(curves)
+
+
 def validate(check_manifest=True):
     files = public_files()
     scanned = check_boundary(files)
@@ -177,11 +198,13 @@ def validate(check_manifest=True):
             syntax_files += 1
     references = check_catalog()
     jobs, units, source_rows = check_experiment_inventory()
+    e5a_lineages, e5a_units, e5a_curves = check_e5a_inventory()
     local_links = check_markdown_links(files)
     history_paths = check_git_history()
     return {
         'status': 'passed', 'files': len(files), 'references': references,
         'completed_jobs': jobs, 'context_units': units, 'source_score_records': source_rows,
+        'e5a_lineages': e5a_lineages, 'e5a_units': e5a_units, 'e5a_curve_cells': e5a_curves,
         'python_files': syntax_files, 'local_links_checked': local_links,
         'scanned_uncompressed_bytes': scanned, 'git_history_paths_checked': history_paths,
         'unpublished_manuscript_included': False,

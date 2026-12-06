@@ -1,14 +1,13 @@
 # Executing the frozen studies
 
 Python 3.11 and Linux/CUDA are the model-execution target. CPU result replay is
-portable and separate. Original environments are recorded in `environments/`;
-direct local conda build paths in those records are provenance, not pip URLs.
+portable and separate. Environment package records are in `environments/`.
 
 The core model overlay is pinned in `requirements-models.txt`. Install PyTorch
 for the appropriate CUDA driver first, then the model requirements. Official
 TPT dependencies include its CLIP implementation, `ftfy`, `regex`, `tqdm`,
 `torchvision`, `PyYAML` and `Pillow`. RoboMME additionally requires the official
-simulator and policy environments described below; it is not an LLM pip overlay.
+simulator and policy environments described below.
 
 ```sh
 python -m venv .venv
@@ -40,8 +39,7 @@ python scripts/run_experiment.py --base runtime/main --study e1
 `--study` selects `e1`, `e2-language`, `e2-vision`, `e3-language`, `e3-vision`,
 `e3-read`, `e4-text`, `e4-vision` or `e4-robot`. `all` is sequential and includes
 the robot arm, so its official environment/server must be available. Original
-parameters and seed counts come from `code/ch8_study/protocol.json` rather than
-launcher defaults. A run refuses to overwrite observations. The launcher makes
+parameters and seed counts come from `code/ch8_study/protocol.json`. A run refuses to overwrite observations. The launcher makes
 only recorded filesystem-path substitutions in a separate runtime copy.
 
 ## Robot policy and simulator
@@ -57,8 +55,8 @@ The exact benchmark and policy commits are in `model_assets.lock.json`.
 `checkpoints/` in the original official layout. Run `robot_server.py` in the
 policy's JAX environment using the path-only wrapper below, and execute the residual actor in the simulator
 environment, sharing the local websocket port (`--robot-port`). Both scripts
-and the isolated episode worker are included; no oracle object identity enters
-policy observations. The completed 1,668 episodes can be replayed from records
+and the isolated episode worker are included. Policy observations follow the
+official benchmark interface. The completed 1,668 episodes can be replayed from records
 without reinstalling the simulator.
 
 ```sh
@@ -67,9 +65,8 @@ python scripts/serve_robot.py --robot-root /path/to/robot_environment --out runt
 
 ## E4 context and E5A
 
-The original `followup` implementation binds the completed E4 contextual
-reference and initial source admissions. `followup_v2` implements the amended
-E5A matrix. Choose the exact protocol from `experiments/protocols/`:
+The `followup` package provides the E4 contextual reference and source admissions.
+The `followup_v2` package provides the E5A producer-transfer matrix. Choose the exact protocol from `experiments/protocols/`:
 
 ```sh
 python scripts/run_followup.py --root runtime/e5a --protocol experiments/protocols/e5a_vision_selected.json -- tests
@@ -82,12 +79,12 @@ python scripts/run_followup.py --root runtime/e5a --protocol experiments/protoco
 Qualification/admission must pass before protected transfer. Use all declared
 seeds and feedback arms for a formal estimate. Model revisions, data identities,
 candidate order, optimizer settings and analysis endpoints are protocol-bound.
-Never lower an admission gate or select a checkpoint from protected outcomes.
+Source-development observations select candidates before protected evaluation.
 
 ## Complete analysis
 
 `code/ch8_study/analyze.py` can regenerate every grouped endpoint
 from `results/raw/main/`, using the frozen NumPy interval implementation. The
 default `scripts/replay_results.py` recomputes the principal paired contrasts
-and checks the frozen-context comparison, making CPU verification substantially smaller
-than re-running all model inference.
+and checks the frozen-context comparison. `scripts/replay_e5a.py` verifies the
+released E5A units and regenerates per-lineage endpoints and learning curves.

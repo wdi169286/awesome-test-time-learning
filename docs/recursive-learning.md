@@ -1,37 +1,38 @@
-# Recursive learning: identify the changed object
+# Recursive learning
 
-A retained solver update and an improved producer of later updates are distinct
-objects. Classify the role and phase before interpreting a task gain.
+Recursive learning retains a change that affects later learning evidence or
+the producer of later updates. The tested object determines the comparison.
 
-| Claim | Tested object | Comparison needed |
+| Claim | Tested object | Identifying comparison |
 | --- | --- | --- |
 | Task improvement | Updated solver | Frozen/reference computation with matched evidence and budget |
-| Endogenous-evidence benefit | Evidence supplied to the next update | Swap current and initial evidence sources while preserving the learning procedure |
+| Endogenous-evidence benefit | Evidence for the next update | Current and initial evidence sources under the same learning procedure |
 | Solver transfer | Learned task state | Fresh queries, relations or deployment units under declared state access |
-| Producer transfer | Updater, editor, evaluator or evidence producer | Apply initial/evolved producers to the same reset learner or shared targets |
-| Sustained recursion | Later-learning benefit over generations | Repeat producer tests, retaining failures, compute and history access |
-
-These are separate claims rather than a ladder. An evidence-source ablation can
-identify the value of endogenous references without demonstrating a generally
-better updater. Source-trained edit controllers are learned producers even when
-the deployed controller remains fixed.
+| Producer transfer | Updater, editor, evaluator or evidence producer | Initial and evolved producers applied to a common reset learner or shared targets |
+| Sustained recursion | Later-learning benefit over generations | Repeated producer tests with matched compute and history access |
 
 ## Reading paths
 
-- **Evidence recursion:** TT-RSI changes which references condition later distillation. TTSR couples Teacher/Student evolution and includes a frozen-Teacher comparison.
-- **Prepared update production:** SEAL and Agentic-TTT learn edit or update selection at the source stage. Record that phase separately from deployment task updates.
-- **Visual supervision:** BaseRSI and EVA-RSI concern distinct internalization and evaluator pathways; visual grounding and source supervision remain explicit evaluation dimensions.
-- **Editable agents:** STOP, Hyperagents, DGM, Gödel Agent and AIDE² broaden the editable artifact. A task-agent improvement alone does not identify producer improvement.
-- **Direct editor tests:** Waiting for Gödel compares editors on shared targets and motivates a strong initial editor with matched history and objectives.
-- **Embodied diagnostics:** PhysEvo edits diagnostic tools. Producer transfer to control requires each branch's live outcomes as well as software-level comparisons.
+- **Evidence recursion** includes TT-RSI's evolving references and TTSR's coupled Teacher/Student updates.
+- **Source-trained update production** includes SEAL's self-edits and Agentic-TTT's adaptation, tool and skill selection.
+- **Visual supervision** includes BaseRSI's internalization and EVA-RSI's evaluator learning.
+- **Editable agents** include STOP, Hyperagents, DGM, Gödel Agent and AIDE².
+- **Direct editor tests** include Waiting for Gödel's common-target comparison of initial and evolved editors.
+- **Embodied diagnostics** includes PhysEvo's retained diagnostic tools and their role in later robot improvements.
 
-The detailed records distinguish [mechanisms](../review/recursive_evidence.csv),
-[strategy controls](../review/recursive_strategy_controls.csv) and
-[editor controls](../review/recursive_editor_controls.csv). They preserve
-primary URLs, inspected page ranges and the supported scope. Symbols or catalog
-placement should not be read as certification of recursive gains.
+[Mechanism records](../review/recursive_evidence.csv),
+[strategy comparisons](../review/recursive_strategy_controls.csv) and
+[editor comparisons](../review/recursive_editor_controls.csv) retain the
+artifact, phase, feedback source, inspected passages and measured comparison.
 
-E5A implements a common-reset-learner producer test under prespecified source
-competence, oracle-update and visual-grounding gates. Protected transfer
-predictions do not select the candidate, difficulty or checkpoint. The formal
-matrix remains in progress; source admission alone is not a transfer result.
+## E5A producer transfer
+
+E5A applies initial and evolved producers to a common reset student. Source-only
+gates establish frozen competence, oracle-support learnability and visual
+grounding before transfer. The student receives the producer's support labels
+under a fixed update procedure. Frozen context reuse receives the same label bank.
+
+[Released visual lineages](../results/README.md#e5a-producer-transfer) contain
+seed 7201 under verified and corrupted feedback. Each lineage includes same-
+and new-family transfer, cleared/shared source history, five producer
+checkpoints and five student checkpoints.

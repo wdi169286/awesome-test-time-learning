@@ -1,4 +1,4 @@
-"""Exact reconstruction of old E4 feedback memories and strong frozen context reuse."""
+"""Reconstruct E4 feedback banks and evaluate frozen contextual reuse."""
 
 import gzip
 import hashlib
@@ -63,7 +63,7 @@ def draw_cohort(row, split, image_dir):
 
 
 def reconstruct_memory(rows, cohorts, value, temperature):
-    """The old bank sampling seed uses adaptation *index*, not global identity."""
+    """The bank sampling seed is indexed by adaptation position."""
     index = {(int(r["seed"]), r["split"], int(r["unit"]), r["method"]): r for r in rows}
     selected = []
     frozen = []
@@ -77,7 +77,7 @@ def reconstruct_memory(rows, cohorts, value, temperature):
         reward = (candidates == int(item["target"])).float()
         selected.append(int(candidates[reward.argmax()]))
         frozen.append(logits)
-    # Reproduce every old weak-memory prediction before accepting the stronger arm.
+    # Check stored-memory predictions before evaluating contextual reuse.
     frozen = torch.stack(frozen)
     for split, items in cohorts.items():
         for item in items:
@@ -107,7 +107,7 @@ def run_e4(root, device="cuda:0"):
     scope = read(legacy / "scope.json")
     cohorts = read(legacy / "cohorts.json")
     rows = old_records(legacy / "records.jsonl.gz")
-    # The historical temperature is verified from its immutable source protocol.
+    # Read the sampling temperature from the bound source protocol.
     launch = read(legacy / "binding.json")
     snapshot = root.parent / "snapshots" / cohort
     history_protocol = snapshot / "protocol.json"
@@ -154,7 +154,7 @@ def run_e4(root, device="cuda:0"):
         engine = AnswerEngine(manifest, cfg, "vision", device, legacy=True)
         write(job.path / "official_backend.json", engine.backend)
         job.ledgers.append(engine.ledger)
-        # This must reproduce the old frozen logits and greedy decisions before reuse.
+        # Verify frozen-logit and greedy-decision parity before reuse.
         with engine.frozen():
             checks = engine.predict(
                 [tasks["adapt"][0], tasks["fresh"][0], tasks["shift"][0]]

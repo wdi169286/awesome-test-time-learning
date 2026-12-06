@@ -1,50 +1,37 @@
 # Awesome Test-Time Learning
 
-**LLMs · Vision–Language Models · Vision–Language–Action Models · Recursive Self-Improvement**
+**Language models · Vision–language models · Vision–language–action models · Recursive self-improvement**
 
-A curated research collection on learning during deployment: how foundation
-models acquire task information, use an updated state, and retain useful
-changes across later queries or interactions. The collection connects papers
-and official implementations to benchmarks, evaluation controls, and runnable
-experiments.
+Papers, official implementations, benchmarks and controlled experiments on
+learning during deployment. The collection follows how models acquire task
+information, use an updated state and carry useful changes into later queries
+or interactions.
 
-**100 indexed references** · **16 completed experiment jobs** · **CPU result replay**
+**100 references** · **16 completed E1–E4 jobs** · **2 completed E5A lineages**
 
-[Full paper catalog](docs/catalog.md) · [Benchmarks](docs/benchmarks.md) ·
-[Evaluation guide](docs/evaluation.md) · [Run experiments](experiments/RUN.md) ·
-[Contribute](CONTRIBUTING.md)
+## Start here
 
-## Contents
+| Resource | Contents |
+| --- | --- |
+| [Paper catalog](docs/catalog.md) | Literature organized by model interface, with primary sources and official code |
+| [Review methods](review/README.md) | Search vocabulary, selection rules, source versions and evidence records |
+| [Benchmarks](docs/benchmarks.md) | Tasks, adaptation access and evaluation units |
+| [Experiments](experiments/README.md) | E1–E5A designs, code, frozen settings and external assets |
+| [Results](results/README.md) | Quantitative summaries linked to complete observations and CPU replay |
+| [Evaluation guide](docs/evaluation.md) | Information access, references, state boundaries and uncertainty |
+| [Recursive learning](docs/recursive-learning.md) | Evidence recursion, producer transfer and identifying controls |
 
-- [Scope and reading map](#scope-and-reading-map)
-- [Language models](#language-models)
-- [Vision–language models](#visionlanguage-models)
-- [Vision–language–action models](#visionlanguageaction-models)
-- [Recursive self-improvement](#recursive-self-improvement)
-- [Experiments and reproducibility](#experiments-and-reproducibility)
-- [Data, provenance and updates](#data-provenance-and-updates)
-- [Contributing and citation](#contributing-and-citation)
+## Learning problems
 
-## Scope and reading map
-
-Test-time learning fits or revises a predictor, estimator, or reusable task
-state from permitted deployment experience. Optimization, prototype estimation
-and confidence-dependent cache updates can instantiate that definition.
-Unchanged retrieval, ordinary KV accumulation and fixed voting provide useful
-prediction references. Source training that prepares a deployment learner is
-recorded separately from the deployment update.
-
-| Learning problem | What the evaluation must establish | Typical evidence |
+| Goal | Learning outcome | Typical evidence |
 | --- | --- | --- |
-| **G1 · Context assimilation** | Observed information remains usable in later queries or actions. | Documents, visual content, interaction history |
-| **G2 · Task induction** | A support-defined relation or goal applies to new instances. | Demonstrations, positive/negative membership, task examples |
-| **G3 · Distribution adaptation** | An existing predictor improves under changed deployment conditions. | Unlabeled inputs, views, streams, state-grounding targets |
-| **G4 · Policy improvement** | Feedback improves subsequent decisions. | Answer agreement, judging, verified rewards, live outcomes |
+| G1 · Context assimilation | Use observed content in later queries or actions | Documents, visual content, interaction history |
+| G2 · Task induction | Apply a support-defined relation or goal to new instances | Demonstrations, positive/negative membership, task examples |
+| G3 · Distribution adaptation | Improve an existing predictor under changed conditions | Unlabeled inputs, views, streams, state-grounding targets |
+| G4 · Policy improvement | Improve subsequent decisions using feedback | Answer agreement, judging, verified rewards, live outcomes |
 
-The goals are non-exclusive. Contrastive class scores, generated visual answers
-and executed actions have different evidence and success conditions. The
-[catalog](docs/catalog.md) gives each reference one primary navigation location;
-[variant-level coding](review/task_goals.csv) records overlapping roles.
+Each paper has one primary catalog location. [Method-variant records](review/task_goals.csv)
+capture overlapping learning goals, evidence access and prediction use.
 
 ## Language models
 
@@ -57,8 +44,8 @@ source preparation and the unit to which an update is applied.
 | **TTT layers** | Source-prepared linear or MLP inner learners used as recurrent sequence state. | [Paper](https://proceedings.mlr.press/v267/sun25h.html) · [Official code](https://github.com/test-time-training/ttt-lm-pytorch) |
 | **TTT-E2E** | Meta-prepared observed-token updates for long-context language modeling. | [Paper](https://arxiv.org/abs/2512.23675v2) · [Official code](https://github.com/test-time-training/e2e) |
 | **MesaNet** | Regression statistics with a query-time memory solve. | [Paper](https://arxiv.org/abs/2506.05233v2) |
-| **Fewshot-TTT** | Contextual support-sequence fitting; preserve support construction and answer access. | [Paper](https://proceedings.mlr.press/v267/akyurek25a.html) · [Official code](https://github.com/adamzweiger/Fewshot-TTT) |
-| **TLM** | Observed-input perplexity fitting; distinguish pooled adaptation from online prediction. | [Paper](https://proceedings.mlr.press/v267/hu25z.html) |
+| **Fewshot-TTT** | Contextual support-sequence fitting. Preserve support construction and answer access. | [Paper](https://proceedings.mlr.press/v267/akyurek25a.html) · [Official code](https://github.com/adamzweiger/Fewshot-TTT) |
+| **TLM** | Observed-input perplexity fitting. | [Paper](https://proceedings.mlr.press/v267/hu25z.html) |
 | **TTRL** | Policy learning from sampled-answer agreement. | [Paper](https://arxiv.org/abs/2504.16084v3) · [Official code](https://github.com/PRIME-RL/TTRL) |
 | **SEAL** | Source-learned production of self-edit data and update directives. | [Paper](https://proceedings.neurips.cc/paper_files/paper/2025/hash/6b41e04c41726e2a60e456d0a2b961ab-Abstract-Conference.html) · [Official code](https://github.com/Continual-Intelligence/SEAL) |
 | **Agentic-TTT** | Source-trained selection of deployment adaptation, tools and reusable skills. | [Paper](https://arxiv.org/abs/2610.12002v1) |
@@ -101,21 +88,17 @@ completion are separate endpoints.
 | **T²Mem** | Alternating preparation of memory and its action-policy reader. | [Paper](https://arxiv.org/abs/2609.36720v1) |
 | **Mem-TTT** | Historical-recall preparation followed by action-reader training. | [Paper](https://arxiv.org/abs/2611.35793v1) |
 | **RecastVLA** | A defined read/write schedule across action-generation calls. | [Paper](https://arxiv.org/abs/2609.32155v1) |
-| **WAM-TTT** | Human-video steering of a world–action model; a related robot-model interface. | [Paper](https://arxiv.org/abs/2607.06988v3) |
+| **WAM-TTT** | Human-video steering of a world–action model, a related robot-model interface. | [Paper](https://arxiv.org/abs/2607.06988v3) |
 | **TTT-VLA** | State-grounded preparation followed by latent-prompt fitting from deployment observations. | [Paper](https://arxiv.org/abs/2606.03127v1) |
 | **T³VF** | Future-visual prediction updates with action-variability-based timestep filtering. | [Paper](https://arxiv.org/abs/2605.08215v2) |
 | **VANE** | Shadow prompt candidates, future-representation loss and guarded commitment. | [Paper](https://arxiv.org/abs/2608.09448v2) |
 | **TT-VLA** | Within-episode policy adaptation from learned visual progress feedback. | [Paper](https://aclanthology.org/2026.acl-long.1863/) |
 | **EVOLVE-VLA** | Feedback-driven policy learning with repeated rollouts and longer horizons. | [Paper](https://arxiv.org/abs/2512.14666v1) |
 
-WAM-TTT is included as a related world–action-model case. Robot interfaces and
-closed-loop protocols are recorded explicitly rather than inferred from a
-method name.
-
 ## Recursive self-improvement
 
-Two questions organize the recursive collection: **does a retained change alter
-later learning evidence, and does it improve the producer of later updates?**
+Recursive learning changes the evidence used by later updates or the producer
+that supplies those updates.
 Task improvement, evidence benefit, solver transfer, producer transfer and
 sustained recursion require different comparisons. Source-trained controllers
 and fixed refinement procedures remain useful references.
@@ -124,7 +107,7 @@ and fixed refinement procedures remain useful references.
 | --- | --- | --- |
 | **TT-RSI** | Updated reference generation changes later distillation evidence. | [Paper](https://arxiv.org/abs/2611.30965v1) |
 | **TTSR** | Coupled Student/Teacher updates with diagnosed failures and persistent weakness memory. | [Paper](https://arxiv.org/abs/2603.03297v3) |
-| **BaseRSI** | Visual harness internalization; distinguish the solver and evaluator roles. | [Paper](https://arxiv.org/abs/2611.24578v1) |
+| **BaseRSI** | Visual harness internalization. Distinct solver and evaluator roles. | [Paper](https://arxiv.org/abs/2611.24578v1) |
 | **EVA-RSI** | Recursive improvement of video evaluation under a declared supervision regime. | [Paper](https://arxiv.org/abs/2611.23890v1) |
 | **PhysEvo** | Retained robot diagnostic tools as an editable improvement producer. | [Paper](https://arxiv.org/abs/2610.08995v1) |
 | **Waiting for Gödel** | Initial/evolved editor comparisons on shared targets and editing budgets. | [Paper](https://arxiv.org/abs/2612.06167v1) |
@@ -134,66 +117,40 @@ the editable artifact, producer, phase, persistence and tested comparison.
 The [complete catalog](docs/catalog.md#recursive-and-self-editing-systems)
 also includes editable optimizers and research agents.
 
-## Experiments and reproducibility
+## Experiment records
 
-The repository includes controlled studies of preparation, evidence validity,
-state applicability and feedback use. They probe declared mechanisms; they
-are not a uniform reproduction of every listed paper.
-
-| Study | Identifying comparison | Released observations |
+| Study | Question | Released observations |
 | --- | --- | --- |
-| **E1 · Preparation and use** | Cross source objective with deployment update; separate recall from relation queries. | Completed |
-| **E2 · Evidence validity** | Vary support identifiability or adaptation/query visual information independently. | Completed |
-| **E3 · State applicability** | Cross collection change and output-codebook change; compare retain/reset/routing and returning probes. | Completed |
-| **E4 · Feedback use** | Compare frozen selection, stored experience and updates; evaluate fresh, shifted and live action outcomes. | Completed, including the frozen-context reference |
-| **E5A · Producer transfer** | Exchange producers on a common reset learner under source-only admission gates. | Code, frozen protocols and admission diagnostics; formal transfer matrix remains in progress |
+| E1 · Preparation and use | How do source objectives and prediction reads affect deployment learning? | Three source seeds and paired recall/relation queries |
+| E2 · Evidence validity | How does adaptation depend on identifying support and preserved visual evidence? | Language support tasks and 500 visual identities per dataset/backbone |
+| E3 · State applicability | When should a learner retain, reset or route its state? | Five stream orders, collection/codebook crossings and memory-read controls |
+| E4 · Feedback use | What does updating add to selection and experience reuse? | Static language/vision queries, 768 contextual predictions and 1,668 robot rollouts |
+| E5A · Producer transfer | Do evolved producers improve a common reset learner? | Vision seed 7201 under verified and corrupted feedback, with 448 student fits |
 
-Verify the public package and replay completed comparisons on CPU:
+[Result tables](results/README.md) preserve negative and null outcomes alongside
+positive effects. [Published measurements](results/source_reported.csv) retain
+their source-local metrics and references.
 
-```bash
-python scripts/validate_repository.py
+## Reproduce results
+
+```sh
 python -m pip install -r requirements-replay.txt
+python scripts/validate_repository.py
 python scripts/replay_results.py
+python scripts/replay_e5a.py
 ```
 
-Numerical replay recomputes **20 principal paired contrasts** and checks all
-**768 frozen-context predictions**. Three source/adapter/search seeds, five
-stream orders and paired starts under one released robot checkpoint retain
-their distinct uncertainty units. Augmented views, answer tokens and successive
-actions do not become independent runs.
+CPU replay verifies 20 E1–E4 paired contrasts, 768 frozen-context predictions
+and all 482 released E5A result units. The [run guide](experiments/RUN.md)
+covers model inference, adaptation and live robot execution. External source
+commits and model identities are pinned in the
+[implementation](experiments/official_sources.lock.json) and
+[asset](experiments/model_assets.lock.json) records.
 
-For model execution, start with [the run guide](experiments/RUN.md). Official
-component commits and checkpoint identities are pinned in
-[source locks](experiments/official_sources.lock.json) and
-[model locks](experiments/model_assets.lock.json). GPU model execution and the
-robot simulator have separate dependencies; CPU replay needs neither.
+## Contribute and cite
 
-## Data, provenance and updates
-
-- [Paper index](data/papers.csv) and [JSON index](data/papers.json): primary URLs, explicit code links, navigation groups and inspection depth.
-- [BibTeX](references.bib): citations for external research in the collection.
-- [Source measurements](results/source_reported.csv): published scores with protocol, locator and interpretation limits.
-- [Completed observations](results/raw/main/) and [analysis](results/analyses/): author-run records under frozen settings.
-- [Source inspection ledger](review/sources.csv): inspected versions, ranges and available document hashes.
-- [Evaluation guide](docs/evaluation.md): information access, reference computation, state boundaries and uncertainty.
-
-Source-reported measurements and author-run results remain separate evidence
-layers. Cross-paper scores do not define a causal ranking. Admission diagnostics
-and partial recursive lineages are excluded from completed three-seed transfer
-estimates. The dated [experiment status](experiments/STATUS.md) identifies the
-released scope.
-
-Unpublished manuscripts, manuscript figures, private revision notes, connection
-credentials, model weights and dataset image archives are excluded. External
-resources retain their original terms; see [third-party sources](THIRD_PARTY.md).
-
-## Contributing and citation
-
-Additions should provide a primary paper link, the actual update/read interface,
-the source/deployment phase and the scope of the reported evidence. Official
-implementations are preferred. Corrections and reproducibility reports are
-welcome through [issues and pull requests](CONTRIBUTING.md).
-
-Please cite individual papers when using their ideas or results. To reference
-this collection itself, use [CITATION.cff](CITATION.cff). Repository citation
-metadata does not imply that an associated survey has been published.
+Corrections, primary-source additions and reproducibility reports are welcome.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for record formats and checks.
+[CITATION.cff](CITATION.cff) provides citation metadata for the collection.
+Individual papers and external assets retain their authorship and
+[original terms](THIRD_PARTY.md).

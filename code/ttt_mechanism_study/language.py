@@ -60,8 +60,7 @@ def episode(task_id,rule,draw,development=False):
     return bits,support,query,labels,permutation,polarity
 
 def final_episode(task_id,rule,draw):
-    # Exclude every input reserved by the superseded, unstated-family protocol,
-    # and keep the two replacement draws disjoint from each other as well.
+    # Exclude reserved inputs and keep support/query draws mutually disjoint.
     excluded=set()
     for old_draw in [0,1]:
         _,s,q,*_=episode(task_id,rule,old_draw,False)
@@ -125,7 +124,7 @@ def generated(model,tokenizer,prompts,words):
             out=model.generate(**e,max_new_tokens=8,do_sample=False,use_cache=True,pad_token_id=tokenizer.pad_token_id,logits_to_keep=1)
         for seq in out[:,e.input_ids.shape[1]:]:
             raw=tokenizer.decode(seq,skip_special_tokens=True)
-            # Frozen before final evaluation. No task-dependent prefix repair.
+            # Apply the same tokenizer boundary to every evaluation task.
             line=raw.strip().split('\n')[0].strip()
             prediction=next((i for i,w in enumerate(words) if line==w),None)
             results.append((raw,prediction))

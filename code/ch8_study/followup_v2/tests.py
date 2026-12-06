@@ -1,4 +1,4 @@
-"""Scientific and recovery invariants; no pretrained downloads in unit tests."""
+"""Test data isolation, immutable result units and checkpoint recovery."""
 
 import dataclasses
 import json

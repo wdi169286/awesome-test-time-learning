@@ -301,7 +301,7 @@ def gpu_lease(root, device):
     """One of our jobs per host/device; never terminates unrelated processes."""
     import fcntl
     # Provider instances can share both storage and hostname. The physical GPU
-    # UUID, rather than hostname or a local cuda:0 alias, identifies the resource.
+    # A physical GPU UUID identifies the resource across processes.
     index=int(str(device).split(':')[1]) if ':' in str(device) else 0
     visible=os.environ.get('CUDA_VISIBLE_DEVICES')
     identifier=visible.split(',')[index].strip() if visible else str(index)

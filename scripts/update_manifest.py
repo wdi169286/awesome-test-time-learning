@@ -13,5 +13,5 @@ if __name__ == '__main__':
             for p in public_files() if p.name != 'repository_manifest.json'
         },
     }
-    (ROOT / 'repository_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8')
+    (ROOT / 'repository_manifest.json').write_text(json.dumps(manifest, indent=2) + '\n', encoding='utf-8', newline='\n')
     print(json.dumps({'status': 'passed', 'manifest_files': len(manifest['files']), 'public_checks': report}, indent=2))

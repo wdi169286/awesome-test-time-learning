@@ -1,4 +1,4 @@
-"""Paired summaries. Development records are excluded by construction."""
+"""Paired summaries over protected evaluation records."""
 from pathlib import Path
 import argparse,gzip,json
 import numpy as np

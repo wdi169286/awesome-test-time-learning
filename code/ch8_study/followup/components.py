@@ -1,7 +1,4 @@
-"""Full-budget production-path checks on separate engineering fixture identities.
-
-These are implementation tests. Their synthetic outcomes are never admitted as
-E5A results, model-selection evidence or substitutes for the frozen VSR cohort.
+"""Full-budget component checks on disjoint synthetic fixture identities.
 """
 
 import hashlib
