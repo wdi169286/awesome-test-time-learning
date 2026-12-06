@@ -29,7 +29,7 @@ Robot intervals are conditional on the two fixed tasks and one base checkpoint.
 | E2 language | Qwen3-0.6B | Contextual update − frozen ICL | -2.01 | [-5.76, +1.88] |
 | E2 visual | Pet · ViT-B/32 · erased adaptation, intact query | TPT − frozen query | -6.27 | [-9.00, -3.33] |
 | E2 visual | Pet · RN50 · erased adaptation, intact query | TPT − frozen query | -6.00 | [-9.00, -3.20] |
-| E3 | TDA · collection change · ABBA · returning probe | Retain − reset | -2.80 | [-5.10, -0.70] |
+| E3 | TDA · collection change · ABBA phase 1 · current probe | Retain − reset | -2.80 | [-5.10, -0.70] |
 | E4 language | Fresh queries · verified feedback | Updated − frozen single | -3.12 | [-13.28, +7.03] |
 | E4 language | Fresh queries · verified feedback | Updated − logit memory | +2.34 | [-6.77, +11.72] |
 | E4 language | Shifted queries · verified feedback | Updated − frozen single | +10.94 | [-1.56, +24.22] |
