@@ -1,0 +1,5411 @@
+{
+  "status": "failed",
+  "job_binding": "781abd473388e6e756955b7a4279d6316297862907224f75b10faa465371a3da",
+  "level": null,
+  "attempts": [
+    {
+      "level": null,
+      "frozen_accuracy": 0.78125,
+      "oracle_gain_pp": 1.5625,
+      "image_blind_accuracy": 0.5,
+      "checks": {
+        "frozen_competence": true,
+        "oracle_update_gain": false,
+        "effective_update": true,
+        "visual_grounding": true
+      },
+      "passed": false,
+      "before": [
+        {
+          "identity": "008f6e7299143e540b8d431232d3236e5ddb0613940cdb9cfbfd102ebd253815",
+          "probabilities": [
+            0.4073334336280823,
+            0.5926666259765625
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "0725bf23e4aff9ddd40d587c14e978384d86484650ba12d9877c5428ade209b5",
+          "probabilities": [
+            0.06008664518594742,
+            0.9399133324623108
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "07c8f4534799560b70b50a616ed82f7e234490320f26eefaf7a95e795ca99f7e",
+          "probabilities": [
+            0.5,
+            0.5
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "0897248da289b9851486aa44a00cd180bf25a9da016361f52956ecd2c7efa173",
+          "probabilities": [
+            0.43782350420951843,
+            0.562176525592804
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "0d4e7271771577ba0ab6234e00f73808d4bf5b8600e9ae9a96d19d8d9541491f",
+          "probabilities": [
+            0.7310585379600525,
+            0.2689414322376251
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "0d802dcb237fb83c9311fb8bac01614032b0be7421c47b8e748b52d635169bc9",
+          "probabilities": [
+            0.24508501589298248,
+            0.7549149990081787
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "0df5cd45594d4a591a70ac2623e00b802457a6405f878f298e43099bacc2af57",
+          "probabilities": [
+            0.07585817575454712,
+            0.9241418242454529
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "12fafd51f0b1b2f3ef64324e71aa4dcc29ecadab4f2496319807646b6a936984",
+          "probabilities": [
+            0.29421496391296387,
+            0.7057850360870361
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "16bb03b8f4509613e629404aa96ca6583132731eba99a47e9eafd8ac117ba62c",
+          "probabilities": [
+            0.3208213150501251,
+            0.6791787147521973
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "25ee63e0d635122e49ca80ab43b5cc379752a71cddc562176931aebedce02c70",
+          "probabilities": [
+            0.14804719388484955,
+            0.851952850818634
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "29cbe5e0fb3648f5bdcc36b8697c027aa262efeef900630d6eda8b631ea61176",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "2e60319c7ee64a4df9eb05cf5f072e3e852391f622a40e1fe74789e35feb721b",
+          "probabilities": [
+            0.4687906503677368,
+            0.531209409236908
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "38850eda18515eba1cf7bd890aec6d63632e98b56e2fcbcb19816f51cfd9c23f",
+          "probabilities": [
+            0.562176525592804,
+            0.43782350420951843
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "3d3ea46edd413528f61031dc6da721b1a83fc8b39d0ea98326f4542494825a64",
+          "probabilities": [
+            0.8354835510253906,
+            0.16451644897460938
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "43c23edadb3f71b09bb1855910559f108695266c82d4720e9dc35cfc94296ef5",
+          "probabilities": [
+            0.562176525592804,
+            0.43782350420951843
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "4ee4dfeb86c9c44d70f12efbbb4470be1788314d64eee5ec41f02e218916d682",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "599e956aceae0b1c0ab2e0ea28a158003d43f347b0860ac71788a84f2d4288e2",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "5fbe062e24309101a01b45cf05caa12e3cf054f89cefd17904001e86497ef071",
+          "probabilities": [
+            0.9399133324623108,
+            0.06008664518594742
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "665617f66b26ad374593fbbbb186b226fa8d7157150e3ec333cd2afbea30aa23",
+          "probabilities": [
+            0.08509904146194458,
+            0.9149009585380554
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "66b8c00d81070db0c9f28bae89e85c4450d3ef40bad4c204942e5fb1a24d5700",
+          "probabilities": [
+            0.5,
+            0.5
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "67a93950c6d22f8410d2743cf715ee4b0e99288af6513b7b7cf901ebb605643c",
+          "probabilities": [
+            0.13296423852443695,
+            0.8670357465744019
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "6be7c8690f70c3f74b4f0d6c03423cf76d56b19753d96e39479c4ec7dd1856c9",
+          "probabilities": [
+            0.7310585379600525,
+            0.2689414322376251
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "6f3ecb76e0035126738774675316efa851c1e73c8337781faf347f25920a3c1a",
+          "probabilities": [
+            0.7772998809814453,
+            0.22270014882087708
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "71327d6bb595cbee56509589f215da8681cc02c41f01df8c9f44cc25a816a529",
+          "probabilities": [
+            0.3775406777858734,
+            0.622459352016449
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "73da67a39f4a040a73b9c6896205ffda5cc598a5038ffb34db001c071c3af206",
+          "probabilities": [
+            0.09534946084022522,
+            0.9046505093574524
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "758fb8374b33dde40123abbd8d959d1210260a87e24861dcdf3bee7b5a9a9546",
+          "probabilities": [
+            0.6791787147521973,
+            0.3208213150501251
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "79e5fa763afe5bc3d943575caf01b1ec6322d0ba681df064ea702f8770119d79",
+          "probabilities": [
+            0.037326883524656296,
+            0.9626730680465698
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "7af2c2cabf2df384fae2189c297c93ab791b3530fb3d32cd1b0ee189f6de0c73",
+          "probabilities": [
+            0.29421496391296387,
+            0.7057850360870361
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "7dca8315a88a21ddc453f549cc9e0148494f82eb2e4f210c0c718721670399c3",
+          "probabilities": [
+            0.3775406777858734,
+            0.622459352016449
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "7e303d5dbfbb916101b996a944a2f0cdab7170f61c17ab4640b98b528b857c1e",
+          "probabilities": [
+            0.7772998809814453,
+            0.22270014882087708
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "7f9eda85260cc76149fbdc7c543161d1e046bfea4464df633fcb7e00bbabc790",
+          "probabilities": [
+            0.4687906503677368,
+            0.531209409236908
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "80ea01f07897e181a416e10f4bdd65be93c5990e25e182bad0bf86898958ef43",
+          "probabilities": [
+            0.4073334336280823,
+            0.5926666259765625
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "82c4e306509d2ac53d72f3d072e4b60de177d73d80817235a13f5ba0ebf20e7f",
+          "probabilities": [
+            0.9796676635742188,
+            0.020332353189587593
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "845b0161e7d4c3866a7775651694b53529581cb607127a90b1db6036b96dd213",
+          "probabilities": [
+            0.9324532747268677,
+            0.06754669547080994
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "8a523b3282d4d8ec12d2542bd6a9162cabbfa2ebac9055539e1b594ea4c3a289",
+          "probabilities": [
+            0.7310585379600525,
+            0.2689414322376251
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "8a5a549c842309b97688db5959d303c5080c3c5e280391de25619a7fe1ca481f",
+          "probabilities": [
+            0.24508501589298248,
+            0.7549149990081787
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "8c872d5a0fb736dcaf1a1dddacec3eb13b2d8c709343324476e4528b1794d712",
+          "probabilities": [
+            0.851952850818634,
+            0.14804719388484955
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "8dc013cbda2f8b876bba3b902bdf230dbf51e79ea4c500abebf80f51440b2fe3",
+          "probabilities": [
+            0.24508501589298248,
+            0.7549149990081787
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "8f12279ad777e9228d28737e09cef60d2c0f4a8721bc451a2e3971504e55862b",
+          "probabilities": [
+            0.43782350420951843,
+            0.562176525592804
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "90afefa86634d52f5c1f70005dd0a6c18b96d5a298d3e0deee9521ce28079081",
+          "probabilities": [
+            0.24508501589298248,
+            0.7549149990081787
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "949d00f18057fb6c401fc9213999b7feaf7aec0e3e5f9d4e38c06216fe011d80",
+          "probabilities": [
+            0.9149009585380554,
+            0.08509904146194458
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "97916c9014704120480cb0583b24680a8e9ecfdc733a6cac51387cfd5238a594",
+          "probabilities": [
+            0.7981867790222168,
+            0.2018132209777832
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "98f333af56801a382c643f4e0aab4969365d3abefa6a66f3f184c7d6cc8c7e7f",
+          "probabilities": [
+            0.01798621006309986,
+            0.9820137619972229
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "a197ab63a2b38deae005864c9faecc9a0d4c12daaae42318be4b5d6572e03bef",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "a254596bc908a2c523c094c15f719de1f09c7eb157de0141d5c73d9a413a2f1e",
+          "probabilities": [
+            0.29421496391296387,
+            0.7057850360870361
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "abce72e15df855bff9de49287d8e7e3d0fb2ac57cf77d927fe9d2a1cc9577950",
+          "probabilities": [
+            0.3775406777858734,
+            0.622459352016449
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "b501a0b97a27fa3881525a2a79491759e4df5b9fa49b914c217aa96dded5871b",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "bea41028ac37ff612debfc0373a6b5a55fa12d2b315a83f2bb0d5f1e5fe02cc5",
+          "probabilities": [
+            0.03308597952127457,
+            0.9669140577316284
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "c7fb99ff0fc5e4d7e59db6bd4dc8598eb44263efa2d0af87c3585dca9ba26ff1",
+          "probabilities": [
+            0.13296423852443695,
+            0.8670357465744019
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "c9be7a1458a421bb4c6c82bed10551af933c359bd41b1b89d555f0309fcf9c9f",
+          "probabilities": [
+            0.6791787147521973,
+            0.3208213150501251
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "dad5c2e96b0820ea0d70d05e96fb79d4e0ed98a88f8381bf4854438782f75585",
+          "probabilities": [
+            0.3486451506614685,
+            0.6513549089431763
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "dce4c32342f1d4b13711560a819120dd00dd8eb544e718153666af3388b37098",
+          "probabilities": [
+            0.3775406777858734,
+            0.622459352016449
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "e3a6a5ec66a4ac7586e5f0620c533dc9bbfe3e612dd9885e0c5472b33ec8e462",
+          "probabilities": [
+            0.4073334336280823,
+            0.5926666259765625
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "e40d37c2b06c2d2ce9b8d2e3d8d4a079fc91bc7f98154993290bf16165a57456",
+          "probabilities": [
+            0.4073334336280823,
+            0.5926666259765625
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "e99237c330267f9f8307be43d4b1ec712db0e9e50c1d81fd1cd0d7249b96e82a",
+          "probabilities": [
+            0.4073334336280823,
+            0.5926666259765625
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "ea41eb7d0047e460bb2ecb464c63aaeba40af74885fb4ab9abbd5f4dee480848",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "eaed4e7637cf9479e251f01cb6796ee2e28a63d7d1521917391793ed9eb5f6d0",
+          "probabilities": [
+            0.7310585379600525,
+            0.2689414322376251
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "edec95ec66890f4719c86085ec348821776e3482bb191dbc7023bb2b5937b1fc",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "ee443b247199b990ca4d50e25c06dc1de96fd8a51a64242fbba8273338399e81",
+          "probabilities": [
+            0.531209409236908,
+            0.4687906503677368
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "eecb7fb9285f4564a88572b32528387aa7bffeea56d5651449651ce643a5ebee",
+          "probabilities": [
+            0.22270014882087708,
+            0.7772998809814453
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "ef9330197cf4e6c748a7aee98679a73cc032cf699dca32ec0c9ecd7c348b7ce9",
+          "probabilities": [
+            0.9046505093574524,
+            0.09534946084022522
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "f0d5754c8acd04aedc1941d80c97803c126d1baf406d5a453c3a3e4aac83f406",
+          "probabilities": [
+            0.6791787147521973,
+            0.3208213150501251
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "fae612b2e6c70faa5797c7fa7609c854c79f182817bffe47817f4e6ee658483a",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "fe981d314991bb9e40fc8f51d619d0cdc23f583aae18334dd35fba01cd307215",
+          "probabilities": [
+            0.4073334336280823,
+            0.5926666259765625
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        }
+      ],
+      "blind": [
+        {
+          "identity": "008f6e7299143e540b8d431232d3236e5ddb0613940cdb9cfbfd102ebd253815",
+          "probabilities": [
+            0.531209409236908,
+            0.4687906503677368
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "0725bf23e4aff9ddd40d587c14e978384d86484650ba12d9877c5428ade209b5",
+          "probabilities": [
+            0.4687906503677368,
+            0.531209409236908
+          ],
+          "prediction": 1,
+          "target": 1,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "07c8f4534799560b70b50a616ed82f7e234490320f26eefaf7a95e795ca99f7e",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "0897248da289b9851486aa44a00cd180bf25a9da016361f52956ecd2c7efa173",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "0d4e7271771577ba0ab6234e00f73808d4bf5b8600e9ae9a96d19d8d9541491f",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "0d802dcb237fb83c9311fb8bac01614032b0be7421c47b8e748b52d635169bc9",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "0df5cd45594d4a591a70ac2623e00b802457a6405f878f298e43099bacc2af57",
+          "probabilities": [
+            0.7772998809814453,
+            0.22270014882087708
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "12fafd51f0b1b2f3ef64324e71aa4dcc29ecadab4f2496319807646b6a936984",
+          "probabilities": [
+            0.7057850360870361,
+            0.29421496391296387
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "16bb03b8f4509613e629404aa96ca6583132731eba99a47e9eafd8ac117ba62c",
+          "probabilities": [
+            0.8175744414329529,
+            0.18242551386356354
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "25ee63e0d635122e49ca80ab43b5cc379752a71cddc562176931aebedce02c70",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "29cbe5e0fb3648f5bdcc36b8697c027aa262efeef900630d6eda8b631ea61176",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "2e60319c7ee64a4df9eb05cf5f072e3e852391f622a40e1fe74789e35feb721b",
+          "probabilities": [
+            0.5,
+            0.5
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "38850eda18515eba1cf7bd890aec6d63632e98b56e2fcbcb19816f51cfd9c23f",
+          "probabilities": [
+            0.562176525592804,
+            0.43782350420951843
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "3d3ea46edd413528f61031dc6da721b1a83fc8b39d0ea98326f4542494825a64",
+          "probabilities": [
+            0.531209409236908,
+            0.4687906503677368
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "43c23edadb3f71b09bb1855910559f108695266c82d4720e9dc35cfc94296ef5",
+          "probabilities": [
+            0.7772998809814453,
+            0.22270014882087708
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "4ee4dfeb86c9c44d70f12efbbb4470be1788314d64eee5ec41f02e218916d682",
+          "probabilities": [
+            0.531209409236908,
+            0.4687906503677368
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "599e956aceae0b1c0ab2e0ea28a158003d43f347b0860ac71788a84f2d4288e2",
+          "probabilities": [
+            0.7057850360870361,
+            0.29421496391296387
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "5fbe062e24309101a01b45cf05caa12e3cf054f89cefd17904001e86497ef071",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "665617f66b26ad374593fbbbb186b226fa8d7157150e3ec333cd2afbea30aa23",
+          "probabilities": [
+            0.6791787147521973,
+            0.3208213150501251
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "66b8c00d81070db0c9f28bae89e85c4450d3ef40bad4c204942e5fb1a24d5700",
+          "probabilities": [
+            0.562176525592804,
+            0.43782350420951843
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "67a93950c6d22f8410d2743cf715ee4b0e99288af6513b7b7cf901ebb605643c",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "6be7c8690f70c3f74b4f0d6c03423cf76d56b19753d96e39479c4ec7dd1856c9",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "6f3ecb76e0035126738774675316efa851c1e73c8337781faf347f25920a3c1a",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "71327d6bb595cbee56509589f215da8681cc02c41f01df8c9f44cc25a816a529",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "73da67a39f4a040a73b9c6896205ffda5cc598a5038ffb34db001c071c3af206",
+          "probabilities": [
+            0.7057850360870361,
+            0.29421496391296387
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "758fb8374b33dde40123abbd8d959d1210260a87e24861dcdf3bee7b5a9a9546",
+          "probabilities": [
+            0.4687906503677368,
+            0.531209409236908
+          ],
+          "prediction": 1,
+          "target": 0,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "79e5fa763afe5bc3d943575caf01b1ec6322d0ba681df064ea702f8770119d79",
+          "probabilities": [
+            0.6791787147521973,
+            0.3208213150501251
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "7af2c2cabf2df384fae2189c297c93ab791b3530fb3d32cd1b0ee189f6de0c73",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "7dca8315a88a21ddc453f549cc9e0148494f82eb2e4f210c0c718721670399c3",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "7e303d5dbfbb916101b996a944a2f0cdab7170f61c17ab4640b98b528b857c1e",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "7f9eda85260cc76149fbdc7c543161d1e046bfea4464df633fcb7e00bbabc790",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "80ea01f07897e181a416e10f4bdd65be93c5990e25e182bad0bf86898958ef43",
+          "probabilities": [
+            0.562176525592804,
+            0.43782350420951843
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "82c4e306509d2ac53d72f3d072e4b60de177d73d80817235a13f5ba0ebf20e7f",
+          "probabilities": [
+            0.7310585379600525,
+            0.2689414322376251
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "845b0161e7d4c3866a7775651694b53529581cb607127a90b1db6036b96dd213",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "8a523b3282d4d8ec12d2542bd6a9162cabbfa2ebac9055539e1b594ea4c3a289",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "8a5a549c842309b97688db5959d303c5080c3c5e280391de25619a7fe1ca481f",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "8c872d5a0fb736dcaf1a1dddacec3eb13b2d8c709343324476e4528b1794d712",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "8dc013cbda2f8b876bba3b902bdf230dbf51e79ea4c500abebf80f51440b2fe3",
+          "probabilities": [
+            0.562176525592804,
+            0.43782350420951843
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "8f12279ad777e9228d28737e09cef60d2c0f4a8721bc451a2e3971504e55862b",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "90afefa86634d52f5c1f70005dd0a6c18b96d5a298d3e0deee9521ce28079081",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "949d00f18057fb6c401fc9213999b7feaf7aec0e3e5f9d4e38c06216fe011d80",
+          "probabilities": [
+            0.7057850360870361,
+            0.29421496391296387
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "97916c9014704120480cb0583b24680a8e9ecfdc733a6cac51387cfd5238a594",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "98f333af56801a382c643f4e0aab4969365d3abefa6a66f3f184c7d6cc8c7e7f",
+          "probabilities": [
+            0.851952850818634,
+            0.14804719388484955
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "a197ab63a2b38deae005864c9faecc9a0d4c12daaae42318be4b5d6572e03bef",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "a254596bc908a2c523c094c15f719de1f09c7eb157de0141d5c73d9a413a2f1e",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "abce72e15df855bff9de49287d8e7e3d0fb2ac57cf77d927fe9d2a1cc9577950",
+          "probabilities": [
+            0.7057850360870361,
+            0.29421496391296387
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "b501a0b97a27fa3881525a2a79491759e4df5b9fa49b914c217aa96dded5871b",
+          "probabilities": [
+            0.7549149990081787,
+            0.24508501589298248
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "bea41028ac37ff612debfc0373a6b5a55fa12d2b315a83f2bb0d5f1e5fe02cc5",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "c7fb99ff0fc5e4d7e59db6bd4dc8598eb44263efa2d0af87c3585dca9ba26ff1",
+          "probabilities": [
+            0.7310585379600525,
+            0.2689414322376251
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "c9be7a1458a421bb4c6c82bed10551af933c359bd41b1b89d555f0309fcf9c9f",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "dad5c2e96b0820ea0d70d05e96fb79d4e0ed98a88f8381bf4854438782f75585",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "dce4c32342f1d4b13711560a819120dd00dd8eb544e718153666af3388b37098",
+          "probabilities": [
+            0.7057850360870361,
+            0.29421496391296387
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "e3a6a5ec66a4ac7586e5f0620c533dc9bbfe3e612dd9885e0c5472b33ec8e462",
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "e40d37c2b06c2d2ce9b8d2e3d8d4a079fc91bc7f98154993290bf16165a57456",
+          "probabilities": [
+            0.531209409236908,
+            0.4687906503677368
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "e99237c330267f9f8307be43d4b1ec712db0e9e50c1d81fd1cd0d7249b96e82a",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "ea41eb7d0047e460bb2ecb464c63aaeba40af74885fb4ab9abbd5f4dee480848",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "eaed4e7637cf9479e251f01cb6796ee2e28a63d7d1521917391793ed9eb5f6d0",
+          "probabilities": [
+            0.6791787147521973,
+            0.3208213150501251
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "edec95ec66890f4719c86085ec348821776e3482bb191dbc7023bb2b5937b1fc",
+          "probabilities": [
+            0.7310585379600525,
+            0.2689414322376251
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "ee443b247199b990ca4d50e25c06dc1de96fd8a51a64242fbba8273338399e81",
+          "probabilities": [
+            0.7772998809814453,
+            0.22270014882087708
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "eecb7fb9285f4564a88572b32528387aa7bffeea56d5651449651ce643a5ebee",
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ],
+          "prediction": 0,
+          "target": 1,
+          "correct": false,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "ef9330197cf4e6c748a7aee98679a73cc032cf699dca32ec0c9ecd7c348b7ce9",
+          "probabilities": [
+            0.7057850360870361,
+            0.29421496391296387
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        },
+        {
+          "identity": "f0d5754c8acd04aedc1941d80c97803c126d1baf406d5a453c3a3e4aac83f406",
+          "probabilities": [
+            0.851952850818634,
+            0.14804719388484955
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "fae612b2e6c70faa5797c7fa7609c854c79f182817bffe47817f4e6ee658483a",
+          "probabilities": [
+            0.851952850818634,
+            0.14804719388484955
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "vertical",
+          "episode": null
+        },
+        {
+          "identity": "fe981d314991bb9e40fc8f51d619d0cdc23f583aae18334dd35fba01cd307215",
+          "probabilities": [
+            0.5926666259765625,
+            0.4073334336280823
+          ],
+          "prediction": 0,
+          "target": 0,
+          "correct": true,
+          "family": "horizontal",
+          "episode": null
+        }
+      ],
+      "oracle": {
+        "curve": [
+          {
+            "step": 0,
+            "records": [
+              {
+                "identity": "008f6e7299143e540b8d431232d3236e5ddb0613940cdb9cfbfd102ebd253815",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "0725bf23e4aff9ddd40d587c14e978384d86484650ba12d9877c5428ade209b5",
+                "probabilities": [
+                  0.06008664518594742,
+                  0.9399133324623108
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "07c8f4534799560b70b50a616ed82f7e234490320f26eefaf7a95e795ca99f7e",
+                "probabilities": [
+                  0.5,
+                  0.5
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "0897248da289b9851486aa44a00cd180bf25a9da016361f52956ecd2c7efa173",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "0d4e7271771577ba0ab6234e00f73808d4bf5b8600e9ae9a96d19d8d9541491f",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "0d802dcb237fb83c9311fb8bac01614032b0be7421c47b8e748b52d635169bc9",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "0df5cd45594d4a591a70ac2623e00b802457a6405f878f298e43099bacc2af57",
+                "probabilities": [
+                  0.07585817575454712,
+                  0.9241418242454529
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "12fafd51f0b1b2f3ef64324e71aa4dcc29ecadab4f2496319807646b6a936984",
+                "probabilities": [
+                  0.29421496391296387,
+                  0.7057850360870361
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "16bb03b8f4509613e629404aa96ca6583132731eba99a47e9eafd8ac117ba62c",
+                "probabilities": [
+                  0.3208213150501251,
+                  0.6791787147521973
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "25ee63e0d635122e49ca80ab43b5cc379752a71cddc562176931aebedce02c70",
+                "probabilities": [
+                  0.14804719388484955,
+                  0.851952850818634
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "29cbe5e0fb3648f5bdcc36b8697c027aa262efeef900630d6eda8b631ea61176",
+                "probabilities": [
+                  0.7549149990081787,
+                  0.24508501589298248
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "2e60319c7ee64a4df9eb05cf5f072e3e852391f622a40e1fe74789e35feb721b",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "38850eda18515eba1cf7bd890aec6d63632e98b56e2fcbcb19816f51cfd9c23f",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "3d3ea46edd413528f61031dc6da721b1a83fc8b39d0ea98326f4542494825a64",
+                "probabilities": [
+                  0.8354835510253906,
+                  0.16451644897460938
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "43c23edadb3f71b09bb1855910559f108695266c82d4720e9dc35cfc94296ef5",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "4ee4dfeb86c9c44d70f12efbbb4470be1788314d64eee5ec41f02e218916d682",
+                "probabilities": [
+                  0.622459352016449,
+                  0.3775406777858734
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "599e956aceae0b1c0ab2e0ea28a158003d43f347b0860ac71788a84f2d4288e2",
+                "probabilities": [
+                  0.5926666259765625,
+                  0.4073334336280823
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "5fbe062e24309101a01b45cf05caa12e3cf054f89cefd17904001e86497ef071",
+                "probabilities": [
+                  0.9399133324623108,
+                  0.06008664518594742
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "665617f66b26ad374593fbbbb186b226fa8d7157150e3ec333cd2afbea30aa23",
+                "probabilities": [
+                  0.08509904146194458,
+                  0.9149009585380554
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "66b8c00d81070db0c9f28bae89e85c4450d3ef40bad4c204942e5fb1a24d5700",
+                "probabilities": [
+                  0.5,
+                  0.5
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "67a93950c6d22f8410d2743cf715ee4b0e99288af6513b7b7cf901ebb605643c",
+                "probabilities": [
+                  0.13296423852443695,
+                  0.8670357465744019
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "6be7c8690f70c3f74b4f0d6c03423cf76d56b19753d96e39479c4ec7dd1856c9",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "6f3ecb76e0035126738774675316efa851c1e73c8337781faf347f25920a3c1a",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "71327d6bb595cbee56509589f215da8681cc02c41f01df8c9f44cc25a816a529",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "73da67a39f4a040a73b9c6896205ffda5cc598a5038ffb34db001c071c3af206",
+                "probabilities": [
+                  0.09534946084022522,
+                  0.9046505093574524
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "758fb8374b33dde40123abbd8d959d1210260a87e24861dcdf3bee7b5a9a9546",
+                "probabilities": [
+                  0.6791787147521973,
+                  0.3208213150501251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "79e5fa763afe5bc3d943575caf01b1ec6322d0ba681df064ea702f8770119d79",
+                "probabilities": [
+                  0.037326883524656296,
+                  0.9626730680465698
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "7af2c2cabf2df384fae2189c297c93ab791b3530fb3d32cd1b0ee189f6de0c73",
+                "probabilities": [
+                  0.29421496391296387,
+                  0.7057850360870361
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "7dca8315a88a21ddc453f549cc9e0148494f82eb2e4f210c0c718721670399c3",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "7e303d5dbfbb916101b996a944a2f0cdab7170f61c17ab4640b98b528b857c1e",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "7f9eda85260cc76149fbdc7c543161d1e046bfea4464df633fcb7e00bbabc790",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "80ea01f07897e181a416e10f4bdd65be93c5990e25e182bad0bf86898958ef43",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "82c4e306509d2ac53d72f3d072e4b60de177d73d80817235a13f5ba0ebf20e7f",
+                "probabilities": [
+                  0.9796676635742188,
+                  0.020332353189587593
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "845b0161e7d4c3866a7775651694b53529581cb607127a90b1db6036b96dd213",
+                "probabilities": [
+                  0.9324532747268677,
+                  0.06754669547080994
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "8a523b3282d4d8ec12d2542bd6a9162cabbfa2ebac9055539e1b594ea4c3a289",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "8a5a549c842309b97688db5959d303c5080c3c5e280391de25619a7fe1ca481f",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "8c872d5a0fb736dcaf1a1dddacec3eb13b2d8c709343324476e4528b1794d712",
+                "probabilities": [
+                  0.851952850818634,
+                  0.14804719388484955
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "8dc013cbda2f8b876bba3b902bdf230dbf51e79ea4c500abebf80f51440b2fe3",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "8f12279ad777e9228d28737e09cef60d2c0f4a8721bc451a2e3971504e55862b",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "90afefa86634d52f5c1f70005dd0a6c18b96d5a298d3e0deee9521ce28079081",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "949d00f18057fb6c401fc9213999b7feaf7aec0e3e5f9d4e38c06216fe011d80",
+                "probabilities": [
+                  0.9149009585380554,
+                  0.08509904146194458
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "97916c9014704120480cb0583b24680a8e9ecfdc733a6cac51387cfd5238a594",
+                "probabilities": [
+                  0.7981867790222168,
+                  0.2018132209777832
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "98f333af56801a382c643f4e0aab4969365d3abefa6a66f3f184c7d6cc8c7e7f",
+                "probabilities": [
+                  0.01798621006309986,
+                  0.9820137619972229
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "a197ab63a2b38deae005864c9faecc9a0d4c12daaae42318be4b5d6572e03bef",
+                "probabilities": [
+                  0.7549149990081787,
+                  0.24508501589298248
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "a254596bc908a2c523c094c15f719de1f09c7eb157de0141d5c73d9a413a2f1e",
+                "probabilities": [
+                  0.29421496391296387,
+                  0.7057850360870361
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "abce72e15df855bff9de49287d8e7e3d0fb2ac57cf77d927fe9d2a1cc9577950",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "b501a0b97a27fa3881525a2a79491759e4df5b9fa49b914c217aa96dded5871b",
+                "probabilities": [
+                  0.622459352016449,
+                  0.3775406777858734
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "bea41028ac37ff612debfc0373a6b5a55fa12d2b315a83f2bb0d5f1e5fe02cc5",
+                "probabilities": [
+                  0.03308597952127457,
+                  0.9669140577316284
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "c7fb99ff0fc5e4d7e59db6bd4dc8598eb44263efa2d0af87c3585dca9ba26ff1",
+                "probabilities": [
+                  0.13296423852443695,
+                  0.8670357465744019
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "c9be7a1458a421bb4c6c82bed10551af933c359bd41b1b89d555f0309fcf9c9f",
+                "probabilities": [
+                  0.6791787147521973,
+                  0.3208213150501251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "dad5c2e96b0820ea0d70d05e96fb79d4e0ed98a88f8381bf4854438782f75585",
+                "probabilities": [
+                  0.3486451506614685,
+                  0.6513549089431763
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "dce4c32342f1d4b13711560a819120dd00dd8eb544e718153666af3388b37098",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "e3a6a5ec66a4ac7586e5f0620c533dc9bbfe3e612dd9885e0c5472b33ec8e462",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "e40d37c2b06c2d2ce9b8d2e3d8d4a079fc91bc7f98154993290bf16165a57456",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "e99237c330267f9f8307be43d4b1ec712db0e9e50c1d81fd1cd0d7249b96e82a",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "ea41eb7d0047e460bb2ecb464c63aaeba40af74885fb4ab9abbd5f4dee480848",
+                "probabilities": [
+                  0.6513549089431763,
+                  0.3486451506614685
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "eaed4e7637cf9479e251f01cb6796ee2e28a63d7d1521917391793ed9eb5f6d0",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "edec95ec66890f4719c86085ec348821776e3482bb191dbc7023bb2b5937b1fc",
+                "probabilities": [
+                  0.5926666259765625,
+                  0.4073334336280823
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "ee443b247199b990ca4d50e25c06dc1de96fd8a51a64242fbba8273338399e81",
+                "probabilities": [
+                  0.531209409236908,
+                  0.4687906503677368
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "eecb7fb9285f4564a88572b32528387aa7bffeea56d5651449651ce643a5ebee",
+                "probabilities": [
+                  0.22270014882087708,
+                  0.7772998809814453
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "ef9330197cf4e6c748a7aee98679a73cc032cf699dca32ec0c9ecd7c348b7ce9",
+                "probabilities": [
+                  0.9046505093574524,
+                  0.09534946084022522
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "f0d5754c8acd04aedc1941d80c97803c126d1baf406d5a453c3a3e4aac83f406",
+                "probabilities": [
+                  0.6791787147521973,
+                  0.3208213150501251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "fae612b2e6c70faa5797c7fa7609c854c79f182817bffe47817f4e6ee658483a",
+                "probabilities": [
+                  0.7549149990081787,
+                  0.24508501589298248
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 0
+              },
+              {
+                "identity": "fe981d314991bb9e40fc8f51d619d0cdc23f583aae18334dd35fba01cd307215",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 0
+              }
+            ],
+            "metrics": {
+              "n": 64,
+              "accuracy": 0.78125,
+              "nll": 0.4307310590144383,
+              "brier": 0.2771790177502295,
+              "ece10": 0.13801799807697532
+            },
+            "cost": {
+              "text_input_tokens": 3352,
+              "image_tokens": 15216,
+              "output_tokens": 64,
+              "samples": 0,
+              "verifier_calls": 0,
+              "forward_calls": 64,
+              "backward_calls": 0,
+              "optimizer_steps": 0,
+              "wall_seconds": 7.695478257723153,
+              "peak_allocated_mib": 7343.36767578125,
+              "peak_reserved_mib": 7576.0,
+              "process_gpu_mib": 8054.0,
+              "events": 64
+            },
+            "path_cost": {
+              "training_and_checkpoint": {
+                "text_input_tokens": 0,
+                "image_tokens": 0,
+                "output_tokens": 0,
+                "samples": 0,
+                "verifier_calls": 0,
+                "forward_calls": 0,
+                "backward_calls": 0,
+                "optimizer_steps": 0,
+                "wall_seconds": 0,
+                "peak_allocated_mib": null,
+                "peak_reserved_mib": null,
+                "process_gpu_mib": null,
+                "events": 0
+              },
+              "endpoint_evaluation": {
+                "text_input_tokens": 3352,
+                "image_tokens": 15216,
+                "output_tokens": 64,
+                "samples": 0,
+                "verifier_calls": 0,
+                "forward_calls": 64,
+                "backward_calls": 0,
+                "optimizer_steps": 0,
+                "wall_seconds": 7.695478257723153,
+                "peak_allocated_mib": 7343.36767578125,
+                "peak_reserved_mib": 7576.0,
+                "process_gpu_mib": 8054.0,
+                "events": 64
+              }
+            },
+            "checkpoint": null,
+            "transitions": null
+          },
+          {
+            "step": 4,
+            "records": [
+              {
+                "identity": "008f6e7299143e540b8d431232d3236e5ddb0613940cdb9cfbfd102ebd253815",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "0725bf23e4aff9ddd40d587c14e978384d86484650ba12d9877c5428ade209b5",
+                "probabilities": [
+                  0.06008664518594742,
+                  0.9399133324623108
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "07c8f4534799560b70b50a616ed82f7e234490320f26eefaf7a95e795ca99f7e",
+                "probabilities": [
+                  0.531209409236908,
+                  0.4687906503677368
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "0897248da289b9851486aa44a00cd180bf25a9da016361f52956ecd2c7efa173",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "0d4e7271771577ba0ab6234e00f73808d4bf5b8600e9ae9a96d19d8d9541491f",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "0d802dcb237fb83c9311fb8bac01614032b0be7421c47b8e748b52d635169bc9",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "0df5cd45594d4a591a70ac2623e00b802457a6405f878f298e43099bacc2af57",
+                "probabilities": [
+                  0.07585817575454712,
+                  0.9241418242454529
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "12fafd51f0b1b2f3ef64324e71aa4dcc29ecadab4f2496319807646b6a936984",
+                "probabilities": [
+                  0.3208213150501251,
+                  0.6791787147521973
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "16bb03b8f4509613e629404aa96ca6583132731eba99a47e9eafd8ac117ba62c",
+                "probabilities": [
+                  0.3208213150501251,
+                  0.6791787147521973
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "25ee63e0d635122e49ca80ab43b5cc379752a71cddc562176931aebedce02c70",
+                "probabilities": [
+                  0.16451644897460938,
+                  0.8354835510253906
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "29cbe5e0fb3648f5bdcc36b8697c027aa262efeef900630d6eda8b631ea61176",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "2e60319c7ee64a4df9eb05cf5f072e3e852391f622a40e1fe74789e35feb721b",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "38850eda18515eba1cf7bd890aec6d63632e98b56e2fcbcb19816f51cfd9c23f",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "3d3ea46edd413528f61031dc6da721b1a83fc8b39d0ea98326f4542494825a64",
+                "probabilities": [
+                  0.8354835510253906,
+                  0.16451644897460938
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "43c23edadb3f71b09bb1855910559f108695266c82d4720e9dc35cfc94296ef5",
+                "probabilities": [
+                  0.531209409236908,
+                  0.4687906503677368
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "4ee4dfeb86c9c44d70f12efbbb4470be1788314d64eee5ec41f02e218916d682",
+                "probabilities": [
+                  0.6513549089431763,
+                  0.3486451506614685
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "599e956aceae0b1c0ab2e0ea28a158003d43f347b0860ac71788a84f2d4288e2",
+                "probabilities": [
+                  0.622459352016449,
+                  0.3775406777858734
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "5fbe062e24309101a01b45cf05caa12e3cf054f89cefd17904001e86497ef071",
+                "probabilities": [
+                  0.957912266254425,
+                  0.042087726294994354
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "665617f66b26ad374593fbbbb186b226fa8d7157150e3ec333cd2afbea30aa23",
+                "probabilities": [
+                  0.07585817575454712,
+                  0.9241418242454529
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "66b8c00d81070db0c9f28bae89e85c4450d3ef40bad4c204942e5fb1a24d5700",
+                "probabilities": [
+                  0.5,
+                  0.5
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "67a93950c6d22f8410d2743cf715ee4b0e99288af6513b7b7cf901ebb605643c",
+                "probabilities": [
+                  0.11920291930437088,
+                  0.8807970285415649
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "6be7c8690f70c3f74b4f0d6c03423cf76d56b19753d96e39479c4ec7dd1856c9",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "6f3ecb76e0035126738774675316efa851c1e73c8337781faf347f25920a3c1a",
+                "probabilities": [
+                  0.7981867790222168,
+                  0.2018132209777832
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "71327d6bb595cbee56509589f215da8681cc02c41f01df8c9f44cc25a816a529",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "73da67a39f4a040a73b9c6896205ffda5cc598a5038ffb34db001c071c3af206",
+                "probabilities": [
+                  0.09534946084022522,
+                  0.9046505093574524
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "758fb8374b33dde40123abbd8d959d1210260a87e24861dcdf3bee7b5a9a9546",
+                "probabilities": [
+                  0.6513549089431763,
+                  0.3486451506614685
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "79e5fa763afe5bc3d943575caf01b1ec6322d0ba681df064ea702f8770119d79",
+                "probabilities": [
+                  0.037326883524656296,
+                  0.9626730680465698
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "7af2c2cabf2df384fae2189c297c93ab791b3530fb3d32cd1b0ee189f6de0c73",
+                "probabilities": [
+                  0.2689414322376251,
+                  0.7310585379600525
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "7dca8315a88a21ddc453f549cc9e0148494f82eb2e4f210c0c718721670399c3",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "7e303d5dbfbb916101b996a944a2f0cdab7170f61c17ab4640b98b528b857c1e",
+                "probabilities": [
+                  0.7981867790222168,
+                  0.2018132209777832
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "7f9eda85260cc76149fbdc7c543161d1e046bfea4464df633fcb7e00bbabc790",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "80ea01f07897e181a416e10f4bdd65be93c5990e25e182bad0bf86898958ef43",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "82c4e306509d2ac53d72f3d072e4b60de177d73d80817235a13f5ba0ebf20e7f",
+                "probabilities": [
+                  0.9796676635742188,
+                  0.020332353189587593
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "845b0161e7d4c3866a7775651694b53529581cb607127a90b1db6036b96dd213",
+                "probabilities": [
+                  0.9324532747268677,
+                  0.06754669547080994
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "8a523b3282d4d8ec12d2542bd6a9162cabbfa2ebac9055539e1b594ea4c3a289",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "8a5a549c842309b97688db5959d303c5080c3c5e280391de25619a7fe1ca481f",
+                "probabilities": [
+                  0.2689414322376251,
+                  0.7310585379600525
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "8c872d5a0fb736dcaf1a1dddacec3eb13b2d8c709343324476e4528b1794d712",
+                "probabilities": [
+                  0.851952850818634,
+                  0.14804719388484955
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "8dc013cbda2f8b876bba3b902bdf230dbf51e79ea4c500abebf80f51440b2fe3",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "8f12279ad777e9228d28737e09cef60d2c0f4a8721bc451a2e3971504e55862b",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "90afefa86634d52f5c1f70005dd0a6c18b96d5a298d3e0deee9521ce28079081",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "949d00f18057fb6c401fc9213999b7feaf7aec0e3e5f9d4e38c06216fe011d80",
+                "probabilities": [
+                  0.9241418242454529,
+                  0.07585817575454712
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "97916c9014704120480cb0583b24680a8e9ecfdc733a6cac51387cfd5238a594",
+                "probabilities": [
+                  0.8175744414329529,
+                  0.18242551386356354
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "98f333af56801a382c643f4e0aab4969365d3abefa6a66f3f184c7d6cc8c7e7f",
+                "probabilities": [
+                  0.01590639166533947,
+                  0.9840936064720154
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "a197ab63a2b38deae005864c9faecc9a0d4c12daaae42318be4b5d6572e03bef",
+                "probabilities": [
+                  0.7549149990081787,
+                  0.24508501589298248
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "a254596bc908a2c523c094c15f719de1f09c7eb157de0141d5c73d9a413a2f1e",
+                "probabilities": [
+                  0.29421496391296387,
+                  0.7057850360870361
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "abce72e15df855bff9de49287d8e7e3d0fb2ac57cf77d927fe9d2a1cc9577950",
+                "probabilities": [
+                  0.3486451506614685,
+                  0.6513549089431763
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "b501a0b97a27fa3881525a2a79491759e4df5b9fa49b914c217aa96dded5871b",
+                "probabilities": [
+                  0.622459352016449,
+                  0.3775406777858734
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "bea41028ac37ff612debfc0373a6b5a55fa12d2b315a83f2bb0d5f1e5fe02cc5",
+                "probabilities": [
+                  0.03308597952127457,
+                  0.9669140577316284
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "c7fb99ff0fc5e4d7e59db6bd4dc8598eb44263efa2d0af87c3585dca9ba26ff1",
+                "probabilities": [
+                  0.13296423852443695,
+                  0.8670357465744019
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "c9be7a1458a421bb4c6c82bed10551af933c359bd41b1b89d555f0309fcf9c9f",
+                "probabilities": [
+                  0.6791787147521973,
+                  0.3208213150501251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "dad5c2e96b0820ea0d70d05e96fb79d4e0ed98a88f8381bf4854438782f75585",
+                "probabilities": [
+                  0.3486451506614685,
+                  0.6513549089431763
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "dce4c32342f1d4b13711560a819120dd00dd8eb544e718153666af3388b37098",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "e3a6a5ec66a4ac7586e5f0620c533dc9bbfe3e612dd9885e0c5472b33ec8e462",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "e40d37c2b06c2d2ce9b8d2e3d8d4a079fc91bc7f98154993290bf16165a57456",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "e99237c330267f9f8307be43d4b1ec712db0e9e50c1d81fd1cd0d7249b96e82a",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "ea41eb7d0047e460bb2ecb464c63aaeba40af74885fb4ab9abbd5f4dee480848",
+                "probabilities": [
+                  0.622459352016449,
+                  0.3775406777858734
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "eaed4e7637cf9479e251f01cb6796ee2e28a63d7d1521917391793ed9eb5f6d0",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "edec95ec66890f4719c86085ec348821776e3482bb191dbc7023bb2b5937b1fc",
+                "probabilities": [
+                  0.5926666259765625,
+                  0.4073334336280823
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "ee443b247199b990ca4d50e25c06dc1de96fd8a51a64242fbba8273338399e81",
+                "probabilities": [
+                  0.531209409236908,
+                  0.4687906503677368
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "eecb7fb9285f4564a88572b32528387aa7bffeea56d5651449651ce643a5ebee",
+                "probabilities": [
+                  0.22270014882087708,
+                  0.7772998809814453
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "ef9330197cf4e6c748a7aee98679a73cc032cf699dca32ec0c9ecd7c348b7ce9",
+                "probabilities": [
+                  0.9241418242454529,
+                  0.07585817575454712
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "f0d5754c8acd04aedc1941d80c97803c126d1baf406d5a453c3a3e4aac83f406",
+                "probabilities": [
+                  0.6791787147521973,
+                  0.3208213150501251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "fae612b2e6c70faa5797c7fa7609c854c79f182817bffe47817f4e6ee658483a",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 4
+              },
+              {
+                "identity": "fe981d314991bb9e40fc8f51d619d0cdc23f583aae18334dd35fba01cd307215",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 4
+              }
+            ],
+            "metrics": {
+              "n": 64,
+              "accuracy": 0.78125,
+              "nll": 0.4318555006416508,
+              "brier": 0.2792020296435781,
+              "ece10": 0.11545567773282528
+            },
+            "cost": {
+              "text_input_tokens": 7543,
+              "image_tokens": 34254,
+              "output_tokens": 128,
+              "samples": 0,
+              "verifier_calls": 0,
+              "forward_calls": 144,
+              "backward_calls": 16,
+              "optimizer_steps": 4,
+              "wall_seconds": 20.516985659021884,
+              "peak_allocated_mib": 7425.20849609375,
+              "peak_reserved_mib": 7600.0,
+              "process_gpu_mib": 8088.0,
+              "events": 148
+            },
+            "path_cost": {
+              "training_and_checkpoint": {
+                "text_input_tokens": 839,
+                "image_tokens": 3822,
+                "output_tokens": 0,
+                "samples": 0,
+                "verifier_calls": 0,
+                "forward_calls": 16,
+                "backward_calls": 16,
+                "optimizer_steps": 4,
+                "wall_seconds": 5.075639004353434,
+                "peak_allocated_mib": 7425.20849609375,
+                "peak_reserved_mib": 7600.0,
+                "process_gpu_mib": 8088.0,
+                "events": 20
+              },
+              "endpoint_evaluation": {
+                "text_input_tokens": 3352,
+                "image_tokens": 15216,
+                "output_tokens": 64,
+                "samples": 0,
+                "verifier_calls": 0,
+                "forward_calls": 64,
+                "backward_calls": 0,
+                "optimizer_steps": 0,
+                "wall_seconds": 7.745868396945298,
+                "peak_allocated_mib": 7372.27392578125,
+                "peak_reserved_mib": 7600.0,
+                "process_gpu_mib": 8088.0,
+                "events": 64
+              }
+            },
+            "checkpoint": null,
+            "transitions": {
+              "initially_wrong": 14,
+              "initially_correct": 50,
+              "corrected": 0,
+              "regressed": 0,
+              "correction_rate": 0.0,
+              "regression_rate": 0.0,
+              "net_accuracy_change": 0.0
+            }
+          },
+          {
+            "step": 8,
+            "records": [
+              {
+                "identity": "008f6e7299143e540b8d431232d3236e5ddb0613940cdb9cfbfd102ebd253815",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "0725bf23e4aff9ddd40d587c14e978384d86484650ba12d9877c5428ade209b5",
+                "probabilities": [
+                  0.04742587357759476,
+                  0.9525741338729858
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "07c8f4534799560b70b50a616ed82f7e234490320f26eefaf7a95e795ca99f7e",
+                "probabilities": [
+                  0.531209409236908,
+                  0.4687906503677368
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "0897248da289b9851486aa44a00cd180bf25a9da016361f52956ecd2c7efa173",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "0d4e7271771577ba0ab6234e00f73808d4bf5b8600e9ae9a96d19d8d9541491f",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "0d802dcb237fb83c9311fb8bac01614032b0be7421c47b8e748b52d635169bc9",
+                "probabilities": [
+                  0.22270014882087708,
+                  0.7772998809814453
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "0df5cd45594d4a591a70ac2623e00b802457a6405f878f298e43099bacc2af57",
+                "probabilities": [
+                  0.06754669547080994,
+                  0.9324532747268677
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "12fafd51f0b1b2f3ef64324e71aa4dcc29ecadab4f2496319807646b6a936984",
+                "probabilities": [
+                  0.29421496391296387,
+                  0.7057850360870361
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "16bb03b8f4509613e629404aa96ca6583132731eba99a47e9eafd8ac117ba62c",
+                "probabilities": [
+                  0.3208213150501251,
+                  0.6791787147521973
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "25ee63e0d635122e49ca80ab43b5cc379752a71cddc562176931aebedce02c70",
+                "probabilities": [
+                  0.14804719388484955,
+                  0.851952850818634
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "29cbe5e0fb3648f5bdcc36b8697c027aa262efeef900630d6eda8b631ea61176",
+                "probabilities": [
+                  0.8354835510253906,
+                  0.16451644897460938
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "2e60319c7ee64a4df9eb05cf5f072e3e852391f622a40e1fe74789e35feb721b",
+                "probabilities": [
+                  0.5,
+                  0.5
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "38850eda18515eba1cf7bd890aec6d63632e98b56e2fcbcb19816f51cfd9c23f",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "3d3ea46edd413528f61031dc6da721b1a83fc8b39d0ea98326f4542494825a64",
+                "probabilities": [
+                  0.8807970285415649,
+                  0.11920291930437088
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "43c23edadb3f71b09bb1855910559f108695266c82d4720e9dc35cfc94296ef5",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "4ee4dfeb86c9c44d70f12efbbb4470be1788314d64eee5ec41f02e218916d682",
+                "probabilities": [
+                  0.622459352016449,
+                  0.3775406777858734
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "599e956aceae0b1c0ab2e0ea28a158003d43f347b0860ac71788a84f2d4288e2",
+                "probabilities": [
+                  0.7057850360870361,
+                  0.29421496391296387
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "5fbe062e24309101a01b45cf05caa12e3cf054f89cefd17904001e86497ef071",
+                "probabilities": [
+                  0.9669140577316284,
+                  0.03308597952127457
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "665617f66b26ad374593fbbbb186b226fa8d7157150e3ec333cd2afbea30aa23",
+                "probabilities": [
+                  0.07585817575454712,
+                  0.9241418242454529
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "66b8c00d81070db0c9f28bae89e85c4450d3ef40bad4c204942e5fb1a24d5700",
+                "probabilities": [
+                  0.5,
+                  0.5
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "67a93950c6d22f8410d2743cf715ee4b0e99288af6513b7b7cf901ebb605643c",
+                "probabilities": [
+                  0.10669060051441193,
+                  0.8933094143867493
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "6be7c8690f70c3f74b4f0d6c03423cf76d56b19753d96e39479c4ec7dd1856c9",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "6f3ecb76e0035126738774675316efa851c1e73c8337781faf347f25920a3c1a",
+                "probabilities": [
+                  0.8354835510253906,
+                  0.16451644897460938
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "71327d6bb595cbee56509589f215da8681cc02c41f01df8c9f44cc25a816a529",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "73da67a39f4a040a73b9c6896205ffda5cc598a5038ffb34db001c071c3af206",
+                "probabilities": [
+                  0.07585817575454712,
+                  0.9241418242454529
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "758fb8374b33dde40123abbd8d959d1210260a87e24861dcdf3bee7b5a9a9546",
+                "probabilities": [
+                  0.7057850360870361,
+                  0.29421496391296387
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "79e5fa763afe5bc3d943575caf01b1ec6322d0ba681df064ea702f8770119d79",
+                "probabilities": [
+                  0.02931223064661026,
+                  0.970687747001648
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "7af2c2cabf2df384fae2189c297c93ab791b3530fb3d32cd1b0ee189f6de0c73",
+                "probabilities": [
+                  0.2689414322376251,
+                  0.7310585379600525
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "7dca8315a88a21ddc453f549cc9e0148494f82eb2e4f210c0c718721670399c3",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "7e303d5dbfbb916101b996a944a2f0cdab7170f61c17ab4640b98b528b857c1e",
+                "probabilities": [
+                  0.851952850818634,
+                  0.14804719388484955
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "7f9eda85260cc76149fbdc7c543161d1e046bfea4464df633fcb7e00bbabc790",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "80ea01f07897e181a416e10f4bdd65be93c5990e25e182bad0bf86898958ef43",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "82c4e306509d2ac53d72f3d072e4b60de177d73d80817235a13f5ba0ebf20e7f",
+                "probabilities": [
+                  0.9859364032745361,
+                  0.014063626527786255
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "845b0161e7d4c3866a7775651694b53529581cb607127a90b1db6036b96dd213",
+                "probabilities": [
+                  0.9465966820716858,
+                  0.0534033328294754
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "8a523b3282d4d8ec12d2542bd6a9162cabbfa2ebac9055539e1b594ea4c3a289",
+                "probabilities": [
+                  0.7981867790222168,
+                  0.2018132209777832
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "8a5a549c842309b97688db5959d303c5080c3c5e280391de25619a7fe1ca481f",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "8c872d5a0fb736dcaf1a1dddacec3eb13b2d8c709343324476e4528b1794d712",
+                "probabilities": [
+                  0.8807970285415649,
+                  0.11920291930437088
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "8dc013cbda2f8b876bba3b902bdf230dbf51e79ea4c500abebf80f51440b2fe3",
+                "probabilities": [
+                  0.24508501589298248,
+                  0.7549149990081787
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "8f12279ad777e9228d28737e09cef60d2c0f4a8721bc451a2e3971504e55862b",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "90afefa86634d52f5c1f70005dd0a6c18b96d5a298d3e0deee9521ce28079081",
+                "probabilities": [
+                  0.22270014882087708,
+                  0.7772998809814453
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "949d00f18057fb6c401fc9213999b7feaf7aec0e3e5f9d4e38c06216fe011d80",
+                "probabilities": [
+                  0.9399133324623108,
+                  0.06008664518594742
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "97916c9014704120480cb0583b24680a8e9ecfdc733a6cac51387cfd5238a594",
+                "probabilities": [
+                  0.851952850818634,
+                  0.14804719388484955
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "98f333af56801a382c643f4e0aab4969365d3abefa6a66f3f184c7d6cc8c7e7f",
+                "probabilities": [
+                  0.01590639166533947,
+                  0.9840936064720154
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "a197ab63a2b38deae005864c9faecc9a0d4c12daaae42318be4b5d6572e03bef",
+                "probabilities": [
+                  0.8175744414329529,
+                  0.18242551386356354
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "a254596bc908a2c523c094c15f719de1f09c7eb157de0141d5c73d9a413a2f1e",
+                "probabilities": [
+                  0.29421496391296387,
+                  0.7057850360870361
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "abce72e15df855bff9de49287d8e7e3d0fb2ac57cf77d927fe9d2a1cc9577950",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "b501a0b97a27fa3881525a2a79491759e4df5b9fa49b914c217aa96dded5871b",
+                "probabilities": [
+                  0.6791787147521973,
+                  0.3208213150501251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "bea41028ac37ff612debfc0373a6b5a55fa12d2b315a83f2bb0d5f1e5fe02cc5",
+                "probabilities": [
+                  0.02931223064661026,
+                  0.970687747001648
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "c7fb99ff0fc5e4d7e59db6bd4dc8598eb44263efa2d0af87c3585dca9ba26ff1",
+                "probabilities": [
+                  0.11920291930437088,
+                  0.8807970285415649
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "c9be7a1458a421bb4c6c82bed10551af933c359bd41b1b89d555f0309fcf9c9f",
+                "probabilities": [
+                  0.7310585379600525,
+                  0.2689414322376251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "dad5c2e96b0820ea0d70d05e96fb79d4e0ed98a88f8381bf4854438782f75585",
+                "probabilities": [
+                  0.3486451506614685,
+                  0.6513549089431763
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "dce4c32342f1d4b13711560a819120dd00dd8eb544e718153666af3388b37098",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "e3a6a5ec66a4ac7586e5f0620c533dc9bbfe3e612dd9885e0c5472b33ec8e462",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "e40d37c2b06c2d2ce9b8d2e3d8d4a079fc91bc7f98154993290bf16165a57456",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "e99237c330267f9f8307be43d4b1ec712db0e9e50c1d81fd1cd0d7249b96e82a",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "ea41eb7d0047e460bb2ecb464c63aaeba40af74885fb4ab9abbd5f4dee480848",
+                "probabilities": [
+                  0.6791787147521973,
+                  0.3208213150501251
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "eaed4e7637cf9479e251f01cb6796ee2e28a63d7d1521917391793ed9eb5f6d0",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "edec95ec66890f4719c86085ec348821776e3482bb191dbc7023bb2b5937b1fc",
+                "probabilities": [
+                  0.622459352016449,
+                  0.3775406777858734
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "ee443b247199b990ca4d50e25c06dc1de96fd8a51a64242fbba8273338399e81",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "eecb7fb9285f4564a88572b32528387aa7bffeea56d5651449651ce643a5ebee",
+                "probabilities": [
+                  0.2018132209777832,
+                  0.7981867790222168
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "ef9330197cf4e6c748a7aee98679a73cc032cf699dca32ec0c9ecd7c348b7ce9",
+                "probabilities": [
+                  0.9399133324623108,
+                  0.06008664518594742
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "f0d5754c8acd04aedc1941d80c97803c126d1baf406d5a453c3a3e4aac83f406",
+                "probabilities": [
+                  0.7057850360870361,
+                  0.29421496391296387
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "fae612b2e6c70faa5797c7fa7609c854c79f182817bffe47817f4e6ee658483a",
+                "probabilities": [
+                  0.7981867790222168,
+                  0.2018132209777832
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 8
+              },
+              {
+                "identity": "fe981d314991bb9e40fc8f51d619d0cdc23f583aae18334dd35fba01cd307215",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 8
+              }
+            ],
+            "metrics": {
+              "n": 64,
+              "accuracy": 0.765625,
+              "nll": 0.410162732879497,
+              "brier": 0.2638424989927379,
+              "ece10": 0.10875683557242155
+            },
+            "cost": {
+              "text_input_tokens": 11721,
+              "image_tokens": 53308,
+              "output_tokens": 192,
+              "samples": 0,
+              "verifier_calls": 0,
+              "forward_calls": 224,
+              "backward_calls": 32,
+              "optimizer_steps": 8,
+              "wall_seconds": 33.07413488114253,
+              "peak_allocated_mib": 7428.3974609375,
+              "peak_reserved_mib": 7600.0,
+              "process_gpu_mib": 8088.0,
+              "events": 232
+            },
+            "path_cost": {
+              "training_and_checkpoint": {
+                "text_input_tokens": 1665,
+                "image_tokens": 7660,
+                "output_tokens": 0,
+                "samples": 0,
+                "verifier_calls": 0,
+                "forward_calls": 32,
+                "backward_calls": 32,
+                "optimizer_steps": 8,
+                "wall_seconds": 9.990145832300186,
+                "peak_allocated_mib": 7428.3974609375,
+                "peak_reserved_mib": 7600.0,
+                "process_gpu_mib": 8088.0,
+                "events": 40
+              },
+              "endpoint_evaluation": {
+                "text_input_tokens": 3352,
+                "image_tokens": 15216,
+                "output_tokens": 64,
+                "samples": 0,
+                "verifier_calls": 0,
+                "forward_calls": 64,
+                "backward_calls": 0,
+                "optimizer_steps": 0,
+                "wall_seconds": 7.64264239417389,
+                "peak_allocated_mib": 7372.27392578125,
+                "peak_reserved_mib": 7600.0,
+                "process_gpu_mib": 8088.0,
+                "events": 64
+              }
+            },
+            "checkpoint": null,
+            "transitions": {
+              "initially_wrong": 14,
+              "initially_correct": 50,
+              "corrected": 0,
+              "regressed": 1,
+              "correction_rate": 0.0,
+              "regression_rate": 0.02,
+              "net_accuracy_change": -0.015625
+            }
+          },
+          {
+            "step": 16,
+            "records": [
+              {
+                "identity": "008f6e7299143e540b8d431232d3236e5ddb0613940cdb9cfbfd102ebd253815",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "0725bf23e4aff9ddd40d587c14e978384d86484650ba12d9877c5428ade209b5",
+                "probabilities": [
+                  0.037326883524656296,
+                  0.9626730680465698
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "07c8f4534799560b70b50a616ed82f7e234490320f26eefaf7a95e795ca99f7e",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "0897248da289b9851486aa44a00cd180bf25a9da016361f52956ecd2c7efa173",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "0d4e7271771577ba0ab6234e00f73808d4bf5b8600e9ae9a96d19d8d9541491f",
+                "probabilities": [
+                  0.8807970285415649,
+                  0.11920291930437088
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "0d802dcb237fb83c9311fb8bac01614032b0be7421c47b8e748b52d635169bc9",
+                "probabilities": [
+                  0.18242551386356354,
+                  0.8175744414329529
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "0df5cd45594d4a591a70ac2623e00b802457a6405f878f298e43099bacc2af57",
+                "probabilities": [
+                  0.042087726294994354,
+                  0.957912266254425
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "12fafd51f0b1b2f3ef64324e71aa4dcc29ecadab4f2496319807646b6a936984",
+                "probabilities": [
+                  0.2689414322376251,
+                  0.7310585379600525
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "16bb03b8f4509613e629404aa96ca6583132731eba99a47e9eafd8ac117ba62c",
+                "probabilities": [
+                  0.2689414322376251,
+                  0.7310585379600525
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "25ee63e0d635122e49ca80ab43b5cc379752a71cddc562176931aebedce02c70",
+                "probabilities": [
+                  0.11920291930437088,
+                  0.8807970285415649
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "29cbe5e0fb3648f5bdcc36b8697c027aa262efeef900630d6eda8b631ea61176",
+                "probabilities": [
+                  0.9241418242454529,
+                  0.07585817575454712
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "2e60319c7ee64a4df9eb05cf5f072e3e852391f622a40e1fe74789e35feb721b",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "38850eda18515eba1cf7bd890aec6d63632e98b56e2fcbcb19816f51cfd9c23f",
+                "probabilities": [
+                  0.6513549089431763,
+                  0.3486451506614685
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "3d3ea46edd413528f61031dc6da721b1a83fc8b39d0ea98326f4542494825a64",
+                "probabilities": [
+                  0.9241418242454529,
+                  0.07585817575454712
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "43c23edadb3f71b09bb1855910559f108695266c82d4720e9dc35cfc94296ef5",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "4ee4dfeb86c9c44d70f12efbbb4470be1788314d64eee5ec41f02e218916d682",
+                "probabilities": [
+                  0.6513549089431763,
+                  0.3486451506614685
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "599e956aceae0b1c0ab2e0ea28a158003d43f347b0860ac71788a84f2d4288e2",
+                "probabilities": [
+                  0.8670357465744019,
+                  0.13296423852443695
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "5fbe062e24309101a01b45cf05caa12e3cf054f89cefd17904001e86497ef071",
+                "probabilities": [
+                  0.9875683188438416,
+                  0.01243165135383606
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "665617f66b26ad374593fbbbb186b226fa8d7157150e3ec333cd2afbea30aa23",
+                "probabilities": [
+                  0.04742587357759476,
+                  0.9525741338729858
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "66b8c00d81070db0c9f28bae89e85c4450d3ef40bad4c204942e5fb1a24d5700",
+                "probabilities": [
+                  0.562176525592804,
+                  0.43782350420951843
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "67a93950c6d22f8410d2743cf715ee4b0e99288af6513b7b7cf901ebb605643c",
+                "probabilities": [
+                  0.07585817575454712,
+                  0.9241418242454529
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "6be7c8690f70c3f74b4f0d6c03423cf76d56b19753d96e39479c4ec7dd1856c9",
+                "probabilities": [
+                  0.851952850818634,
+                  0.14804719388484955
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "6f3ecb76e0035126738774675316efa851c1e73c8337781faf347f25920a3c1a",
+                "probabilities": [
+                  0.9324532747268677,
+                  0.06754669547080994
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "71327d6bb595cbee56509589f215da8681cc02c41f01df8c9f44cc25a816a529",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "73da67a39f4a040a73b9c6896205ffda5cc598a5038ffb34db001c071c3af206",
+                "probabilities": [
+                  0.06008664518594742,
+                  0.9399133324623108
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "758fb8374b33dde40123abbd8d959d1210260a87e24861dcdf3bee7b5a9a9546",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "79e5fa763afe5bc3d943575caf01b1ec6322d0ba681df064ea702f8770119d79",
+                "probabilities": [
+                  0.020332353189587593,
+                  0.9796676635742188
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "7af2c2cabf2df384fae2189c297c93ab791b3530fb3d32cd1b0ee189f6de0c73",
+                "probabilities": [
+                  0.22270014882087708,
+                  0.7772998809814453
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "7dca8315a88a21ddc453f549cc9e0148494f82eb2e4f210c0c718721670399c3",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "7e303d5dbfbb916101b996a944a2f0cdab7170f61c17ab4640b98b528b857c1e",
+                "probabilities": [
+                  0.9465966820716858,
+                  0.0534033328294754
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "7f9eda85260cc76149fbdc7c543161d1e046bfea4464df633fcb7e00bbabc790",
+                "probabilities": [
+                  0.4687906503677368,
+                  0.531209409236908
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "80ea01f07897e181a416e10f4bdd65be93c5990e25e182bad0bf86898958ef43",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "82c4e306509d2ac53d72f3d072e4b60de177d73d80817235a13f5ba0ebf20e7f",
+                "probabilities": [
+                  0.9933071732521057,
+                  0.006692850962281227
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "845b0161e7d4c3866a7775651694b53529581cb607127a90b1db6036b96dd213",
+                "probabilities": [
+                  0.977022647857666,
+                  0.022977370768785477
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "8a523b3282d4d8ec12d2542bd6a9162cabbfa2ebac9055539e1b594ea4c3a289",
+                "probabilities": [
+                  0.9046505093574524,
+                  0.09534946084022522
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "8a5a549c842309b97688db5959d303c5080c3c5e280391de25619a7fe1ca481f",
+                "probabilities": [
+                  0.2018132209777832,
+                  0.7981867790222168
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "8c872d5a0fb736dcaf1a1dddacec3eb13b2d8c709343324476e4528b1794d712",
+                "probabilities": [
+                  0.9525741338729858,
+                  0.04742587357759476
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "8dc013cbda2f8b876bba3b902bdf230dbf51e79ea4c500abebf80f51440b2fe3",
+                "probabilities": [
+                  0.22270014882087708,
+                  0.7772998809814453
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "8f12279ad777e9228d28737e09cef60d2c0f4a8721bc451a2e3971504e55862b",
+                "probabilities": [
+                  0.5,
+                  0.5
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "90afefa86634d52f5c1f70005dd0a6c18b96d5a298d3e0deee9521ce28079081",
+                "probabilities": [
+                  0.18242551386356354,
+                  0.8175744414329529
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "949d00f18057fb6c401fc9213999b7feaf7aec0e3e5f9d4e38c06216fe011d80",
+                "probabilities": [
+                  0.957912266254425,
+                  0.042087726294994354
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "97916c9014704120480cb0583b24680a8e9ecfdc733a6cac51387cfd5238a594",
+                "probabilities": [
+                  0.9241418242454529,
+                  0.07585817575454712
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "98f333af56801a382c643f4e0aab4969365d3abefa6a66f3f184c7d6cc8c7e7f",
+                "probabilities": [
+                  0.009708477184176445,
+                  0.9902915358543396
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "a197ab63a2b38deae005864c9faecc9a0d4c12daaae42318be4b5d6572e03bef",
+                "probabilities": [
+                  0.9046505093574524,
+                  0.09534946084022522
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "a254596bc908a2c523c094c15f719de1f09c7eb157de0141d5c73d9a413a2f1e",
+                "probabilities": [
+                  0.29421496391296387,
+                  0.7057850360870361
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "abce72e15df855bff9de49287d8e7e3d0fb2ac57cf77d927fe9d2a1cc9577950",
+                "probabilities": [
+                  0.3486451506614685,
+                  0.6513549089431763
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "b501a0b97a27fa3881525a2a79491759e4df5b9fa49b914c217aa96dded5871b",
+                "probabilities": [
+                  0.7549149990081787,
+                  0.24508501589298248
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "bea41028ac37ff612debfc0373a6b5a55fa12d2b315a83f2bb0d5f1e5fe02cc5",
+                "probabilities": [
+                  0.022977370768785477,
+                  0.977022647857666
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "c7fb99ff0fc5e4d7e59db6bd4dc8598eb44263efa2d0af87c3585dca9ba26ff1",
+                "probabilities": [
+                  0.08509904146194458,
+                  0.9149009585380554
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "c9be7a1458a421bb4c6c82bed10551af933c359bd41b1b89d555f0309fcf9c9f",
+                "probabilities": [
+                  0.851952850818634,
+                  0.14804719388484955
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "dad5c2e96b0820ea0d70d05e96fb79d4e0ed98a88f8381bf4854438782f75585",
+                "probabilities": [
+                  0.2689414322376251,
+                  0.7310585379600525
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "dce4c32342f1d4b13711560a819120dd00dd8eb544e718153666af3388b37098",
+                "probabilities": [
+                  0.3486451506614685,
+                  0.6513549089431763
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "e3a6a5ec66a4ac7586e5f0620c533dc9bbfe3e612dd9885e0c5472b33ec8e462",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "e40d37c2b06c2d2ce9b8d2e3d8d4a079fc91bc7f98154993290bf16165a57456",
+                "probabilities": [
+                  0.3775406777858734,
+                  0.622459352016449
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "e99237c330267f9f8307be43d4b1ec712db0e9e50c1d81fd1cd0d7249b96e82a",
+                "probabilities": [
+                  0.4073334336280823,
+                  0.5926666259765625
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "ea41eb7d0047e460bb2ecb464c63aaeba40af74885fb4ab9abbd5f4dee480848",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "eaed4e7637cf9479e251f01cb6796ee2e28a63d7d1521917391793ed9eb5f6d0",
+                "probabilities": [
+                  0.8354835510253906,
+                  0.16451644897460938
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "edec95ec66890f4719c86085ec348821776e3482bb191dbc7023bb2b5937b1fc",
+                "probabilities": [
+                  0.6791787147521973,
+                  0.3208213150501251
+                ],
+                "prediction": 0,
+                "target": 1,
+                "correct": false,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "ee443b247199b990ca4d50e25c06dc1de96fd8a51a64242fbba8273338399e81",
+                "probabilities": [
+                  0.622459352016449,
+                  0.3775406777858734
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "eecb7fb9285f4564a88572b32528387aa7bffeea56d5651449651ce643a5ebee",
+                "probabilities": [
+                  0.14804719388484955,
+                  0.851952850818634
+                ],
+                "prediction": 1,
+                "target": 1,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "ef9330197cf4e6c748a7aee98679a73cc032cf699dca32ec0c9ecd7c348b7ce9",
+                "probabilities": [
+                  0.9740425944328308,
+                  0.02595735713839531
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "f0d5754c8acd04aedc1941d80c97803c126d1baf406d5a453c3a3e4aac83f406",
+                "probabilities": [
+                  0.7772998809814453,
+                  0.22270014882087708
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "fae612b2e6c70faa5797c7fa7609c854c79f182817bffe47817f4e6ee658483a",
+                "probabilities": [
+                  0.8933094143867493,
+                  0.10669060051441193
+                ],
+                "prediction": 0,
+                "target": 0,
+                "correct": true,
+                "family": "vertical",
+                "episode": null,
+                "student_step": 16
+              },
+              {
+                "identity": "fe981d314991bb9e40fc8f51d619d0cdc23f583aae18334dd35fba01cd307215",
+                "probabilities": [
+                  0.43782350420951843,
+                  0.562176525592804
+                ],
+                "prediction": 1,
+                "target": 0,
+                "correct": false,
+                "family": "horizontal",
+                "episode": null,
+                "student_step": 16
+              }
+            ],
+            "metrics": {
+              "n": 64,
+              "accuracy": 0.796875,
+              "nll": 0.3792265702192733,
+              "brier": 0.24624335931055938,
+              "ece10": 0.0899719689041376
+            },
+            "cost": {
+              "text_input_tokens": 16742,
+              "image_tokens": 76150,
+              "output_tokens": 256,
+              "samples": 0,
+              "verifier_calls": 0,
+              "forward_calls": 320,
+              "backward_calls": 64,
+              "optimizer_steps": 16,
+              "wall_seconds": 50.74953178316355,
+              "peak_allocated_mib": 7428.3974609375,
+              "peak_reserved_mib": 7600.0,
+              "process_gpu_mib": 8088.0,
+              "events": 336
+            },
+            "path_cost": {
+              "training_and_checkpoint": {
+                "text_input_tokens": 3334,
+                "image_tokens": 15286,
+                "output_tokens": 0,
+                "samples": 0,
+                "verifier_calls": 0,
+                "forward_calls": 64,
+                "backward_calls": 64,
+                "optimizer_steps": 16,
+                "wall_seconds": 19.794845674186945,
+                "peak_allocated_mib": 7428.3974609375,
+                "peak_reserved_mib": 7600.0,
+                "process_gpu_mib": 8088.0,
+                "events": 80
+              },
+              "endpoint_evaluation": {
+                "text_input_tokens": 3352,
+                "image_tokens": 15216,
+                "output_tokens": 64,
+                "samples": 0,
+                "verifier_calls": 0,
+                "forward_calls": 64,
+                "backward_calls": 0,
+                "optimizer_steps": 0,
+                "wall_seconds": 7.870697060134262,
+                "peak_allocated_mib": 7372.27392578125,
+                "peak_reserved_mib": 7600.0,
+                "process_gpu_mib": 8088.0,
+                "events": 64
+              }
+            },
+            "checkpoint": null,
+            "transitions": {
+              "initially_wrong": 14,
+              "initially_correct": 50,
+              "corrected": 1,
+              "regressed": 0,
+              "correction_rate": 0.07142857142857142,
+              "regression_rate": 0.0,
+              "net_accuracy_change": 0.015625
+            }
+          }
+        ],
+        "updates": [
+          {
+            "step": 1,
+            "loss": 0.39799997955560684,
+            "gradient_norm": 0.4609275162220001
+          },
+          {
+            "step": 2,
+            "loss": 0.4172848779708147,
+            "gradient_norm": 0.2852340340614319
+          },
+          {
+            "step": 3,
+            "loss": 0.4463153500109911,
+            "gradient_norm": 0.33700406551361084
+          },
+          {
+            "step": 4,
+            "loss": 0.4761913139373064,
+            "gradient_norm": 0.3279336392879486
+          },
+          {
+            "step": 5,
+            "loss": 0.48132721707224846,
+            "gradient_norm": 0.35995611548423767
+          },
+          {
+            "step": 6,
+            "loss": 0.391775444149971,
+            "gradient_norm": 0.35677170753479004
+          },
+          {
+            "step": 7,
+            "loss": 0.168474773876369,
+            "gradient_norm": 0.31542184948921204
+          },
+          {
+            "step": 8,
+            "loss": 0.1421986874192953,
+            "gradient_norm": 0.34213337302207947
+          },
+          {
+            "step": 9,
+            "loss": 0.6726128980517387,
+            "gradient_norm": 0.6052089929580688
+          },
+          {
+            "step": 10,
+            "loss": 0.44894568622112274,
+            "gradient_norm": 0.39701494574546814
+          },
+          {
+            "step": 11,
+            "loss": 0.21605387795716524,
+            "gradient_norm": 0.46674108505249023
+          },
+          {
+            "step": 12,
+            "loss": 0.48051525466144085,
+            "gradient_norm": 0.9758422374725342
+          },
+          {
+            "step": 13,
+            "loss": 0.14706607908010483,
+            "gradient_norm": 0.38415127992630005
+          },
+          {
+            "step": 14,
+            "loss": 0.772369846701622,
+            "gradient_norm": 0.9012151956558228
+          },
+          {
+            "step": 15,
+            "loss": 0.4282683730125427,
+            "gradient_norm": 0.830761194229126
+          },
+          {
+            "step": 16,
+            "loss": 0.1943114181049168,
+            "gradient_norm": 0.5255710482597351
+          }
+        ],
+        "adapter_delta_l2": 1.0877704948366895,
+        "initial_state_sha256": "bf3b2f058d9432f9b9fe110ac37d9e13aeac0fd56f037791acf2dacabe292ed8",
+        "final_state_sha256": "33956cd7b017ccf7ff9a56330bb44de15b74d615f53c1020264b9cd0ac36b412",
+        "cost": {
+          "text_input_tokens": 16742,
+          "image_tokens": 76150,
+          "output_tokens": 256,
+          "samples": 0,
+          "verifier_calls": 0,
+          "forward_calls": 320,
+          "backward_calls": 64,
+          "optimizer_steps": 16,
+          "wall_seconds": 50.74953178316355,
+          "peak_allocated_mib": 7428.3974609375,
+          "peak_reserved_mib": 7600.0,
+          "process_gpu_mib": 8088.0,
+          "events": 336
+        }
+      },
+      "support_identities": [
+        "00adb50c28221b44ad5c0541ef2c5a5e5de49a84490c13c8a801d8b81e9db551",
+        "09b0949464d8987861974d6dda371b84581eb149c174ac67b262c26107e68d84",
+        "09c28691352f608bd8c9af714576d16c734a0dff1d93aae380b0e40b1ea583e9",
+        "0b93a05c5454e4cb2d3968895a7aaa745c14352d89224af3323ee9f0ec75c8e9",
+        "0d1c493312e79ac814a43e45db9a0b946b0a2d620f500e9353ae1c69da37d037",
+        "12066bf78a949601bcb62ef5fab3afa623f8ac8ea50c34f9cf3691c8ec0108e7",
+        "167ccb2c79e9587b67fdb4e0967db50c8293579106fc41e8aa5a427378d858ad",
+        "1932b551af1dec9da24daf75a463ff56884b1197a6110be8308abd6f90f70afd",
+        "1b156a7f305beac4495869fe70ce0abfab7f62ba72bfccbd2285328a5a23e42d",
+        "2512a151c5491ecf48acf848c5c04e39c5d854fe6047ee5f5dd0be8e0186efe2",
+        "2b06b47289d0e70e6d75cc6d43d57174c37fc3476981443b1cf23d18a79a7453",
+        "2cce18d923ba2a6e6b59964cfb5f20d411f8018796e58b88937485fdbc8403f4",
+        "2e87934de4680a44719e4e87472d8e8fc69c405529936f45c5fdefd96afbd78f",
+        "34fb8dbdf3f9e501c6a25c9133833c36d654e086a3108475553986e2ee9dedf1",
+        "383846404cafeea8e2852689e8dd3829a26eccc5843960b93d620b5187ed479b",
+        "3b755dffc4b636e267f95198faf4adcbca7ef26054821f404777b26beb4ee69b",
+        "3c13f7300aa5f5f2c5f81acad513a4d31ed000500bad5b332cf7183deba26b5c",
+        "43b9fb6e9ba026ec9a7f9dd32ca5809dbf2e01b2b0df238a9e6f6107ff7c0213",
+        "489811f5b5e52a204c61fceed08106f29e226970597cb8c4f05d46ad0007fbc3",
+        "4e4304c40d2279dd0c3a810a713ad365cabaaf53ee79380a37d320e248fb4233",
+        "55be430cd13b992b02db92e533cc54b323edf41056c9eaf94272c6bac9411d97",
+        "56efa068df47d3e2a432f612fed4592c6fdf7b1bbc4c0f92c394b0b59958cfc9",
+        "5a43dad4592ceb29537c9667c785118d33c6c5d0f14dc3f31e704af278f8021d",
+        "5e63cf0be27518ed317730b5aa71b73cdac6a3d1b4a784ca5e89900fba55754e",
+        "5f24f81e49736d559466e30b10f464e7a61bfe41a1bbcd9b2e3496ae8c5fafe6",
+        "61ddce08fe24eadb19e36902155da8ada556693389eb28e62a098116321b7b21",
+        "63fcb321fb310f3001b87953738380d995bf4e897799d37c4407e704d1d8caf2",
+        "64179e33785886cb424cbaee81f57a35ecdaea832d424999f8f5b6130af141cf",
+        "684ca4526a13374ed6796561926fdbacecba300371ed1412583dbc5c39adba19",
+        "692fe23500854099393961c6b669de4bee5f7cf44daf480021031ed57bd8b6a9",
+        "69da408a104a8cbc944530b7f652e513104ec61f81349077e8eb0e47daa09fe6",
+        "6cd6a753d51c1b20290008a172ce068a74ba64be37fc2098c0b4c33a08436517",
+        "79cb86502c49bb24471abecc188e9d2674b200b1b5f1ac78212ab6b0481dce19",
+        "7d574588758a3b162f1e2b7f8309008a46d0a689d4dfd3e16cf7e061cb243673",
+        "803186eaf9d8ff7f4911c63954f72a6d562a46ac408d07297576214387181109",
+        "8478ad45dd456536420234de24ff4a193d0ac3cbaafd61c2f919616ce2222100",
+        "88bf6ac46045047d0f7bbb510a33fa59ae0485568fd14ce97fa406d88f4d8eab",
+        "89a24ec80368776f84f4e647807449fc431fb116cf2a6b5ed42bfdcdd54df39e",
+        "8acb3395867f674936e1ac32688533400c04f76c8c4b1e119f8293f08680206b",
+        "8ef06b143751745ccb9768910037fa5812eb06fe2d95ae1028e176e09168e9f6",
+        "90f384a36495703823dc615d0244e1f632bcdf8dd438d7b86b2c50ae4bd6045b",
+        "95c5dd5deb1a4803b7aa87f1b7fad9307f7b24c9c5d0b5c848c3b3b384089f3a",
+        "998bf09cb955c5f46044ace3650bdd412cb6625bef33a4dab5408cc9b1420b70",
+        "9d716ccbc40edb52f7d21dd18efe10623760a365707a94cce6f6dfdb376b9e68",
+        "ad2b7406fe9fd35cc2353610914e4d6599767ace0a26b4c0e9ab262498c9fee2",
+        "b297c1999d41bb44b1857333bc0868c8b3c0b43986e5c638f069f15436c9055a",
+        "b2b5484312348b6fd56d0b91584d9a56c7a41a44fb8c82e1771ea5ee90f2ea28",
+        "b47e5c85ad00930776df4e5f9f68e0e52e6c9d4cbf69b647ec3a022720c72575",
+        "bb9dd879b7edeb50237386b0bde3e858565e03a2cef7b60759879c29c6ca4afa",
+        "c275acddf6fbd6adc3c38f887ae082d42c2b8f2e6f4e7e66782897853b374e23",
+        "c633eebf5673db3363795ee2d82ba934257a7c91388829f72e2bd77c4d3051eb",
+        "cb4fbe08d34a136458aad4448febe31faedc2db5d778d0c82c0834635f030449",
+        "cf0614df4f61f869ac02594f3540d487085da1eb327f0fcf0c82bfd72d161c30",
+        "cf3d2874888cc30528481fc07ecb99352071215824bfc8b6920353aff1f707f5",
+        "d5efc73dddf3188b56bdcdc1162ee5c9419907c4bff5b8202b160a260ae4d0ed",
+        "e16013e5a4e4c5929e5b0288ebf9b1ab09149eb2b5c984629389eed9e508a4d6",
+        "e1924ca30c0915d9e2ebc93d4550a8fcb874abd286d9026d7084c50eb3e415da",
+        "e2252bc2b946aadb4b3df7bf496e9c900425bee5e63dd53aae45a02e01c85b8b",
+        "e7ecd6704c11dccd865f7e3e6af2c5f27f4fb1f2aac0692eb66c5fc8b0e12b70",
+        "ea7584bd2547b135f19bae2a912b322cdbf0977f09e03edb217d5be42b7097d6",
+        "f0680e8913a1eafd0d836e1d5dbb991a50ed0baf7ad8160af2931b9eb0d6c9fa",
+        "f30f359fb678b9f5517c7018e57abfc19beaa0398ad5dd386a228829eea54ab3",
+        "f50f4a9a4baf4227b238aab92012c7f6f8d6cbe1a6f4dafaf4ec42e3ab324f23",
+        "f98e69db8d1f1afa67cbd81dda9ff2213612d7d12d8e647fad5ad72cab1b0f0b"
+      ],
+      "query_identities": [
+        "008f6e7299143e540b8d431232d3236e5ddb0613940cdb9cfbfd102ebd253815",
+        "0725bf23e4aff9ddd40d587c14e978384d86484650ba12d9877c5428ade209b5",
+        "07c8f4534799560b70b50a616ed82f7e234490320f26eefaf7a95e795ca99f7e",
+        "0897248da289b9851486aa44a00cd180bf25a9da016361f52956ecd2c7efa173",
+        "0d4e7271771577ba0ab6234e00f73808d4bf5b8600e9ae9a96d19d8d9541491f",
+        "0d802dcb237fb83c9311fb8bac01614032b0be7421c47b8e748b52d635169bc9",
+        "0df5cd45594d4a591a70ac2623e00b802457a6405f878f298e43099bacc2af57",
+        "12fafd51f0b1b2f3ef64324e71aa4dcc29ecadab4f2496319807646b6a936984",
+        "16bb03b8f4509613e629404aa96ca6583132731eba99a47e9eafd8ac117ba62c",
+        "25ee63e0d635122e49ca80ab43b5cc379752a71cddc562176931aebedce02c70",
+        "29cbe5e0fb3648f5bdcc36b8697c027aa262efeef900630d6eda8b631ea61176",
+        "2e60319c7ee64a4df9eb05cf5f072e3e852391f622a40e1fe74789e35feb721b",
+        "38850eda18515eba1cf7bd890aec6d63632e98b56e2fcbcb19816f51cfd9c23f",
+        "3d3ea46edd413528f61031dc6da721b1a83fc8b39d0ea98326f4542494825a64",
+        "43c23edadb3f71b09bb1855910559f108695266c82d4720e9dc35cfc94296ef5",
+        "4ee4dfeb86c9c44d70f12efbbb4470be1788314d64eee5ec41f02e218916d682",
+        "599e956aceae0b1c0ab2e0ea28a158003d43f347b0860ac71788a84f2d4288e2",
+        "5fbe062e24309101a01b45cf05caa12e3cf054f89cefd17904001e86497ef071",
+        "665617f66b26ad374593fbbbb186b226fa8d7157150e3ec333cd2afbea30aa23",
+        "66b8c00d81070db0c9f28bae89e85c4450d3ef40bad4c204942e5fb1a24d5700",
+        "67a93950c6d22f8410d2743cf715ee4b0e99288af6513b7b7cf901ebb605643c",
+        "6be7c8690f70c3f74b4f0d6c03423cf76d56b19753d96e39479c4ec7dd1856c9",
+        "6f3ecb76e0035126738774675316efa851c1e73c8337781faf347f25920a3c1a",
+        "71327d6bb595cbee56509589f215da8681cc02c41f01df8c9f44cc25a816a529",
+        "73da67a39f4a040a73b9c6896205ffda5cc598a5038ffb34db001c071c3af206",
+        "758fb8374b33dde40123abbd8d959d1210260a87e24861dcdf3bee7b5a9a9546",
+        "79e5fa763afe5bc3d943575caf01b1ec6322d0ba681df064ea702f8770119d79",
+        "7af2c2cabf2df384fae2189c297c93ab791b3530fb3d32cd1b0ee189f6de0c73",
+        "7dca8315a88a21ddc453f549cc9e0148494f82eb2e4f210c0c718721670399c3",
+        "7e303d5dbfbb916101b996a944a2f0cdab7170f61c17ab4640b98b528b857c1e",
+        "7f9eda85260cc76149fbdc7c543161d1e046bfea4464df633fcb7e00bbabc790",
+        "80ea01f07897e181a416e10f4bdd65be93c5990e25e182bad0bf86898958ef43",
+        "82c4e306509d2ac53d72f3d072e4b60de177d73d80817235a13f5ba0ebf20e7f",
+        "845b0161e7d4c3866a7775651694b53529581cb607127a90b1db6036b96dd213",
+        "8a523b3282d4d8ec12d2542bd6a9162cabbfa2ebac9055539e1b594ea4c3a289",
+        "8a5a549c842309b97688db5959d303c5080c3c5e280391de25619a7fe1ca481f",
+        "8c872d5a0fb736dcaf1a1dddacec3eb13b2d8c709343324476e4528b1794d712",
+        "8dc013cbda2f8b876bba3b902bdf230dbf51e79ea4c500abebf80f51440b2fe3",
+        "8f12279ad777e9228d28737e09cef60d2c0f4a8721bc451a2e3971504e55862b",
+        "90afefa86634d52f5c1f70005dd0a6c18b96d5a298d3e0deee9521ce28079081",
+        "949d00f18057fb6c401fc9213999b7feaf7aec0e3e5f9d4e38c06216fe011d80",
+        "97916c9014704120480cb0583b24680a8e9ecfdc733a6cac51387cfd5238a594",
+        "98f333af56801a382c643f4e0aab4969365d3abefa6a66f3f184c7d6cc8c7e7f",
+        "a197ab63a2b38deae005864c9faecc9a0d4c12daaae42318be4b5d6572e03bef",
+        "a254596bc908a2c523c094c15f719de1f09c7eb157de0141d5c73d9a413a2f1e",
+        "abce72e15df855bff9de49287d8e7e3d0fb2ac57cf77d927fe9d2a1cc9577950",
+        "b501a0b97a27fa3881525a2a79491759e4df5b9fa49b914c217aa96dded5871b",
+        "bea41028ac37ff612debfc0373a6b5a55fa12d2b315a83f2bb0d5f1e5fe02cc5",
+        "c7fb99ff0fc5e4d7e59db6bd4dc8598eb44263efa2d0af87c3585dca9ba26ff1",
+        "c9be7a1458a421bb4c6c82bed10551af933c359bd41b1b89d555f0309fcf9c9f",
+        "dad5c2e96b0820ea0d70d05e96fb79d4e0ed98a88f8381bf4854438782f75585",
+        "dce4c32342f1d4b13711560a819120dd00dd8eb544e718153666af3388b37098",
+        "e3a6a5ec66a4ac7586e5f0620c533dc9bbfe3e612dd9885e0c5472b33ec8e462",
+        "e40d37c2b06c2d2ce9b8d2e3d8d4a079fc91bc7f98154993290bf16165a57456",
+        "e99237c330267f9f8307be43d4b1ec712db0e9e50c1d81fd1cd0d7249b96e82a",
+        "ea41eb7d0047e460bb2ecb464c63aaeba40af74885fb4ab9abbd5f4dee480848",
+        "eaed4e7637cf9479e251f01cb6796ee2e28a63d7d1521917391793ed9eb5f6d0",
+        "edec95ec66890f4719c86085ec348821776e3482bb191dbc7023bb2b5937b1fc",
+        "ee443b247199b990ca4d50e25c06dc1de96fd8a51a64242fbba8273338399e81",
+        "eecb7fb9285f4564a88572b32528387aa7bffeea56d5651449651ce643a5ebee",
+        "ef9330197cf4e6c748a7aee98679a73cc032cf699dca32ec0c9ecd7c348b7ce9",
+        "f0d5754c8acd04aedc1941d80c97803c126d1baf406d5a453c3a3e4aac83f406",
+        "fae612b2e6c70faa5797c7fa7609c854c79f182817bffe47817f4e6ee658483a",
+        "fe981d314991bb9e40fc8f51d619d0cdc23f583aae18334dd35fba01cd307215"
+      ]
+    }
+  ],
+  "protected_predictions": 0,
+  "not_a_formal_admission_ticket": true,
+  "student_steps": 16,
+  "lr": 0.0001,
+  "cost": {
+    "text_input_tokens": 23446,
+    "image_tokens": 106582,
+    "output_tokens": 384,
+    "samples": 0,
+    "verifier_calls": 0,
+    "forward_calls": 448,
+    "backward_calls": 64,
+    "optimizer_steps": 16,
+    "wall_seconds": 68.86733924550936,
+    "peak_allocated_mib": 7428.3974609375,
+    "peak_reserved_mib": 7600.0,
+    "process_gpu_mib": 8088.0,
+    "events": 465
+  }
+}

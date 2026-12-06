@@ -1,0 +1,144 @@
+{
+  "models": {
+    "language": {
+      "model": "Qwen/Qwen3-4B",
+      "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+      "files_verified": 13,
+      "checks": [
+        {
+          "file": ".gitattributes",
+          "official_digest_verified": true
+        },
+        {
+          "file": "LICENSE",
+          "official_digest_verified": true
+        },
+        {
+          "file": "README.md",
+          "official_digest_verified": true
+        },
+        {
+          "file": "config.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "generation_config.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "merges.txt",
+          "official_digest_verified": true
+        },
+        {
+          "file": "model-00001-of-00003.safetensors",
+          "official_digest_verified": true
+        },
+        {
+          "file": "model-00002-of-00003.safetensors",
+          "official_digest_verified": true
+        },
+        {
+          "file": "model-00003-of-00003.safetensors",
+          "official_digest_verified": true
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "tokenizer.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "tokenizer_config.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "vocab.json",
+          "official_digest_verified": true
+        }
+      ]
+    },
+    "vision": {
+      "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3",
+      "files_verified": 14,
+      "checks": [
+        {
+          "file": ".gitattributes",
+          "official_digest_verified": true
+        },
+        {
+          "file": "LICENSE",
+          "official_digest_verified": true
+        },
+        {
+          "file": "README.md",
+          "official_digest_verified": true
+        },
+        {
+          "file": "chat_template.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "config.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "generation_config.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "merges.txt",
+          "official_digest_verified": true
+        },
+        {
+          "file": "model-00001-of-00002.safetensors",
+          "official_digest_verified": true
+        },
+        {
+          "file": "model-00002-of-00002.safetensors",
+          "official_digest_verified": true
+        },
+        {
+          "file": "model.safetensors.index.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "preprocessor_config.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "tokenizer.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "tokenizer_config.json",
+          "official_digest_verified": true
+        },
+        {
+          "file": "vocab.json",
+          "official_digest_verified": true
+        }
+      ]
+    }
+  },
+  "official_code": {
+    "qwen3": {
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.51.3/src/transformers/models/qwen3/modeling_qwen3.py",
+      "sha256": "704c914530530a1acb0b443add1f520404e3ac2c28c0ab7e16f80f86cfe8ccb2",
+      "matches_official_tag": true
+    },
+    "qwen2_5_vl": {
+      "url": "https://raw.githubusercontent.com/huggingface/transformers/v4.51.3/src/transformers/models/qwen2_5_vl/modeling_qwen2_5_vl.py",
+      "sha256": "72bdd5615b7527543ea7e6d69fbe194c40bddd94cab13e2e83696ff1cfb10719",
+      "matches_official_tag": true
+    },
+    "peft_lora": {
+      "url": "https://raw.githubusercontent.com/huggingface/peft/v0.15.2/src/peft/tuners/lora/layer.py",
+      "sha256": "a980921cdaca59a19ff631ffbbe29069dc6bb6a88d42ad119bc949b35a8ae1ff",
+      "matches_official_tag": true
+    }
+  },
+  "status": "passed"
+}

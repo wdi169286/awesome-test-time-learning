@@ -1,0 +1,15 @@
+{
+  "model": "Qwen/Qwen3-1.7B",
+  "checkpoint": "/home/featurize/work/ttl_ch8_20261204/models/Qwen--Qwen3-1.7B",
+  "answer_space": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "chain_of_thought": false,
+  "scope": "study-defined constrained-answer group-relative policy gradient; not reproduction of TTRL/TTRSD scores",
+  "feedback": "Exact program/scene-count reward is privileged and compared within feedback strata; corrupted verifier changes one quarter of adaptation IDs",
+  "cost": "Equal group size and feedback accounting; backward compute is additional. No wall-time equality claim.",
+  "peak_cuda_mib": 3926.50732421875
+}

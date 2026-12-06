@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "source_hashes": {
+    "native.py": "8b849c03735c0559823b6dc02078a1ab1c56e678a846b8c713e144f7f80c7576",
+    "common.py": "7514a3378f206458105a25dc3519d4dd7450a5429ff6b483301cd186df5f9b9b",
+    "PROTOCOL.json": "163603adbce7147cc4d98f9b143accdc9c80fb806832c6a8763af845dfd6ad4f"
+  },
+  "checks": [
+    "exact_squared_loss_gradient",
+    "outer_key_finite_difference",
+    "outer_value_finite_difference",
+    "outer_initialization_finite_difference",
+    "structural_rule_split",
+    "GF2_support_identifiability",
+    "query_access_boundary",
+    "support_query_identity_checks"
+  ]
+}

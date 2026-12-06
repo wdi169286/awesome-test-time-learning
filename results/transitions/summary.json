@@ -1,0 +1,928 @@
+{
+  "status": "complete",
+  "analysis": "post_hoc_error_transition_diagnostic",
+  "model_calls": 0,
+  "training_runs": 0,
+  "independent_units": "three adapter seeds crossed with 128 shared identities per split; 384 state-query pairs are not 384 independent examples",
+  "bootstrap": {
+    "draws": 3000,
+    "seed": 9271,
+    "scheme": "crossed seed-by-identity, with all transition metrics using the same resamples",
+    "conditional_rates": "Undefined denominator draws omitted only for that conditional rate and counted explicitly; net gain always uses every draw"
+  },
+  "code_sha256": "5838a938ab04d536190d72e6a95bfec0584d6272e927298d0f2de47a758af396",
+  "inputs": [
+    {
+      "job": "feedback_00_main_v2",
+      "records_sha256": "38fd8263721e6e79e2f954c9921c9cbb805ce7eebb4c75b9eaa9a61ebd74154a",
+      "binding_sha256": "b8f1f162246263f3b02b77d74e3307528e6724cecf25684fabe6767dc7500bfc",
+      "cohort_offset": 3000000,
+      "source_hashes": {
+        "e3.py": "2322da8ddbe56365cff1393769cfde7b0688d1f51a75631c8a3469e20180d1ea",
+        "pipeline.py": "442f9b149d4eab0843877cc6de298cdb027171e34befdd99ac72094ae4f6bcbd",
+        "e3_language.py": "f028e7c8d986be1f92c7ad2149b4035ac1985b34a9837a9f9ddb9f97e9fe4718",
+        "e1.py": "672d84a51290c703f50081e3d48ac076b10dbde1f8c886cc82c0766b41838530",
+        "models.py": "4b98c8febc82d7b582542ac59e277bcf2c1669fc052a4ba9002705b86dc1c8cd",
+        "e4.py": "8842b6ba548a3ff2b40d8ef784ac7187a0a5ef58660a2d4546097c40961691f3",
+        "e2_vision.py": "5aded4f7b9dfbafcb16b10f323a37b2517cd752a5335b88ff14dde2635745713",
+        "core.py": "d5f5f86c93f77dd5f18aeb788ff0ed6058cae44d9fc85162f2b5d8dd1a37cc7e",
+        "e4_robot.py": "20d5cd1c97c56e1ea37f56aa81f0832bddcdd63387cb244f4cfed0ce67fd6713",
+        "assets.py": "8b99ec18aba1edad27b22f462684171b59c452d2eb7b05ae426bd677830d9a4c",
+        "test_invariants.py": "2f593198a0cb05dba5a5c63660031d4509fac8989c0901fe4fd1c7c96a65420e",
+        "analyze.py": "dc580feee9eeb4c769b42c7b8aec3efd3ce841533d867f4464f8410c4fb44527",
+        "e2_language.py": "fdcf9caf63db8dc2b5566c2f2f0de71116f072e6bd599b9a9fa1088e7220c7d4"
+      }
+    },
+    {
+      "job": "feedback_vision_00_main_v3",
+      "records_sha256": "d9d32285e94f81e25590c73bb218d1a8adb51513074bb49c5de126e1f29d610c",
+      "binding_sha256": "b8647dd6c198b5d2690ef185ffdd4016657388d19007bcc26737ff564b3b7090",
+      "cohort_offset": 3000000,
+      "source_hashes": {
+        "models.py": "ef447fa039358aac19427f05d3bb7d95430ce9111b509c7eb4f26449aacf2586",
+        "e3_language.py": "f028e7c8d986be1f92c7ad2149b4035ac1985b34a9837a9f9ddb9f97e9fe4718",
+        "test_invariants.py": "4845c02b51c69d55695c5a82d69a3afbaf072a9a42883b666800abd4332ec6cb",
+        "collect.py": "0163a56c98e1386dd1c40844533b9d4f8c4b496fdd5bb1de6c9eebdc24f2c7c5",
+        "prepare_streams.py": "cfd2684524d8885db3874dcc84a14ae5fc2d11f17dbd25b45ff7c287d48cf4dc",
+        "analyze.py": "42a363f376f37f52c7838f5fc8771972d51a363b98f75d283993ffcc8d469a8b",
+        "e4_robot.py": "20d5cd1c97c56e1ea37f56aa81f0832bddcdd63387cb244f4cfed0ce67fd6713",
+        "e1.py": "672d84a51290c703f50081e3d48ac076b10dbde1f8c886cc82c0766b41838530",
+        "pipeline.py": "aa66cb4fc02f24fa76d098a8a6fe458c6929c85e84593e9d71c29a42fa0ea190",
+        "download_assets.py": "d53424e76f63dde9cdaee9a7f2624ca575916dab69fa1ba39bc0090595e770df",
+        "e3.py": "2322da8ddbe56365cff1393769cfde7b0688d1f51a75631c8a3469e20180d1ea",
+        "core.py": "d5f5f86c93f77dd5f18aeb788ff0ed6058cae44d9fc85162f2b5d8dd1a37cc7e",
+        "e2_language.py": "fdcf9caf63db8dc2b5566c2f2f0de71116f072e6bd599b9a9fa1088e7220c7d4",
+        "e2_vision.py": "5aded4f7b9dfbafcb16b10f323a37b2517cd752a5335b88ff14dde2635745713",
+        "e4.py": "8842b6ba548a3ff2b40d8ef784ac7187a0a5ef58660a2d4546097c40961691f3",
+        "assets.py": "8b99ec18aba1edad27b22f462684171b59c452d2eb7b05ae426bd677830d9a4c"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "modality": "text",
+      "feedback": "agreement",
+      "split": "fresh",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.2734375,
+      "updated_accuracy": 0.2421875,
+      "counts": {
+        "correct_correct": 33,
+        "correct_wrong": 72,
+        "wrong_correct": 60,
+        "wrong_wrong": 219,
+        "base_correct": 105,
+        "base_wrong": 279,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.21505376344086022,
+          "ci95": [
+            0.13186813186813187,
+            0.29885353714895135
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.6857142857142857,
+          "ci95": [
+            0.53125,
+            0.8378378378378378
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.15625,
+          "ci95": [
+            0.09375,
+            0.21875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.1875,
+          "ci95": [
+            0.125,
+            0.2578125
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": -0.03125,
+          "ci95": [
+            -0.1328125,
+            0.0703125
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "text",
+      "feedback": "agreement",
+      "split": "shift",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.2265625,
+      "updated_accuracy": 0.34375,
+      "counts": {
+        "correct_correct": 0,
+        "correct_wrong": 87,
+        "wrong_correct": 132,
+        "wrong_wrong": 165,
+        "base_correct": 87,
+        "base_wrong": 297,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.4444444444444444,
+          "ci95": [
+            0.3465346534653465,
+            0.5445769576957697
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 1.0,
+          "ci95": [
+            0.9018553723227043,
+            1.0
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "one_sided_95_identity_event_bound; conditional_on_trained_seeds_and_iid_queries",
+          "bootstrap_ci95": [
+            1.0,
+            1.0
+          ],
+          "bound_event": "any_observed_seed_nontransition",
+          "bound_identities": 29
+        },
+        "corrected_mass": {
+          "mean": 0.34375,
+          "ci95": [
+            0.265625,
+            0.4296875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.2265625,
+          "ci95": [
+            0.15625,
+            0.296875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": 0.1171875,
+          "ci95": [
+            -0.0078125,
+            0.25
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "text",
+      "feedback": "verifier",
+      "split": "fresh",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.2734375,
+      "updated_accuracy": 0.2421875,
+      "counts": {
+        "correct_correct": 33,
+        "correct_wrong": 72,
+        "wrong_correct": 60,
+        "wrong_wrong": 219,
+        "base_correct": 105,
+        "base_wrong": 279,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.21505376344086022,
+          "ci95": [
+            0.13186813186813187,
+            0.29885353714895135
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.6857142857142857,
+          "ci95": [
+            0.53125,
+            0.8378378378378378
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.15625,
+          "ci95": [
+            0.09375,
+            0.21875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.1875,
+          "ci95": [
+            0.125,
+            0.2578125
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": -0.03125,
+          "ci95": [
+            -0.1328125,
+            0.0703125
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "text",
+      "feedback": "verifier",
+      "split": "shift",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.2265625,
+      "updated_accuracy": 0.3359375,
+      "counts": {
+        "correct_correct": 1,
+        "correct_wrong": 86,
+        "wrong_correct": 128,
+        "wrong_wrong": 169,
+        "base_correct": 87,
+        "base_wrong": 297,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.43097643097643096,
+          "ci95": [
+            0.3333333333333333,
+            0.53125
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.9885057471264368,
+          "ci95": [
+            0.9411764705882353,
+            1.0
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.3333333333333333,
+          "ci95": [
+            0.2526041666666667,
+            0.421875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.22395833333333334,
+          "ci95": [
+            0.15625,
+            0.296875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": 0.109375,
+          "ci95": [
+            -0.015625,
+            0.2421875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "text",
+      "feedback": "corrupted_verifier",
+      "split": "fresh",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.2734375,
+      "updated_accuracy": 0.2604166666666667,
+      "counts": {
+        "correct_correct": 72,
+        "correct_wrong": 33,
+        "wrong_correct": 28,
+        "wrong_wrong": 251,
+        "base_correct": 105,
+        "base_wrong": 279,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.1003584229390681,
+          "ci95": [
+            0.017539290935672514,
+            0.21876905487804885
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.3142857142857143,
+          "ci95": [
+            0.058823529411764705,
+            0.6756756756756757
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.07291666666666667,
+          "ci95": [
+            0.013020833333333334,
+            0.15885416666666666
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.0859375,
+          "ci95": [
+            0.015625,
+            0.1953125
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": -0.013020833333333315,
+          "ci95": [
+            -0.08072916666666667,
+            0.044270833333333336
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "text",
+      "feedback": "corrupted_verifier",
+      "split": "shift",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.2265625,
+      "updated_accuracy": 0.2682291666666667,
+      "counts": {
+        "correct_correct": 58,
+        "correct_wrong": 29,
+        "wrong_correct": 45,
+        "wrong_wrong": 252,
+        "base_correct": 87,
+        "base_wrong": 297,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.15151515151515152,
+          "ci95": [
+            0.0,
+            0.44765306122448995
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.3333333333333333,
+          "ci95": [
+            0.0,
+            1.0
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.1171875,
+          "ci95": [
+            0.0,
+            0.3515625
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.07552083333333333,
+          "ci95": [
+            0.0,
+            0.21875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": 0.041666666666666685,
+          "ci95": [
+            0.0,
+            0.1563151041666669
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "vision",
+      "feedback": "agreement",
+      "split": "fresh",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.375,
+      "updated_accuracy": 0.2552083333333333,
+      "counts": {
+        "correct_correct": 58,
+        "correct_wrong": 86,
+        "wrong_correct": 40,
+        "wrong_wrong": 200,
+        "base_correct": 144,
+        "base_wrong": 240,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.16666666666666666,
+          "ci95": [
+            0.06492459153749476,
+            0.28071884256094787
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.5972222222222222,
+          "ci95": [
+            0.31815410199556543,
+            0.9433962264150944
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.10416666666666667,
+          "ci95": [
+            0.0390625,
+            0.17708333333333334
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.22395833333333334,
+          "ci95": [
+            0.1171875,
+            0.359375
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": -0.11979166666666669,
+          "ci95": [
+            -0.2265625,
+            -0.02858072916666643
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "vision",
+      "feedback": "agreement",
+      "split": "shift",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.3671875,
+      "updated_accuracy": 0.2708333333333333,
+      "counts": {
+        "correct_correct": 51,
+        "correct_wrong": 90,
+        "wrong_correct": 53,
+        "wrong_wrong": 190,
+        "base_correct": 141,
+        "base_wrong": 243,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.21810699588477367,
+          "ci95": [
+            0.1125,
+            0.3166718106995885
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.6382978723404256,
+          "ci95": [
+            0.42,
+            0.8800238095238097
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.13802083333333334,
+          "ci95": [
+            0.0703125,
+            0.20572916666666666
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.234375,
+          "ci95": [
+            0.140625,
+            0.34375
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": -0.09635416666666669,
+          "ci95": [
+            -0.1953125,
+            0.0
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "vision",
+      "feedback": "verifier",
+      "split": "fresh",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.375,
+      "updated_accuracy": 0.5598958333333334,
+      "counts": {
+        "correct_correct": 137,
+        "correct_wrong": 7,
+        "wrong_correct": 78,
+        "wrong_wrong": 162,
+        "base_correct": 144,
+        "base_wrong": 240,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.325,
+          "ci95": [
+            0.21810699588477367,
+            0.4398194444444445
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.04861111111111111,
+          "ci95": [
+            0.0,
+            0.12
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.203125,
+          "ci95": [
+            0.13020833333333334,
+            0.2786458333333333
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.018229166666666668,
+          "ci95": [
+            0.0,
+            0.046875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": 0.18489583333333337,
+          "ci95": [
+            0.109375,
+            0.265625
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "vision",
+      "feedback": "verifier",
+      "split": "shift",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.3671875,
+      "updated_accuracy": 0.5703125,
+      "counts": {
+        "correct_correct": 141,
+        "correct_wrong": 0,
+        "wrong_correct": 78,
+        "wrong_wrong": 165,
+        "base_correct": 141,
+        "base_wrong": 243,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.32098765432098764,
+          "ci95": [
+            0.21428571428571427,
+            0.44050032175032183
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.06175013471082447
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "one_sided_95_identity_event_bound; conditional_on_trained_seeds_and_iid_queries",
+          "bootstrap_ci95": [
+            0.0,
+            0.0
+          ],
+          "bound_event": "any_observed_seed_transition",
+          "bound_identities": 47
+        },
+        "corrected_mass": {
+          "mean": 0.203125,
+          "ci95": [
+            0.1328125,
+            0.2890625
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.0,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": 0.203125,
+          "ci95": [
+            0.1328125,
+            0.2890625
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "vision",
+      "feedback": "corrupted_verifier",
+      "split": "fresh",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.375,
+      "updated_accuracy": 0.5,
+      "counts": {
+        "correct_correct": 130,
+        "correct_wrong": 14,
+        "wrong_correct": 62,
+        "wrong_wrong": 178,
+        "base_correct": 144,
+        "base_wrong": 240,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.25833333333333336,
+          "ci95": [
+            0.15384615384615385,
+            0.3717948717948718
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.09722222222222222,
+          "ci95": [
+            0.0,
+            0.23129251700680273
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.16145833333333334,
+          "ci95": [
+            0.09375,
+            0.23697916666666666
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.036458333333333336,
+          "ci95": [
+            0.0,
+            0.08854166666666667
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": 0.125,
+          "ci95": [
+            0.0234375,
+            0.21875
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    },
+    {
+      "modality": "vision",
+      "feedback": "corrupted_verifier",
+      "split": "shift",
+      "seeds": [
+        6201,
+        6202,
+        6203
+      ],
+      "identities": 128,
+      "frozen_accuracy": 0.3671875,
+      "updated_accuracy": 0.5338541666666666,
+      "counts": {
+        "correct_correct": 135,
+        "correct_wrong": 6,
+        "wrong_correct": 70,
+        "wrong_wrong": 173,
+        "base_correct": 141,
+        "base_wrong": 243,
+        "paired_state_queries": 384
+      },
+      "metrics": {
+        "correction": {
+          "mean": 0.2880658436213992,
+          "ci95": [
+            0.19678199979404798,
+            0.3880640913081651
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "regression": {
+          "mean": 0.0425531914893617,
+          "ci95": [
+            0.0,
+            0.13728264890862016
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0,
+          "interval_method": "crossed_percentile_95"
+        },
+        "corrected_mass": {
+          "mean": 0.18229166666666666,
+          "ci95": [
+            0.12233072916666668,
+            0.25
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "introduced_mass": {
+          "mean": 0.015625,
+          "ci95": [
+            0.0,
+            0.052083333333333336
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        },
+        "net_gain": {
+          "mean": 0.16666666666666663,
+          "ci95": [
+            0.09114583333333333,
+            0.24739583333333334
+          ],
+          "valid_bootstrap_draws": 3000,
+          "undefined_bootstrap_draws": 0
+        }
+      }
+    }
+  ],
+  "interpretation": "Conditional correction and regression rates have different denominators. Net gain equals corrected mass minus introduced mass, or (1-base_accuracy)*correction-base_accuracy*regression. Single-update transitions do not measure compounding or an improved improver."
+}

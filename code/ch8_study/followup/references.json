@@ -1,0 +1,16 @@
+{
+  "scope": "The remaining frozen studies are E4 frozen-context retrieval and E5A fixed-controller evidence transfer, not reproductions of source headline scores.",
+  "official_implementations": [
+    {"component": "Qwen3-4B weights, tokenizer, chat template, non-thinking interface", "url": "https://huggingface.co/Qwen/Qwen3-4B", "revision": "1cfa9a7208912126459214e8b04321603b3df60c", "implementation": "transformers==4.51.3 AutoModelForCausalLM"},
+    {"component": "Qwen2.5-VL-3B weights, processor, multimodal chat and forward", "url": "https://huggingface.co/Qwen/Qwen2.5-VL-3B-Instruct", "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3", "implementation": "transformers==4.51.3 Qwen2_5_VLForConditionalGeneration"},
+    {"component": "LoRA initialization, injection and state serialization", "url": "https://huggingface.co/docs/peft/v0.15.2/en/package_reference/lora", "implementation": "peft==0.15.2 LoraConfig/get_peft_model/get_peft_model_state_dict/set_peft_model_state_dict"},
+    {"component": "VSR author annotations", "url": "https://github.com/cambridgeltl/visual-spatial-reasoning", "dataset": "cambridgeltl/vsr_random", "revision": "b2053328fafdd018ff56cf1dfa9643caaa4e69b8"}
+  ],
+  "mechanism_references": [
+    {"paper": "Beyond Self-Consistency: Recursive Self-Improvement at Test Time", "url": "https://arxiv.org/abs/2611.30965v1", "adopted": "Separate current and initial evidence/reference producers", "boundary": "E5A uses the survey's frozen verified-label LoRA controller, not the TT-RSI objective, refinement schedule or published benchmark setting"},
+    {"paper": "Waiting for Godel: Do Self-Improving Agents Improve at Improving?", "url": "https://arxiv.org/abs/2612.06167v1", "adopted": "Common target learner and equal informed-history access", "boundary": "Our controlled evidence transfer is not a reproduction of harness editing or a test of sustained recursion"},
+    {"paper": "TTRL: Test-Time Reinforcement Learning", "url": "https://arxiv.org/abs/2504.16084v3", "adopted": "Feedback dependence motivates the retained E4 study", "boundary": "The historical study-defined GRPO cohorts are reused unchanged; no new GRPO reproduction or retuning is performed"}
+  ],
+  "study_defined_components": ["fixed factor crossings", "custom same/new-relation VSR partition", "hard-label producer exchange", "fixed-controller verified-label SFT", "frozen joint-feature retrieval/context reuse", "common-history and memory-cleared controls", "paired crossed seed/episode/query analysis"],
+  "parameter_authority": "../followup_protocol.json plus implementation_parameters.json. Official backend sources are hashed at runtime. None of the study-defined components is mislabeled as an official source implementation."
+}

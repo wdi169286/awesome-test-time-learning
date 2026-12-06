@@ -1,0 +1,22 @@
+name: Paper addition or correction
+description: Add a primary reference or correct its mechanism, metadata or evidence scope.
+title: "[Reference] "
+body:
+  - type: input
+    id: primary
+    attributes:
+      label: Primary paper URL
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Proposed addition or correction
+      description: Include the update/read interface, source/deployment phase, evidence scope and any official implementation.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Supporting location
+      description: Give the version, page, section, table or code location supporting the change.

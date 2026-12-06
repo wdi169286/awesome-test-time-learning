@@ -1,0 +1,12 @@
+{
+  "path": "/home/featurize/work/normality_survey_20261128/full_mvtec_v1/weights/ViT-B-32.pt",
+  "sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af",
+  "classes": [
+    "red ball",
+    "blue box"
+  ],
+  "official_tpt": "/home/featurize/work/ttt_survey_20261128/extensions_20261129_v3/official_sources/TPT",
+  "selection": "fixed from initial logits, separately per evidence condition",
+  "seeds": "augmentation seeds; no independent source training",
+  "peak_cuda_mib": 612.220703125
+}

@@ -1,0 +1,225 @@
+{
+  "protocol": {
+    "id": "ttl_ch8_20261204_v2",
+    "status": "frozen_design_engineering_pilots_excluded",
+    "seeds": [
+      6201,
+      6202,
+      6203
+    ],
+    "stream_seeds": [
+      6301,
+      6302,
+      6303,
+      6304,
+      6305
+    ],
+    "bootstrap_draws": 3000,
+    "E1": {
+      "bits": 8,
+      "support": 32,
+      "queries": 16,
+      "steps": 4000,
+      "batch": 32,
+      "lr": 0.002,
+      "inner_steps": 4,
+      "episodes": 160,
+      "source_modes": [
+        "conventional",
+        "recall",
+        "task",
+        "joint"
+      ],
+      "inputs": [
+        "symbols",
+        "rendered_symbols"
+      ],
+      "competence_threshold": 0.75
+    },
+    "E2_language": {
+      "models": [
+        "Qwen/Qwen3-1.7B",
+        "Qwen/Qwen3-0.6B"
+      ],
+      "relations": 30,
+      "draws": 3,
+      "support": 10,
+      "queries": 16,
+      "updates": 4,
+      "lr": 0.001,
+      "rank": 8,
+      "conditions": [
+        "identifying",
+        "ambiguous",
+        "misleading"
+      ]
+    },
+    "E2_vision": {
+      "backbones": [
+        "ViT-B/32",
+        "RN50"
+      ],
+      "scenes": 500,
+      "views": 64,
+      "selection": 0.1,
+      "updates": 4,
+      "lr": 0.005,
+      "contexts": 4,
+      "natural_images": 500
+    },
+    "E3": {
+      "mechanisms": [
+        "tda",
+        "prototype",
+        "prompt"
+      ],
+      "strategies": [
+        "retain",
+        "reset",
+        "decay",
+        "selective"
+      ],
+      "schedules": [
+        "AAAA",
+        "AABB",
+        "ABBA",
+        "ABAB"
+      ],
+      "domain_change": [
+        false,
+        true
+      ],
+      "task_change": [
+        false,
+        true
+      ],
+      "images_per_domain": 600,
+      "stream_per_domain": 400,
+      "probes_per_domain": 200,
+      "entry_capacity": 40,
+      "decay_tau": 200.0,
+      "task_prompt": "semantic class names with an explicit output-label codebook",
+      "prototype_scope": "study-defined centroid readout over the same confidence-selected bounded pool; not compressed PTA reproduction",
+      "prompt_scope": "official TPT context parameters with study-defined persistence, not DynaPrompt reproduction",
+      "prompt_boundary_decay": 0.5,
+      "read_control": "rebind semantic class IDs of the exact retained pool to the supplied current output codebook, with original prequential replay parity checked"
+    },
+    "E4": {
+      "text_model": "Qwen/Qwen3-1.7B",
+      "vision_model": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "feedback": [
+        "agreement",
+        "verifier",
+        "corrupted_verifier"
+      ],
+      "adaptation_instances": 128,
+      "evaluation_instances": 128,
+      "group_size": 8,
+      "updates": 32,
+      "batch": 4,
+      "lr": 0.0001,
+      "rank": 8,
+      "clip": 0.2,
+      "kl": 0.02,
+      "epochs_per_batch": 2,
+      "temperature": 0.8,
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "scope": "study-defined constrained-answer group-relative policy gradient; not reproduction of TTRL/TTRSD scores",
+      "robot": {
+        "tasks": [
+          "VideoUnmaskSwap",
+          "PickHighlight"
+        ],
+        "train_dataset": "train",
+        "train_identities": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "validation_identities": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "test_identities": 50,
+        "population": 8,
+        "generations": 4,
+        "residual_scale": 0.015,
+        "learning_rate": 0.01,
+        "parameters": 14,
+        "scope": "new bounded linear joint-action residual policy fitted by antithetic ES using official completion rewards; base VLA frozen",
+        "execution_horizon": 16,
+        "max_steps": 1300,
+        "sigma": 0.1
+      },
+      "text_interface": "official chat template, enable_thinking=False, first answer token",
+      "cohort_offset": 3000000,
+      "amendment": "Initial text interface diagnostic retained; v2 uses official chat interface and disjoint adaptation/evaluation instances after implementation audit"
+    },
+    "reporting": {
+      "independent_units": "source/update seed crossed with relation/scene/stream/episode identity; views, tokens and action steps are not repetitions",
+      "primary": "paired task effects and 95% crossed bootstrap CI, plus mean and SD over three independent update/source seeds",
+      "claims": "No significance declaration from three seed means; no practical equivalence from a CI including zero",
+      "old_results": "preserved with original five-seed or single-checkpoint scope, never relabeled as three-seed results",
+      "figures": "one interaction figure from completed E1/E3 records; no schematic treated as data",
+      "compute": "record sampling, feedback, wall-time, optimizer steps, peak CUDA allocation separately; do not claim wall-time matching without measured coverage"
+    },
+    "compatibility": "E1, E2 and E3 numerical designs and the robot design are unchanged from v1; static E4 interface and cohorts amended transparently.",
+    "E3_language": {
+      "model": "Qwen/Qwen3-1.7B",
+      "rank_per_slot": 4,
+      "slots": 2,
+      "schedule": "ABBA",
+      "updates_per_phase": 4,
+      "lr": 0.001,
+      "boundary_decay": 0.5,
+      "optimizer_reset_each_phase": true,
+      "probe_access": [
+        "context",
+        "state_only"
+      ]
+    },
+    "optimizer_defaults": {
+      "E1": "Adam betas=(0.9,0.999), eps=1e-8, weight_decay=0",
+      "contextual_and_feedback": "AdamW betas=(0.9,0.999), eps=1e-8, weight_decay=0",
+      "TPT": "AdamW default weight_decay=0.01; grad scaler initial_scale=1000"
+    }
+  },
+  "source_hashes": {
+    "pipeline.py": "5182a50829ef1782b3280afe6e922af83fdca5e7769ba5c8d4fae8d33e5b097c",
+    "download_assets.py": "d53424e76f63dde9cdaee9a7f2624ca575916dab69fa1ba39bc0090595e770df",
+    "e4.py": "8842b6ba548a3ff2b40d8ef784ac7187a0a5ef58660a2d4546097c40961691f3",
+    "models.py": "ef447fa039358aac19427f05d3bb7d95430ce9111b509c7eb4f26449aacf2586",
+    "e1.py": "672d84a51290c703f50081e3d48ac076b10dbde1f8c886cc82c0766b41838530",
+    "e2_language.py": "fdcf9caf63db8dc2b5566c2f2f0de71116f072e6bd599b9a9fa1088e7220c7d4",
+    "e3.py": "53ced93e2b359d68719d35dd343964e933b87f55800ea6c3048ce9855e4b9196",
+    "e2_vision.py": "2425b9be50faf8545166531aef157135234589e68209c1195f56f8ba33de3225",
+    "core.py": "d5f5f86c93f77dd5f18aeb788ff0ed6058cae44d9fc85162f2b5d8dd1a37cc7e",
+    "e3_read_control.py": "02f6aa3cddf913297d546f475146784864bed2b1f83d6837d5e60be78db6b4a5",
+    "collect.py": "a006ef566d8e8f7c294789f824831ad8bcd406dc7b9b9fc29df0b920e05f6c49",
+    "test_invariants.py": "4845c02b51c69d55695c5a82d69a3afbaf072a9a42883b666800abd4332ec6cb",
+    "assets.py": "8b99ec18aba1edad27b22f462684171b59c452d2eb7b05ae426bd677830d9a4c",
+    "e3_language.py": "f028e7c8d986be1f92c7ad2149b4035ac1985b34a9837a9f9ddb9f97e9fe4718",
+    "analyze.py": "9a8e6e5c56097d9c52a0b11a687304587b065603b9f8c5e2432e1c2d0cd7ad92",
+    "prepare_streams.py": "cfd2684524d8885db3874dcc84a14ae5fc2d11f17dbd25b45ff7c287d48cf4dc",
+    "e4_robot.py": "20d5cd1c97c56e1ea37f56aa81f0832bddcdd63387cb244f4cfed0ce67fd6713"
+  },
+  "protocol_sha256": "b603b626932a823ecab47ea9f51b2ba30dac516987a9d3f9274e14b39db8034b"
+}

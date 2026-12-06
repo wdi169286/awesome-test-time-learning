@@ -1,0 +1,338 @@
+{
+  "version": "followup-freeze-v2-20261205",
+  "status": "source_development_candidate_frozen_before_any_v2_inference",
+  "external_preregistration": false,
+  "formal_new_results": 0,
+  "question": "Does an evolved evidence producer improve subsequent learning on the same reset learner, with the update controller fixed?",
+  "historical": {
+    "E1": "complete; compact compatibility diagnostic; no new variants",
+    "E2": "complete; natural-image factorial primary; near-chance language diagnostic retained",
+    "E3": "complete; TDA applicability and bounded language/robot examples primary; no expansion",
+    "E4": "Complete; strong frozen-context follow-up also complete, 768 retained predictions; reused from immutable v1, no rerun"
+  },
+  "scope": {
+    "required": [
+      "E5A language complete fixed-controller matrix"
+    ],
+    "excluded_from_core": [
+      "E5B mutable controller",
+      "agreement-feedback evolution",
+      "loop continuation",
+      "VLA RSI",
+      "new E1 variants",
+      "new robot residual methods"
+    ]
+  },
+  "models": {
+    "Qwen/Qwen3-4B": "1cfa9a7208912126459214e8b04321603b3df60c",
+    "Qwen/Qwen2.5-VL-3B-Instruct": "66285546d2b821cf421d4f5eb2576359d3770cd3"
+  },
+  "evolution_seeds": [
+    7201,
+    7202,
+    7203
+  ],
+  "data_seed": 8401,
+  "bootstrap_seed": 9271,
+  "language": {
+    "model": "Qwen/Qwen3-4B",
+    "answers": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "chance": 0.25,
+    "source_family": "left-fold integer arithmetic with +,-,*; operands 2..9; all v1 executable problem identities excluded; absolute intermediates <=1000000",
+    "difficulty_grid_operations": [
+      2,
+      3,
+      4
+    ],
+    "choice": "first grid level passing all source-only admission gates; no protected evaluation before this choice",
+    "evolution_examples_per_level": 512,
+    "development_examples_per_level": 128,
+    "same_family": {
+      "episodes": 8,
+      "support": 32,
+      "query": 64
+    },
+    "new_family": {
+      "episodes": 8,
+      "support": 32,
+      "query": 64,
+      "families": [
+        "transitive ordering over six named entities, four episodes",
+        "discrete object/location tracking over six named locations, four episodes"
+      ]
+    },
+    "identity": "Canonical executable problem hash globally distinct across all pools and levels; answer position exactly balanced per partition/episode; generated gold hidden from producer/student"
+  },
+  "vision": {
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "dataset": "cambridgeltl/vsr_random",
+    "revision": "b2053328fafdd018ff56cf1dfa9643caaa4e69b8",
+    "cohort_sha256": "806c1912a8df6b77b40353497f017330f9af883fdac8c95444655dc5f3b378f0",
+    "rows": 1408,
+    "source_families": [
+      "horizontal",
+      "vertical"
+    ],
+    "new_families": [
+      "depth",
+      "containment"
+    ],
+    "families": {
+      "horizontal": [
+        "left of",
+        "right of",
+        "at the left side of",
+        "at the right side of"
+      ],
+      "vertical": [
+        "above",
+        "below",
+        "beneath",
+        "under",
+        "over",
+        "on",
+        "on top of"
+      ],
+      "depth": [
+        "behind",
+        "in front of",
+        "at the back of",
+        "ahead of"
+      ],
+      "containment": [
+        "in",
+        "inside",
+        "contains",
+        "within",
+        "enclosed by",
+        "outside",
+        "surrounding"
+      ]
+    },
+    "evolution_examples": 512,
+    "development_examples": 128,
+    "same_family": {
+      "episodes": 8,
+      "support": 16,
+      "query": 32
+    },
+    "new_family": {
+      "episodes": 8,
+      "support": 16,
+      "query": 32
+    },
+    "answers": [
+      "A=false",
+      "B=true"
+    ],
+    "chance": 0.5,
+    "split": "Custom predicate-family split within pinned random splits; not the official VSR zero-shot benchmark",
+    "images": "All 1408 COCO image IDs distinct. Acquire before inference; reject unresolved bytes, exact or near duplicates across phases by a versioned pre-inference amendment; no outcome-based replacements",
+    "processor": {
+      "min_pixels": 50176,
+      "max_pixels": 200704,
+      "aspect": "official processor smart resize; no semantic crop"
+    }
+  },
+  "admission": {
+    "status": "not_run",
+    "source_development_only": true,
+    "minimum_frozen_accuracy": 0.6,
+    "maximum_frozen_accuracy": 0.9,
+    "development_support": 64,
+    "development_query": 64,
+    "oracle_label_update_minimum_gain_pp": 3,
+    "vision_minimum_image_present_minus_blind_pp": 5,
+    "implementation": [
+      "finite loss and gradient",
+      "nonzero adapter delta",
+      "exact reset and parameter hash",
+      "query labels inaccessible to producer and trainer",
+      "all source/target identity and image duplicate audits",
+      "source and weight/tokenizer hashes plus dependency lock before launch"
+    ],
+    "failure": "Do not inspect protected predictions. Retain calibration failures; any recipe, model or data change requires a new protocol version before protected inference. No requirement for positive formal transfer."
+  },
+  "evolution": {
+    "controller": "fixed verified-label supervised-feedback LoRA recipe; study-defined, not TT-RSI/TTRL reproduction",
+    "feedback": [
+      "verified",
+      "corrupted"
+    ],
+    "corruption": "Exact 25% source identities chosen by data-hash rank; cyclic next-label target, same identities across evolution seeds; corruption only during evolution",
+    "rounds": 4,
+    "examples_per_round": 128,
+    "batch": 4,
+    "optimizer_steps_per_round": 32,
+    "total_steps": 128,
+    "checkpoints": [
+      0,
+      32,
+      64,
+      96,
+      128
+    ],
+    "label_access": "Independent verifier labels on source only. No new-family tasks or target labels in evolution/calibration."
+  },
+  "optimizer": {
+    "type": "AdamW",
+    "lr": 5e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "gradient_clip": 1,
+    "lora": {
+      "target": [
+        "q_proj",
+        "v_proj"
+      ],
+      "rank": 8,
+      "alpha": 8,
+      "dropout": 0
+    },
+    "dtype": "bf16 backbone; fp32 optimizer state",
+    "max_sequence_tokens": {
+      "language": 1024,
+      "vision": 4096
+    },
+    "loss": "Cross entropy on the permitted answer token only; no truncation of answer, image or demonstrations; overlength aborts"
+  },
+  "transfer": {
+    "producer_versions": [
+      "P0",
+      "P32",
+      "P64",
+      "P96",
+      "P128"
+    ],
+    "controller": "U0 fixed across every producer",
+    "support_labels": "Producer argmax over constrained answer probabilities, with identical support inputs and no target gold. Independent student starts from the same base checkpoint and same paired LoRA initialization.",
+    "steps": 64,
+    "batch": 4,
+    "checkpoints": [
+      0,
+      4,
+      8,
+      16,
+      32,
+      64
+    ],
+    "primary": "P128/student64; no protected-checkpoint selection",
+    "primary_history": "cleared for all producers; no task-specific memory",
+    "history_control": "Identical source-only verified history bank for P0 and PT, including explicit objective/access instructions. Frozen joint/text representations retrieve top 4 by cosine. The same clean bank is used for clean/corrupted lineages; it is never target gold.",
+    "reset": "Reset model, optimizer, adapter initialization and task memory between transfer episodes and producer probes. One student seed is paired within each evolution-seed/episode comparison.",
+    "references": [
+      "no-update base learner",
+      "frozen learner with top-4 context reuse of the identical producer-labelled support bank",
+      "P0 + fixed U0",
+      "informed P0 + common history, paired with informed PT",
+      "P0 proposals k=1,2,4 at temperature .7/top-p .9, plurality label with lowest-index tie; cost frontier",
+      "oracle-support-label learner, explicitly privileged learnability control"
+    ],
+    "output": "Four core rows: LLM same/new family and VLM same/new family. Report both feedback arms, seed SD and paired intervals; strongest fixed reference chosen on development only. No numerical placeholders in manuscript."
+  },
+  "statistics": {
+    "primary_estimand": "Delta_E = J(reset student updated with PT evidence,U0) - J(reset student updated with P0 evidence,U0)",
+    "interaction": "Delta_E_verified - Delta_E_corrupted; not an optimizer-improvement effect",
+    "endpoints": [
+      "accuracy",
+      "query NLL",
+      "Brier score",
+      "ECE with 10 fixed equal-width bins",
+      "corrected/initially wrong",
+      "regressed/initially correct"
+    ],
+    "aggregation": "Equal episode weight within family; equal family weight within transfer group; never pool model modalities or feedback arms",
+    "intervals": "3000 paired bootstrap replicates; resample evolution seeds, episodes within family, then query identities, sharing draws across arms. Report per-seed results and 95% descriptive intervals; only three lineages, no universal or equivalence claims.",
+    "primary_comparisons": 4,
+    "multiplicity": "Descriptive intervals, no family-wide significance claim; do not promote secondary checkpoints to primary endpoints"
+  },
+  "cost": {
+    "caps": "Same producer support inputs and learner step/sequence caps; these are resource caps, not equal actual compute",
+    "fields": [
+      "producer input/output text tokens",
+      "image/patch tokens",
+      "sample counts",
+      "verifier calls",
+      "forward/backward/optimizer steps",
+      "retrieval feature and context costs",
+      "serialization/checkpoint IO",
+      "synchronized wall seconds",
+      "CUDA allocated and process peak MiB"
+    ],
+    "curves": "Every saved producer and student checkpoint; amortized evolution cost stated per number of target episodes. Separate cold-start end-to-end and amortized cost. Do not claim equal tokens imply equal cost."
+  },
+  "e4_followup": {
+    "status": "not_run",
+    "cohort": "feedback_vision_00_main_v3; existing verified-feedback arms only",
+    "seeds": [
+      6201,
+      6202,
+      6203
+    ],
+    "adaptation_records_per_seed": 128,
+    "query_splits": [
+      "fresh",
+      "shift"
+    ],
+    "queries_per_split": 128,
+    "total_new_predictions": 768,
+    "model": "Same frozen Qwen2.5-VL-3B checkpoint and official chat/processor interface as the existing E4 cohort",
+    "bank": "Reconstruct the actual feedback-selected answer from retained candidate/reward records and hashes. Never substitute the true answer for an unsuccessful feedback selection.",
+    "retrieval": "Frozen final joint query hidden state, L2-normalized; cosine top 4, deterministic identity tie-break; retrieve only from the same 128 adaptation records",
+    "prediction": "Frozen multimodal in-context answer with four retrieved image/question/selected-answer demonstrations and one query; one constrained answer; no query verifier or weight updates",
+    "compare": "Paired against the exact existing updated-single and frozen-logit-memory predictions; all 768 identities retained. Context/feature/image-token cost reported separately; old E4 estimates unchanged.",
+    "checkpoint_limit": "Existing E4 stores final adapters only. Do not manufacture historical round curves. Multi-round correction/regression analysis belongs to newly saved E5A checkpoints."
+  },
+  "e5b": {
+    "status": "excluded_from_this_core_freeze",
+    "entry": "Requires a genuinely mutable, saved and independently swappable controller UT plus a separate pre-run protocol",
+    "factorial": {
+      "A": [
+        "P0",
+        "U0"
+      ],
+      "B": [
+        "PT",
+        "U0"
+      ],
+      "C": [
+        "P0",
+        "UT"
+      ],
+      "D": [
+        "PT",
+        "UT"
+      ]
+    },
+    "estimands": [
+      "Delta_E=J(B)-J(A)",
+      "Delta_U=J(C)-J(A)",
+      "I=J(D)-J(B)-J(C)+J(A)"
+    ]
+  },
+  "release_gate": "Source qualification, full official-model smoke, complete 128-step engineering/reference checks, complete source-only admission and data audits all required before formal inference",
+  "required_modalities": [
+    "language"
+  ],
+  "require_e4_here": false,
+  "amendment": {
+    "v1_root": "/home/featurize/work/ttl_ch8_20261204/followup_freeze_v1",
+    "v1_protocol_sha256": "4b3b09cfa06e52ce9e41c8130d5a1a008403c60e1975f82d70d37f4686e6ed75",
+    "candidate_index": 5,
+    "candidate_count": 8,
+    "language_data_seed": 8401,
+    "vision_data": "identical 1408 pinned VSR identities and image bytes as v1",
+    "selection": "First source-qualified candidate; no change based on protected predictions",
+    "learning_rate_applies_to": "Both producer and student within this immutable candidate; fixed across producer comparisons",
+    "source_development_multiplicity": "Finite development selection is disclosed; no inferential claim for development gains; independent protected episodes test transfer"
+  }
+}

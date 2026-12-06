@@ -1,0 +1,364 @@
+{
+  "kind": "measured",
+  "scenes": 500,
+  "records": 3000,
+  "conditions": {
+    "preserved": {
+      "original": {
+        "accuracy": [
+          0.5,
+          0.5
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.008,
+          0.008
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.742008109813459,
+          1.6901170850248088
+        ],
+        "nll_difference_interval": [
+          0.8175374174514447,
+          1.0774240544476659
+        ],
+        "ECE10": [
+          0.1516430464200413,
+          0.44500837665450255
+        ],
+        "marginal_entropy": [
+          0.612427734375,
+          0.16799665069580078
+        ],
+        "introduced_error_rate": 0.008,
+        "recovered_error_rate": 0.008
+      },
+      "all_probability": {
+        "accuracy": [
+          0.5,
+          0.5
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.008,
+          0.008
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.759738908040029,
+          1.7284529648306854
+        ],
+        "nll_difference_interval": [
+          0.8386377104789057,
+          1.0970470172702702
+        ],
+        "ECE10": [
+          0.16799050290515405,
+          0.44922292246132356
+        ],
+        "marginal_entropy": [
+          0.612427734375,
+          0.16799665069580078
+        ],
+        "introduced_error_rate": 0.008,
+        "recovered_error_rate": 0.008
+      },
+      "selected_probability": {
+        "accuracy": [
+          0.5,
+          0.5
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.008,
+          0.008
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.7843002016312474,
+          1.7790441289102232
+        ],
+        "nll_difference_interval": [
+          0.8654089229219311,
+          1.1244923350352198
+        ],
+        "ECE10": [
+          0.19652647702460008,
+          0.45339875467708657
+        ],
+        "marginal_entropy": [
+          0.612427734375,
+          0.16799665069580078
+        ],
+        "introduced_error_rate": 0.008,
+        "recovered_error_rate": 0.008
+      },
+      "selected_hard_vote": {
+        "accuracy": [
+          0.5,
+          0.5
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.008,
+          0.008
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          null,
+          null
+        ],
+        "nll_difference_interval": null,
+        "ECE10": [
+          null,
+          null
+        ],
+        "marginal_entropy": [
+          0.612427734375,
+          0.16799665069580078
+        ],
+        "introduced_error_rate": 0.008,
+        "recovered_error_rate": 0.008
+      }
+    },
+    "erased": {
+      "original": {
+        "accuracy": [
+          0.506,
+          0.496
+        ],
+        "gain": -0.01,
+        "gain_interval": [
+          -0.032,
+          0.012
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.7014420038238495,
+          1.3379174974190524
+        ],
+        "nll_difference_interval": [
+          0.5220075212348485,
+          0.7535723368912629
+        ],
+        "ECE10": [
+          0.05071763663944941,
+          0.37949203244892404
+        ],
+        "marginal_entropy": [
+          0.6636142578125,
+          0.27765229797363283
+        ],
+        "introduced_error_rate": 0.07114624505928854,
+        "recovered_error_rate": 0.05263157894736842
+      },
+      "all_probability": {
+        "accuracy": [
+          0.5,
+          0.496
+        ],
+        "gain": -0.004,
+        "gain_interval": [
+          -0.014,
+          0.006
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.7101806993636938,
+          1.4249501905442123
+        ],
+        "nll_difference_interval": [
+          0.5951798919445027,
+          0.8331683192413104
+        ],
+        "ECE10": [
+          0.08939198343616098,
+          0.3952431974972465
+        ],
+        "marginal_entropy": [
+          0.6636142578125,
+          0.27765229797363283
+        ],
+        "introduced_error_rate": 0.016,
+        "recovered_error_rate": 0.008
+      },
+      "selected_probability": {
+        "accuracy": [
+          0.5,
+          0.496
+        ],
+        "gain": -0.004,
+        "gain_interval": [
+          -0.014,
+          0.006
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.7242903374599179,
+          1.4978053006123453
+        ],
+        "nll_difference_interval": [
+          0.6502930252418632,
+          0.8963639847549415
+        ],
+        "ECE10": [
+          0.11939652687716944,
+          0.4054980570890804
+        ],
+        "marginal_entropy": [
+          0.6636142578125,
+          0.27765229797363283
+        ],
+        "introduced_error_rate": 0.016,
+        "recovered_error_rate": 0.008
+      },
+      "selected_hard_vote": {
+        "accuracy": [
+          0.5,
+          0.494
+        ],
+        "gain": -0.006,
+        "gain_interval": [
+          -0.016,
+          0.004
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          null,
+          null
+        ],
+        "nll_difference_interval": null,
+        "ECE10": [
+          null,
+          null
+        ],
+        "marginal_entropy": [
+          0.6636142578125,
+          0.27765229797363283
+        ],
+        "introduced_error_rate": 0.02,
+        "recovered_error_rate": 0.008
+      }
+    },
+    "counterfactual": {
+      "original": {
+        "accuracy": [
+          0.5,
+          0.496
+        ],
+        "gain": -0.004,
+        "gain_interval": [
+          -0.012,
+          0.004
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.74467175725427,
+          1.7185207342233988
+        ],
+        "nll_difference_interval": [
+          0.8423527809586676,
+          1.1075213237652348
+        ],
+        "ECE10": [
+          0.1560678009428421,
+          0.45261410376939265
+        ],
+        "marginal_entropy": [
+          0.612453125,
+          0.15963455200195312
+        ],
+        "introduced_error_rate": 0.012,
+        "recovered_error_rate": 0.004
+      },
+      "all_probability": {
+        "accuracy": [
+          0.5,
+          0.496
+        ],
+        "gain": -0.004,
+        "gain_interval": [
+          -0.012,
+          0.004
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.7608492610218707,
+          1.7656522906817427
+        ],
+        "nll_difference_interval": [
+          0.8743657935826858,
+          1.138062232771852
+        ],
+        "ECE10": [
+          0.16758218840094544,
+          0.45801784815731456
+        ],
+        "marginal_entropy": [
+          0.612453125,
+          0.15963455200195312
+        ],
+        "introduced_error_rate": 0.012,
+        "recovered_error_rate": 0.004
+      },
+      "selected_probability": {
+        "accuracy": [
+          0.5,
+          0.496
+        ],
+        "gain": -0.004,
+        "gain_interval": [
+          -0.012,
+          0.004
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.7840443251851956,
+          1.8177152397949
+        ],
+        "nll_difference_interval": [
+          0.9035254493166476,
+          1.1666088851209289
+        ],
+        "ECE10": [
+          0.19635990490133515,
+          0.462631624160749
+        ],
+        "marginal_entropy": [
+          0.612453125,
+          0.15963455200195312
+        ],
+        "introduced_error_rate": 0.012,
+        "recovered_error_rate": 0.004
+      },
+      "selected_hard_vote": {
+        "accuracy": [
+          0.5,
+          0.496
+        ],
+        "gain": -0.004,
+        "gain_interval": [
+          -0.012,
+          0.004
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          null,
+          null
+        ],
+        "nll_difference_interval": null,
+        "ECE10": [
+          null,
+          null
+        ],
+        "marginal_entropy": [
+          0.612453125,
+          0.15963455200195312
+        ],
+        "introduced_error_rate": 0.012,
+        "recovered_error_rate": 0.004
+      }
+    }
+  }
+}

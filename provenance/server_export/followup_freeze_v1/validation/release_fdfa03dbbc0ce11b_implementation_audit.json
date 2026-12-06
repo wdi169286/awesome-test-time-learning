@@ -1,0 +1,66 @@
+{
+  "status": "complete_implementation_validated",
+  "scope": [
+    "E4 frozen-context retrieval",
+    "E5A LLM",
+    "E5A natural-image VLM"
+  ],
+  "excluded_by_frozen_protocol": [
+    "E5B mutable controller",
+    "agreement evolution",
+    "loop continuation",
+    "VLA RSI"
+  ],
+  "python_modules": 14,
+  "python_lines": 3995,
+  "unit_tests_passed": 40,
+  "official_model_and_peft_sources_verified": true,
+  "official_hub_files_verified": 27,
+  "real_model_smokes": [
+    "language",
+    "vision"
+  ],
+  "full_budget_component_validation": [
+    "language",
+    "vision"
+  ],
+  "producer_steps_validated_per_modality": 128,
+  "transfer_reference_conditions_validated_per_modality": 8,
+  "student_steps_validated_per_condition": 16,
+  "student_adapter_roundtrips_per_modality": 32,
+  "source_protocol_sha256": "4b3b09cfa06e52ce9e41c8130d5a1a008403c60e1975f82d70d37f4686e6ed75",
+  "code_release": "/home/featurize/work/ttl_ch8_20261204/followup_freeze_v1/releases/fdfa03dbbc0ce11b",
+  "code_release_sha256": "fdfa03dbbc0ce11b71809ec7697cb3d74758c7d8c8a252da4a795b3b1bd09562",
+  "source_files": {
+    "analysis.py": "3a95594c331713e22aafeebecaf88b52c499d7bf96b328c1c6a9febf7da09a20",
+    "assets.py": "e0c1cd9b6ec1b22927b1cd096602bc3f1e4ce49520c648e1b633a66eae6e7de7",
+    "components.py": "0ef43a0858710edbf27f6ba758b3cc0e27e65f105e93505c40841ec0448069c1",
+    "data.py": "3dbe63a1b65b0d193669d4f05949ea9e26b60f23fea6881223a3e7c3d6448a36",
+    "e4_context.py": "e2504de965e8647f87defd98f5cd42bc4172366914e8413cf76914a4f8434abd",
+    "metrics.py": "e9c979b115eca51c6075a74182ae98b21011269baa34be339f72c421ca14f189",
+    "model.py": "850a5728b87acfe7cded0ad49c6b85e04e5c8ebd15cda3c1c4e9d85a4f0b307f",
+    "retrieval.py": "f4f8ccaa8cb79e4b684f7809ce7bac456ef9a3109ae608d9415313b8b0f8857d",
+    "runtime.py": "cbd373a9a2a89a9681b8fe142969dbdb5b3e8a73baa2398b4f1fa249556d6239",
+    "study.py": "9e6c6dd5da4534dffe74efc3953d668d5d777af2e7e9d427859b775ec20d50ee",
+    "tests.py": "c5f7d26e9f5945eda53a54adae76a7f844c5aae3d2d01ef99fb523cd567111c2",
+    "validation.py": "7d74e0062f18c7d0c81b9e312ece4663600c2b033b1c01a82c712dc5d8e9eb61",
+    "__init__.py": "ad4003cdb83a3cf24a62c83f5ed0f36563037d2eadb502e62ae6337a7bd4670d",
+    "__main__.py": "33e9dc67ee519062a38d1fdb320fde997cef3f6dc2a10423c54015ee839b9586"
+  },
+  "vsr_images_acquired_and_audited": 1408,
+  "language_frozen_problem_roster": 4992,
+  "complete_e4_context_predictions": 768,
+  "e5a_competence_admission": {
+    "language": {
+      "execution": "complete",
+      "gate_result": "failed"
+    },
+    "vision": {
+      "execution": "running",
+      "gate_result": "pending"
+    }
+  },
+  "e5a_formal_results_complete": false,
+  "manuscript_and_completed_e1_e4_values_preserved": true,
+  "scientific_result_claim": "Implementation completion and engineering checks do not establish E5A competence, transfer or RSI benefit."
+}

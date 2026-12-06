@@ -1,0 +1,11 @@
+{
+  "parent": "/home/featurize/work/ttl_ch8_20261204/results/robot_00_main_v1",
+  "completed_rollouts": 850,
+  "records_sha256": "40ce04fb29f74bf9110cb9791540f738c95a78dbd9807d83771fd4afd3c9f230",
+  "binding_sha256": "9e53c4f41ed0f55cfb2fc8400c7b1d3db942e1abff3c3def2a904563faf639fd",
+  "parent_source_sha256": "20d5cd1c97c56e1ea37f56aa81f0832bddcdd63387cb244f4cfed0ce67fd6713",
+  "legacy_metadata_normalization": "Original audited source hard-coded sigma=.1; current protocol records the identical value explicitly",
+  "inherited_actions": "/home/featurize/work/ttl_ch8_20261204/results/robot_00_main_v1/actions.jsonl.gz",
+  "inherited_actions_sha256": "272b2580d210c843dfc10f2ac8a41e87f2d092c0be7c086ab248c60fb9a86337",
+  "reason": "Resume identical actors and episode identities after simulator GIL exception; no reward-based exclusion"
+}

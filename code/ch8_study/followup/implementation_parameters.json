@@ -1,0 +1,23 @@
+{
+  "frozen_protocol_sha256": "4b3b09cfa06e52ce9e41c8130d5a1a008403c60e1975f82d70d37f4686e6ed75",
+  "meaning": "Implementation clarifications fixed before protected E5A inference. These do not change any frozen model, task count, learning rate, step budget, seed or primary endpoint.",
+  "calibration_seed": 7101,
+  "engineering_fixture_data_seed": 7501,
+  "engineering_student_seed": 7502,
+  "engineering_isolation": "640 independently generated engineering identities per modality, disjoint from the frozen cohort; never used for competence admission or scientific results",
+  "teacher_initialization_seed": "independent evolution seed",
+  "target_student_seed": "evolution_seed * 100 + episode; paired across every producer, feedback and history condition",
+  "source_order": "numpy.default_rng(evolution_seed).permutation(512); one epoch, four contiguous rounds",
+  "student_order": "numpy.default_rng(target_student_seed).permutation(support); cycle the same order for exactly 16 optimizer steps",
+  "corruption": "First 128 of 512 canonical source identity hashes in ascending order; cyclic next label; identical identities across seeds",
+  "development_split": "Within each source-family/answer stratum, sort SHA256('development-split-v1:' + identity) and split in half, yielding 64 support and 64 query",
+  "loss": "Full-vocabulary answer-token cross entropy, numerically checked against official teacher-forced loss",
+  "task_metrics": "Constrained answer probabilities normalized over A-D or A-B; query NLL/Brier/ECE use that same task distribution",
+  "gradient_accumulation": "Four one-example microbatches form one exact logical batch of four, followed by one clipping and AdamW step",
+  "learning_rate_schedule": "Constant; no warmup or decay",
+  "retrieval": "Frozen joint final-query hidden state before answer; L2-normalize; cosine top 4; identity tie-break; exclude the query identity",
+  "initial_sampling": "Conditional one-token categorical probabilities at temperature .7 and top-p .9; draw four with a seed keyed to student seed and support identity, use prefixes of length 1/2/4; plurality tie selects lowest answer index",
+  "reference_selection": "Source-development accuracy, then measured development wall time, then reference name; oracle excluded",
+  "cost_interpretation": "Actual component work and exclusive nested wall time. CUDA allocator peaks are exact PyTorch counters; process GPU memory is sampled at measurement boundaries, not a continuous absolute peak. Offline label reads are distinguished from online verifier service calls. Diagnostic-inclusive totals and deployment-path costs are separate.",
+  "recovery": "Immutable source releases, exclusive per-job locks, per-host GPU lease, hash-bound atomic complete units. Interrupted units restart from their paired initial state; incomplete attempts and their costs remain archived. Completed predictions are never selected by reward."
+}

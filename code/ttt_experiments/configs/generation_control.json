@@ -1,0 +1,8 @@
+{
+  "run_id": "generation_control_v1", "cpu_threads": 2, "gpu_devices": [1],
+  "families": ["generation_control"],
+  "generation_control": {
+    "source_run": "protocol_control_v1", "batch_size": 4, "max_new_tokens": 128,
+    "language": {"checkpoint": "/home/featurize/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e", "device": "cuda:1", "max_context": 8192}
+  }
+}

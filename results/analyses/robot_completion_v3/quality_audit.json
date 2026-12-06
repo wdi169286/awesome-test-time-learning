@@ -1,0 +1,509 @@
+{
+  "status": "passed",
+  "eligible_primary": true,
+  "formal_rollouts": 1668,
+  "adaptation_rollouts": 768,
+  "heldout_rollouts": 900,
+  "reconciled_cached_rollouts": 850,
+  "source_hashes_verified": 18,
+  "tasks": [
+    "VideoUnmaskSwap",
+    "PickHighlight"
+  ],
+  "seeds": [
+    6201,
+    6202,
+    6203
+  ],
+  "heldout_identities_per_task": 50,
+  "independent_pretrained_checkpoints": 1,
+  "train_test_initial_state_overlap": {
+    "VideoUnmaskSwap": 0,
+    "PickHighlight": 0
+  },
+  "update_generations": 24,
+  "nonzero_gradients": 17,
+  "zero_gradients": 7,
+  "policy_calls_checked": 31087,
+  "maximum_observed_residual": 0.00624082904389626,
+  "residual_bound": 0.015,
+  "orphan_parent_action_records_excluded": 0,
+  "statistics_verified": 10,
+  "scalar_estimates_verified": 40,
+  "seed_scores": [
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "base",
+      "seed": 6201,
+      "successes": 12,
+      "episodes": 50
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "base",
+      "seed": 6202,
+      "successes": 12,
+      "episodes": 50
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "base",
+      "seed": 6203,
+      "successes": 12,
+      "episodes": 50
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "search",
+      "seed": 6201,
+      "successes": 7,
+      "episodes": 50
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "search",
+      "seed": 6202,
+      "successes": 9,
+      "episodes": 50
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "search",
+      "seed": 6203,
+      "successes": 11,
+      "episodes": 50
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "es",
+      "seed": 6201,
+      "successes": 9,
+      "episodes": 50
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "es",
+      "seed": 6202,
+      "successes": 12,
+      "episodes": 50
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "arm": "es",
+      "seed": 6203,
+      "successes": 11,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "base",
+      "seed": 6201,
+      "successes": 8,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "base",
+      "seed": 6202,
+      "successes": 8,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "base",
+      "seed": 6203,
+      "successes": 8,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "search",
+      "seed": 6201,
+      "successes": 10,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "search",
+      "seed": 6202,
+      "successes": 9,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "search",
+      "seed": 6203,
+      "successes": 9,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "es",
+      "seed": 6201,
+      "successes": 10,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "es",
+      "seed": 6202,
+      "successes": 5,
+      "episodes": 50
+    },
+    {
+      "task": "PickHighlight",
+      "arm": "es",
+      "seed": 6203,
+      "successes": 7,
+      "episodes": 50
+    }
+  ],
+  "actor_stats": [
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6201,
+      "es_parameter_norm": 0.03250461553475086,
+      "search_parameter_norm": 0.453361568060489
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6202,
+      "es_parameter_norm": 0.07779712312883776,
+      "search_parameter_norm": 0.2838968892094642
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6203,
+      "es_parameter_norm": 0.06638760992432827,
+      "search_parameter_norm": 0.3307343400605638
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6201,
+      "es_parameter_norm": 0.07803381657473214,
+      "search_parameter_norm": 0.453361568060489
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6202,
+      "es_parameter_norm": 0.10114490442028524,
+      "search_parameter_norm": 0.2838968892094642
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6203,
+      "es_parameter_norm": 0.08890330772007392,
+      "search_parameter_norm": 0.3943111798118317
+    }
+  ],
+  "gradients": [
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6201,
+      "generation": 0,
+      "norm": 0.0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6201,
+      "generation": 1,
+      "norm": 0.0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6201,
+      "generation": 2,
+      "norm": 3.098810933137042
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6201,
+      "generation": 3,
+      "norm": 2.270266780977332
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6202,
+      "generation": 0,
+      "norm": 0.0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6202,
+      "generation": 1,
+      "norm": 0.0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6202,
+      "generation": 2,
+      "norm": 2.514475406825414
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6202,
+      "generation": 3,
+      "norm": 6.843605446132285
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6203,
+      "generation": 0,
+      "norm": 0.0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6203,
+      "generation": 1,
+      "norm": 0.0
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6203,
+      "generation": 2,
+      "norm": 2.464444873823948
+    },
+    {
+      "task": "VideoUnmaskSwap",
+      "seed": 6203,
+      "generation": 3,
+      "norm": 5.568311740470859
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6201,
+      "generation": 0,
+      "norm": 2.8335098003780557
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6201,
+      "generation": 1,
+      "norm": 3.5865871294395295
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6201,
+      "generation": 2,
+      "norm": 4.849232083674747
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6201,
+      "generation": 3,
+      "norm": 2.296511719828586
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6202,
+      "generation": 0,
+      "norm": 4.121063281681063
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6202,
+      "generation": 1,
+      "norm": 2.151216853971875
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6202,
+      "generation": 2,
+      "norm": 5.028038070135102
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6202,
+      "generation": 3,
+      "norm": 4.692390724627975
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6203,
+      "generation": 0,
+      "norm": 2.067089625378524
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6203,
+      "generation": 1,
+      "norm": 0.0
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6203,
+      "generation": 2,
+      "norm": 5.864048309412644
+    },
+    {
+      "task": "PickHighlight",
+      "seed": 6203,
+      "generation": 3,
+      "norm": 5.254137198578694
+    }
+  ],
+  "estimates": {
+    "accuracy": [
+      {
+        "key": {
+          "task": "VideoUnmaskSwap",
+          "arm": "base",
+          "stage": "heldout"
+        },
+        "mean": 0.24,
+        "seed_sd": 0.0,
+        "ci95": [
+          0.12,
+          0.36
+        ],
+        "seeds": 3,
+        "units": 50
+      },
+      {
+        "key": {
+          "task": "VideoUnmaskSwap",
+          "arm": "search",
+          "stage": "heldout"
+        },
+        "mean": 0.18,
+        "seed_sd": 0.039999999999999994,
+        "ci95": [
+          0.08650000000000006,
+          0.2866666666666667
+        ],
+        "seeds": 3,
+        "units": 50
+      },
+      {
+        "key": {
+          "task": "VideoUnmaskSwap",
+          "arm": "es",
+          "stage": "heldout"
+        },
+        "mean": 0.21333333333333335,
+        "seed_sd": 0.030550504633038933,
+        "ci95": [
+          0.10666666666666667,
+          0.3333333333333333
+        ],
+        "seeds": 3,
+        "units": 50
+      },
+      {
+        "key": {
+          "task": "PickHighlight",
+          "arm": "base",
+          "stage": "heldout"
+        },
+        "mean": 0.16,
+        "seed_sd": 0.0,
+        "ci95": [
+          0.06,
+          0.26050000000000184
+        ],
+        "seeds": 3,
+        "units": 50
+      },
+      {
+        "key": {
+          "task": "PickHighlight",
+          "arm": "search",
+          "stage": "heldout"
+        },
+        "mean": 0.18666666666666668,
+        "seed_sd": 0.011547005383792526,
+        "ci95": [
+          0.1,
+          0.28
+        ],
+        "seeds": 3,
+        "units": 50
+      },
+      {
+        "key": {
+          "task": "PickHighlight",
+          "arm": "es",
+          "stage": "heldout"
+        },
+        "mean": 0.14666666666666667,
+        "seed_sd": 0.050332229568471665,
+        "ci95": [
+          0.06,
+          0.24666666666666667
+        ],
+        "seeds": 3,
+        "units": 50
+      }
+    ],
+    "paired_effect": [
+      {
+        "key": {
+          "task": "VideoUnmaskSwap",
+          "stage": "heldout"
+        },
+        "mean": -0.02666666666666667,
+        "seed_sd": 0.030550504633038933,
+        "ci95": [
+          -0.12,
+          0.06666666666666667
+        ],
+        "seeds": 3,
+        "units": 50
+      },
+      {
+        "key": {
+          "task": "PickHighlight",
+          "stage": "heldout"
+        },
+        "mean": -0.013333333333333334,
+        "seed_sd": 0.050332229568471665,
+        "ci95": [
+          -0.13333333333333333,
+          0.08666666666666667
+        ],
+        "seeds": 3,
+        "units": 50
+      }
+    ],
+    "es_vs_search": [
+      {
+        "key": {
+          "task": "VideoUnmaskSwap",
+          "stage": "heldout"
+        },
+        "mean": 0.03333333333333333,
+        "seed_sd": 0.030550504633038933,
+        "ci95": [
+          -0.04,
+          0.11333333333333333
+        ],
+        "seeds": 3,
+        "units": 50
+      },
+      {
+        "key": {
+          "task": "PickHighlight",
+          "stage": "heldout"
+        },
+        "mean": -0.04,
+        "seed_sd": 0.04,
+        "ci95": [
+          -0.14,
+          0.06666666666666667
+        ],
+        "seeds": 3,
+        "units": 50
+      }
+    ]
+  },
+  "action_log_hashes": {
+    "/home/featurize/work/ttl_ch8_20261204/results/robot_00_main_v1/actions.jsonl.gz": "272b2580d210c843dfc10f2ac8a41e87f2d092c0be7c086ab248c60fb9a86337",
+    "/home/featurize/work/ttl_ch8_20261204/results/robot_00_main_v3/actions.jsonl.gz": "6c8fdaf5ef4e872bb2096bd5020e8cf3a831c6eabae6fd86ef066f36841e4750"
+  },
+  "records_sha256": "498b36ef44cc737142d9bbfbb069f22f106fc7ca4a00daa475b07d1e622e4253",
+  "updates_sha256": "9d219ca5968bbc3b8adad6686c20df3d7340329e733107fe97a5c051a8a8eb42",
+  "summary_sha256": "22d9cd2d01761069c9792f20fb235b7a74b6496c5d26bf7381f420d6456c68ab",
+  "audit_code_sha256": "5cd66be41addb631401d638fa982911f03c055b53c73e440c15261064fe1f57f",
+  "model_calls": 0,
+  "training_runs": 0
+}

@@ -1,0 +1,24 @@
+{
+  "status": "passed",
+  "original_full_action_max_difference": 0.0,
+  "control": "Explicit dynamic JIT input blocks attention to memory keys, preserving input masks, position indices, nonmemory attention and original writes",
+  "delivery": [
+    {
+      "interface": "prefix",
+      "original_memory_read_edges": 270336,
+      "blocked_memory_read_edges": 0
+    },
+    {
+      "interface": "action_to_prefix",
+      "original_memory_read_edges": 10240,
+      "blocked_memory_read_edges": 0
+    }
+  ],
+  "original_sampler_ast_sha256": "51a558886d0a2d87b1f92ef4ba0c3aea8a6aa8eaf7242846bc69aca4f84a9122",
+  "inserted_mask_operations": 5,
+  "removing_insertions_recovers_original_AST": true,
+  "positions_preserved": true,
+  "memory_tokens_bitwise_unchanged": true,
+  "input_masks_bitwise_unchanged": true,
+  "parameter_hash": "0eaf5dd0ee315bd6f676547886efba4d845f56435903f6d1789d1157548320db"
+}

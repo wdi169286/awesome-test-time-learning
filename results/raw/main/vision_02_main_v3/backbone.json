@@ -1,0 +1,12 @@
+{
+  "path": "/home/featurize/work/ttl_ch8_20261204/weights/RN50.pt",
+  "sha256": "afeb0e10f9e5a86da6080e35cf09123aca3b358a0c3e3b6c78a7b63bc04b6762",
+  "classes": [
+    "red ball",
+    "blue box"
+  ],
+  "official_tpt": "/home/featurize/work/ttt_survey_20261128/extensions_20261129_v3/official_sources/TPT",
+  "selection": "fixed from initial logits, separately per evidence condition",
+  "seeds": "augmentation seeds; no independent source training",
+  "peak_cuda_mib": 694.388671875
+}

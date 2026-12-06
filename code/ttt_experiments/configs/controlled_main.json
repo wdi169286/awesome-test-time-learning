@@ -1,0 +1,21 @@
+{
+  "run_id": "controlled_main_v2",
+  "cpu_threads": 2,
+  "gpu_devices": [],
+  "families": ["regression", "cotraining", "streams"],
+  "regression": {
+    "dimensions": [32, 64, 128], "support_counts": [32, 128, 512],
+    "regimes": ["diverse", "anisotropic", "replayed", "resampled"],
+    "tasks_per_cell": 20, "queries": 64, "regularization": 0.5,
+    "noise": 0.2, "task_seed_offset": 5100000,
+    "solvers": ["gd1", "gd4", "gd16", "cg4", "cg16", "ridge", "rls"]
+  },
+  "cotraining": {
+    "learned_features": [false, true], "source_seeds": [11, 22, 33, 44],
+    "train_solvers": ["gd4", "ridge"], "test_solvers": ["gd1", "gd4", "gd16", "cg16", "ridge"],
+    "steps": 2000, "batch_size": 16, "support_count": 16, "queries": 16,
+    "noise": 0.2, "regularization": 0.5, "learning_rate": 0.003,
+    "evaluation_tasks": 256, "evaluation_seed_offset": 6100000
+  },
+  "streams": {"tasks": 100, "blocks": 6, "support_count": 16, "regularization": 0.5, "decay": 0.5}
+}

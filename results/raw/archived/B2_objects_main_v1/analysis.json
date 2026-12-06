@@ -1,0 +1,364 @@
+{
+  "kind": "measured",
+  "scenes": 500,
+  "records": 3000,
+  "conditions": {
+    "preserved": {
+      "original": {
+        "accuracy": [
+          1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          0.006461755434565474,
+          5.12466883547453e-05
+        ],
+        "nll_difference_interval": [
+          -0.007206194336289402,
+          -0.00562245616543379
+        ],
+        "ECE10": [
+          0.006401915417038939,
+          5.124315771387611e-05
+        ],
+        "marginal_entropy": [
+          0.025477035760879518,
+          0.00012202119827270507
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      },
+      "all_probability": {
+        "accuracy": [
+          1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          0.007140502027272078,
+          6.0423440610027434e-05
+        ],
+        "nll_difference_interval": [
+          -0.007858880351806572,
+          -0.0063234701063454935
+        ],
+        "ECE10": [
+          0.007078166679463482,
+          6.0419154105040285e-05
+        ],
+        "marginal_entropy": [
+          0.025477035760879518,
+          0.00012202119827270507
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      },
+      "selected_probability": {
+        "accuracy": [
+          1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          0.004780138675920417,
+          3.66069477048852e-05
+        ],
+        "nll_difference_interval": [
+          -0.005288975949071057,
+          -0.004218557504095428
+        ],
+        "ECE10": [
+          0.004750639492814845,
+          3.66051824628455e-05
+        ],
+        "marginal_entropy": [
+          0.025477035760879518,
+          0.00012202119827270507
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      },
+      "selected_hard_vote": {
+        "accuracy": [
+          1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          null,
+          null
+        ],
+        "nll_difference_interval": null,
+        "ECE10": [
+          null,
+          null
+        ],
+        "marginal_entropy": [
+          0.025477035760879518,
+          0.00012202119827270507
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      }
+    },
+    "erased": {
+      "original": {
+        "accuracy": [
+          0.508,
+          0.506
+        ],
+        "gain": -0.002,
+        "gain_interval": [
+          -0.026,
+          0.022
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.9021012387492018,
+          2.8096984385042267
+        ],
+        "nll_difference_interval": [
+          1.694417074672187,
+          2.120301059597078
+        ],
+        "ECE10": [
+          0.21125705242254536,
+          0.4878866569961986
+        ],
+        "marginal_entropy": [
+          0.4546433715820313,
+          0.019442566871643065
+        ],
+        "introduced_error_rate": 0.07480314960629922,
+        "recovered_error_rate": 0.07317073170731707
+      },
+      "all_probability": {
+        "accuracy": [
+          0.512,
+          0.506
+        ],
+        "gain": -0.006,
+        "gain_interval": [
+          -0.022,
+          0.008
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          0.9294193681939849,
+          2.8235485887242024
+        ],
+        "nll_difference_interval": [
+          1.6883108338835415,
+          2.1007495220036017
+        ],
+        "ECE10": [
+          0.22340866035190388,
+          0.4883416977386591
+        ],
+        "marginal_entropy": [
+          0.4546433715820313,
+          0.019442566871643065
+        ],
+        "introduced_error_rate": 0.03515625,
+        "recovered_error_rate": 0.02459016393442623
+      },
+      "selected_probability": {
+        "accuracy": [
+          0.506,
+          0.506
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          1.0342222722045404,
+          3.1121249630955425
+        ],
+        "nll_difference_interval": [
+          1.8615925352508573,
+          2.2969324824138213
+        ],
+        "ECE10": [
+          0.28657851445866817,
+          0.49036075258658385
+        ],
+        "marginal_entropy": [
+          0.4546433715820313,
+          0.019442566871643065
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      },
+      "selected_hard_vote": {
+        "accuracy": [
+          0.504,
+          0.506
+        ],
+        "gain": 0.002,
+        "gain_interval": [
+          -0.004,
+          0.01
+        ],
+        "gain_interval_method": "paired image bootstrap",
+        "nll": [
+          null,
+          null
+        ],
+        "nll_difference_interval": null,
+        "ECE10": [
+          null,
+          null
+        ],
+        "marginal_entropy": [
+          0.4546433715820313,
+          0.019442566871643065
+        ],
+        "introduced_error_rate": 0.003968253968253968,
+        "recovered_error_rate": 0.008064516129032258
+      }
+    },
+    "counterfactual": {
+      "original": {
+        "accuracy": [
+          1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          0.006369536888544573,
+          5.573004861259098e-05
+        ],
+        "nll_difference_interval": [
+          -0.007051913504291213,
+          -0.005584575847972639
+        ],
+        "ECE10": [
+          0.006314050732004972,
+          5.572350610483223e-05
+        ],
+        "marginal_entropy": [
+          0.02611222040653229,
+          0.00014505434036254884
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      },
+      "all_probability": {
+        "accuracy": [
+          1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          0.007118351623180482,
+          6.395343437060944e-05
+        ],
+        "nll_difference_interval": [
+          -0.007797496784814908,
+          -0.006312034497994881
+        ],
+        "ECE10": [
+          0.007057270591157239,
+          6.394759424799279e-05
+        ],
+        "marginal_entropy": [
+          0.02611222040653229,
+          0.00014505434036254884
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      },
+      "selected_probability": {
+        "accuracy": [
+          1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          0.004860159481371823,
+          3.975940026811789e-05
+        ],
+        "nll_difference_interval": [
+          -0.005359546227871863,
+          -0.004294585208802879
+        ],
+        "ECE10": [
+          0.004829922131378006,
+          3.975680717716035e-05
+        ],
+        "marginal_entropy": [
+          0.02611222040653229,
+          0.00014505434036254884
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      },
+      "selected_hard_vote": {
+        "accuracy": [
+          1.0,
+          1.0
+        ],
+        "gain": 0.0,
+        "gain_interval": [
+          -0.005973551516349596,
+          0.005973551516349596
+        ],
+        "gain_interval_method": "conservative exact no-change bound through total outcome-turnover probability",
+        "nll": [
+          null,
+          null
+        ],
+        "nll_difference_interval": null,
+        "ECE10": [
+          null,
+          null
+        ],
+        "marginal_entropy": [
+          0.02611222040653229,
+          0.00014505434036254884
+        ],
+        "introduced_error_rate": 0.0,
+        "recovered_error_rate": 0.0
+      }
+    }
+  }
+}

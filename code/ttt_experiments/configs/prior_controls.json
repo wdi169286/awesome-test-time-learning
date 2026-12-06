@@ -1,0 +1,10 @@
+{
+  "run_id": "prior_controls_v1", "cpu_threads": 2, "gpu_devices": [],
+  "families": ["prior"],
+  "prior": {
+    "dimensions": [32, 64, 128], "support_counts": [32, 128, 512],
+    "regimes": ["diverse", "anisotropic", "replayed", "resampled"],
+    "seed_offsets": [5100000, 8100000], "tasks_per_cell": 20,
+    "queries": 64, "noise": 0.2, "fixed_regularization": 0.5
+  }
+}

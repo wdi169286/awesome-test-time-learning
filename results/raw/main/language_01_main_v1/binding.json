@@ -1,0 +1,195 @@
+{
+  "protocol": {
+    "id": "ttl_ch8_20261204_v1",
+    "status": "frozen_design_engineering_pilots_excluded",
+    "seeds": [
+      6201,
+      6202,
+      6203
+    ],
+    "stream_seeds": [
+      6301,
+      6302,
+      6303,
+      6304,
+      6305
+    ],
+    "bootstrap_draws": 3000,
+    "E1": {
+      "bits": 8,
+      "support": 32,
+      "queries": 16,
+      "steps": 4000,
+      "batch": 32,
+      "lr": 0.002,
+      "inner_steps": 4,
+      "episodes": 160,
+      "source_modes": [
+        "conventional",
+        "recall",
+        "task",
+        "joint"
+      ],
+      "inputs": [
+        "symbols",
+        "rendered_symbols"
+      ],
+      "competence_threshold": 0.75
+    },
+    "E2_language": {
+      "models": [
+        "Qwen/Qwen3-1.7B",
+        "Qwen/Qwen3-0.6B"
+      ],
+      "relations": 30,
+      "draws": 3,
+      "support": 10,
+      "queries": 16,
+      "updates": 4,
+      "lr": 0.001,
+      "rank": 8,
+      "conditions": [
+        "identifying",
+        "ambiguous",
+        "misleading"
+      ]
+    },
+    "E2_vision": {
+      "backbones": [
+        "ViT-B/32",
+        "RN50"
+      ],
+      "scenes": 500,
+      "views": 64,
+      "selection": 0.1,
+      "updates": 4,
+      "lr": 0.005,
+      "contexts": 4,
+      "natural_images": 500
+    },
+    "E3": {
+      "mechanisms": [
+        "tda",
+        "prototype",
+        "prompt"
+      ],
+      "strategies": [
+        "retain",
+        "reset",
+        "decay",
+        "selective"
+      ],
+      "schedules": [
+        "AAAA",
+        "AABB",
+        "ABBA",
+        "ABAB"
+      ],
+      "domain_change": [
+        false,
+        true
+      ],
+      "task_change": [
+        false,
+        true
+      ],
+      "images_per_domain": 600,
+      "stream_per_domain": 400,
+      "probes_per_domain": 200,
+      "entry_capacity": 40,
+      "decay_tau": 200.0,
+      "task_prompt": "semantic class names with an explicit output-label codebook",
+      "prototype_scope": "study-defined confidence-weighted prototype, not PTA reproduction",
+      "prompt_scope": "official TPT context parameters with study-defined persistence, not DynaPrompt reproduction"
+    },
+    "E4": {
+      "text_model": "Qwen/Qwen3-1.7B",
+      "vision_model": "Qwen/Qwen2.5-VL-3B-Instruct",
+      "feedback": [
+        "agreement",
+        "verifier",
+        "corrupted_verifier"
+      ],
+      "adaptation_instances": 128,
+      "evaluation_instances": 128,
+      "group_size": 8,
+      "updates": 32,
+      "batch": 4,
+      "lr": 0.0001,
+      "rank": 8,
+      "clip": 0.2,
+      "kl": 0.02,
+      "epochs_per_batch": 2,
+      "temperature": 0.8,
+      "answers": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "scope": "study-defined constrained-answer group-relative policy gradient; not reproduction of TTRL/TTRSD scores",
+      "robot": {
+        "tasks": [
+          "VideoUnmaskSwap",
+          "PickHighlight"
+        ],
+        "train_dataset": "train",
+        "train_identities": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "validation_identities": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "test_identities": 50,
+        "population": 8,
+        "generations": 4,
+        "residual_scale": 0.015,
+        "learning_rate": 0.01,
+        "parameters": 14,
+        "scope": "new bounded linear joint-action residual policy fitted by antithetic ES using official completion rewards; base VLA frozen",
+        "execution_horizon": 16,
+        "max_steps": 1300
+      }
+    },
+    "reporting": {
+      "independent_units": "source/update seed crossed with relation/scene/stream/episode identity; views, tokens and action steps are not repetitions",
+      "primary": "paired task effects and 95% crossed bootstrap CI, plus mean and SD over three independent update/source seeds",
+      "claims": "No significance declaration from three seed means; no practical equivalence from a CI including zero",
+      "old_results": "preserved with original five-seed or single-checkpoint scope, never relabeled as three-seed results",
+      "figures": "one interaction figure from completed E1/E3 records; no schematic treated as data",
+      "compute": "record sampling, feedback, wall-time, optimizer steps, peak CUDA allocation separately; do not claim wall-time matching without measured coverage"
+    }
+  },
+  "source_hashes": {
+    "e4_robot.py": "20d5cd1c97c56e1ea37f56aa81f0832bddcdd63387cb244f4cfed0ce67fd6713",
+    "assets.py": "8b99ec18aba1edad27b22f462684171b59c452d2eb7b05ae426bd677830d9a4c",
+    "e2_vision.py": "5aded4f7b9dfbafcb16b10f323a37b2517cd752a5335b88ff14dde2635745713",
+    "e2_language.py": "fdcf9caf63db8dc2b5566c2f2f0de71116f072e6bd599b9a9fa1088e7220c7d4",
+    "e3.py": "2322da8ddbe56365cff1393769cfde7b0688d1f51a75631c8a3469e20180d1ea",
+    "e3_language.py": "f028e7c8d986be1f92c7ad2149b4035ac1985b34a9837a9f9ddb9f97e9fe4718",
+    "e1.py": "672d84a51290c703f50081e3d48ac076b10dbde1f8c886cc82c0766b41838530",
+    "analyze.py": "8fbdd7eb4f0c8d4294802df94447eb27ea1092a091148ecbe8aa7bf374044e55",
+    "models.py": "3bef30b02357508f86166c1118116ec53573a9f06c7f43712211c76b18989d61",
+    "e4.py": "67b3ce8e26f5700bfe2794d9b7d1f415f320e9a9785627e2a7f524a0f1bd4606",
+    "core.py": "0c70e319a85dfe9522cf6a8a47a99a636818e67e72375b5668f83af8ab27a154",
+    "test_invariants.py": "2f593198a0cb05dba5a5c63660031d4509fac8989c0901fe4fd1c7c96a65420e",
+    "pipeline.py": "442f9b149d4eab0843877cc6de298cdb027171e34befdd99ac72094ae4f6bcbd"
+  },
+  "protocol_sha256": "0c0961c20fb1acfa283c67ffcfba6b0c3fad19b841d5b545f53e5c587cca3ec5"
+}

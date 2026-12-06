@@ -1,0 +1,5 @@
+{
+  "run_id": "uncertainty_v1", "cpu_threads": 2, "gpu_devices": [],
+  "families": ["uncertainty"],
+  "uncertainty": {"dimensions": [8, 32], "support_counts": [4, 16, 64], "tasks": 200, "noise": 0.2}
+}

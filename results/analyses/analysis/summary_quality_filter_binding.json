@@ -1,0 +1,15 @@
+{
+  "source_summary_sha256": "1de743005cd16e57bbb061127a7b3296f18dc2ad361cba10328e068db7a1abba",
+  "reviewed_summary_sha256": "1de743005cd16e57bbb061127a7b3296f18dc2ad361cba10328e068db7a1abba",
+  "removed_prompt_estimates": 0,
+  "review": {
+    "eligible_primary": false,
+    "reviewed_utc": "2026-12-04T15:28:18Z",
+    "reason": "Prompt initial context was captured from the shared model after previous experimental arms had adapted it; canonical unadapted initialization was not restored between arms. This invalidates the prompt branch, independently of outcome direction.",
+    "affected": "Only streams_02_main_v1 prompt mechanism; cache/prototype/language branches unaffected",
+    "raw_records_unchanged": true,
+    "source_sha256": "53ced93e2b359d68719d35dd343964e933b87f55800ea6c3048ce9855e4b9196",
+    "replacement": "streams_02_main_v2; canonical context restored per seed/factor/schedule/strategy, guarded by an invariant test"
+  },
+  "scope": "Remove all estimates from the known invalid prompt branch; all other point estimates and confidence intervals unchanged"
+}

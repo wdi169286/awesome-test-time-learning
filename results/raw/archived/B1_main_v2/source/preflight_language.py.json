@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "source_hashes": {
+    "language.py": "2cce740c4f54d06410c48c4c5ba587b41db937efc798596dbc90f13cb1037ef6",
+    "native.py": "8b849c03735c0559823b6dc02078a1ab1c56e678a846b8c713e144f7f80c7576",
+    "common.py": "7514a3378f206458105a25dc3519d4dd7450a5429ff6b483301cd186df5f9b9b",
+    "PROTOCOL.json": "47526cf88ced517c0b5898e6c746cb32eb091631c314b8e240a7acc8733d3b79"
+  },
+  "checkpoint": "/home/featurize/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+  "checks": [
+    "official_builder_AST",
+    "multi_token_answer_mask",
+    "masked_projection_loss_and_gradient_parity",
+    "multi_token_likelihood_parity",
+    "zero_adapter_exact",
+    "restored_logits_exact",
+    "frozen_parameters_unchanged",
+    "generation_smoke",
+    "GF2_identifiability",
+    "structural_development_exclusion",
+    "identity_disjointness"
+  ]
+}

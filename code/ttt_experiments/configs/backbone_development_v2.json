@@ -1,0 +1,13 @@
+{
+  "run_id": "backbone_development_v2", "cpu_threads": 2, "gpu_devices": [1],
+  "families": ["backbones"],
+  "backbones": {
+    "modalities": ["language", "visual"], "split": "development", "rules": 8,
+    "draws": 1, "shots": [8], "queries": 16, "batch_size": 4,
+    "feature_dimension": 32, "projection_seed": 123, "regularization": 0.5,
+    "residual_scales": [1, 4, 16], "centered_scale": 4, "head_steps": 64, "icl": true,
+    "lora": {"enabled": true, "rank": 8, "steps": [1, 4, 16, 64], "learning_rate": 0.001},
+    "language": {"checkpoint": "/home/featurize/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e", "device": "cuda:1"},
+    "visual": {"checkpoint": "/home/featurize/work/normality_survey_20261128/full_mvtec_v1/weights/ViT-B-32.pt", "device": "cuda:1"}
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "protocol_id": "official_view_budget_extension_20261129_v1",
+  "status": "design_frozen_before_new_measurements",
+  "purpose": "Preserve the official multi-view TPT mechanism: with 16 views and selection fraction 0.1 the selected set has only one member; use 64 views (six selected) on entirely new image identities. Keep the 16-view study as a reduced-view diagnostic. No repeat of TDA, language, bias, or original experiments.",
+  "existing_results_policy": "Read-only. Earlier saved prediction cohorts are reused only for the explicitly post-hoc constant-bias diagnostic. New LM queries exclude earlier query identities and all saved support identities.",
+  "gpu": 1,
+  "cpu_threads": 2,
+  "seed": 20261129,
+  "bias": {
+    "source_run": "natural_main_v4",
+    "shots": 8,
+    "draws": [
+      0,
+      1,
+      2
+    ],
+    "fit": "One intercept fitted by support-only binary logistic NLL with fixed slope one, bracket [-30,30], no query-label access",
+    "outcomes": [
+      "paired accuracy",
+      "NLL",
+      "introduced and recovered errors"
+    ],
+    "designation": "Post-hoc diagnostic on existing evaluation queries"
+  },
+  "vlm": {
+    "backbone": "OpenAI CLIP ViT-B/32",
+    "checkpoint": "/home/featurize/work/normality_survey_20261128/full_mvtec_v1/weights/ViT-B-32.pt",
+    "dataset": "CIFAR-10 test set; custom transformations, not CIFAR-10-C",
+    "development_per_class": 2,
+    "tpt_evaluation_per_class": 10,
+    "stream_per_class": 60,
+    "probe_per_class": 10,
+    "partition_policy": "Exclude every image identity in the preceding VLM partition, then perform the same class-stratified deterministic partition on the remaining test images.",
+    "conditions": [
+      "clean",
+      "brightness_0.4",
+      "gaussian_noise_0.12"
+    ],
+    "tpt": {
+      "implementation": "Official TPT prompt module, selection, marginal entropy and AdamW update; cached image encoding checked against uncached output",
+      "views": 64,
+      "view_augmentation": "Official AugMixAugmenter with 63 extra crop/flip views, augmix=False",
+      "context_init": "a_photo_of_a",
+      "n_ctx": 4,
+      "selection_p": 0.1,
+      "learning_rate": 0.005,
+      "steps": [
+        0,
+        1,
+        4
+      ],
+      "reset": "Prompt and optimizer/scaler reset for each image",
+      "comparators": [
+        "frozen first view",
+        "frozen mean probability all views",
+        "frozen mean probability selected views",
+        "adapted first view"
+      ],
+      "inference": "FP32 parameters, official CUDA AMP; all methods see the same saved view tensors",
+      "deviations": "ViT-B/32 and ten-class controlled CIFAR-10 suite; original view count64 and fraction0.1 retained. This is a method transfer rather than a published benchmark-score reproduction."
+    },
+    "tda": {
+      "implementation": "Official update_cache and compute_cache_logits functions loaded from pinned source; official entropy normalization retained",
+      "feature_views": 1,
+      "config": "Official ImageNet positive/negative cache hyperparameters, transferred without tuning",
+      "stream_seeds": [
+        11,
+        22,
+        33
+      ],
+      "scenarios": {
+        "stationary": [
+          "clean",
+          "clean",
+          "clean"
+        ],
+        "abrupt": [
+          "clean",
+          "gaussian_noise_0.12",
+          "gaussian_noise_0.12"
+        ],
+        "returning": [
+          "clean",
+          "gaussian_noise_0.12",
+          "clean"
+        ]
+      },
+      "blocks": 3,
+      "observations_per_block": 200,
+      "cache_modes": [
+        "retain",
+        "reset_each_block"
+      ],
+      "prediction_schedules": [
+        "official_write_then_predict",
+        "predict_then_write"
+      ],
+      "probes": "100 disjoint images in each of the three conditions, read-only after each block",
+      "outcomes": [
+        "prequential and official-schedule accuracy",
+        "future-probe accuracy",
+        "cache counts",
+        "state bytes",
+        "update/query time"
+      ],
+      "deviations": "ViT-B/32, one view, controlled ten-class streams; no claim to reproduce published ImageNet scores",
+      "enabled": false
+    },
+    "exclude_partition": "/home/featurize/work/ttt_survey_20261128/extensions_20261129_v2/results/mechanism_extension_v2/vlm/image_partition.json"
+  },
+  "language": {
+    "backbone": "Qwen3-1.7B",
+    "checkpoint": "/home/featurize/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+    "tasks": [
+      "boolean_expressions",
+      "causal_judgement",
+      "formal_fallacies",
+      "sports_understanding",
+      "web_of_lies",
+      "navigate",
+      "hyperbaton"
+    ],
+    "new_queries_per_task": 16,
+    "support": "10 examples sampled from remaining unseen identities; one draw; deterministic task-specific seed",
+    "source_preparation": "None beyond released checkpoint",
+    "objective": "Official Fewshot-TTT contextual Q/A sequence construction with random support order; mask all tokens except native answers",
+    "adapter": {
+      "rank": 8,
+      "scale": 1,
+      "modules": "q_proj and v_proj in all transformer blocks",
+      "dropout": 0
+    },
+    "optimizer": {
+      "name": "AdamW",
+      "learning_rate": 0.0001,
+      "weight_decay": 0,
+      "gradient_clip": 1
+    },
+    "steps": [
+      0,
+      4,
+      16
+    ],
+    "max_context": 8192,
+    "generation": {
+      "greedy": true,
+      "max_new_tokens": 10,
+      "batch_size": 1,
+      "parser": "Unmodified official Fewshot-TTT post_process_answer; raw text retained",
+      "thinking": false
+    },
+    "comparators": [
+      "frozen ICL on same native demonstration prompt",
+      "adapted ICL at each saved budget"
+    ],
+    "checks": [
+      "zero adapter parity",
+      "support/query disjointness",
+      "answer masking",
+      "nonzero adapter gradient",
+      "finite loss",
+      "frozen tensor version invariance",
+      "exact restored logits"
+    ],
+    "deviations": "Qwen rather than Llama-3.1-8B, Hugging Face rather than torchtune/vLLM, rank eight q/v-only adapters, short budget, seven-task subset; explicit mechanism transfer"
+  },
+  "analysis": {
+    "intervals": "10000 paired bootstrap draws; TPT resamples image identities jointly across conditions, LM resamples tasks, TDA resamples stream seeds and probe image identities with dependencies preserved",
+    "multiplicity": "Exploratory effect sizes and intervals; no uncorrected winner selection or claims of confirmatory significance",
+    "result_policy": "No invented numerical expectations. Red DUMMY: TBD cells remain until verified measured records exist. Failed and incomplete runs remain recorded.",
+    "designation": "Official-view-budget reference designated by code-fidelity review before inspecting the reduced-view effect estimates. The reduced-view observations already exist; no public preregistration is claimed."
+  },
+  "vla": {
+    "status": "literature_only_in_this_cycle",
+    "reason": "No validated compatible baseline policy, simulator, feedback checkpoint and successful rollout currently established; offline action-head experiments would not answer the proposed closed-loop question."
+  },
+  "stop_conditions": [
+    "Existing output directory: fail without overwriting",
+    "Numerical parity or leakage check failure: stop and retain diagnostics",
+    "OOM: retain failure, revise resource protocol under a new run ID",
+    "No selection of hyperparameters on evaluation labels"
+  ]
+}

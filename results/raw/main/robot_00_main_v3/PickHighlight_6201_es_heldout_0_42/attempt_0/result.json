@@ -1,0 +1,31 @@
+{
+  "task": "PickHighlight",
+  "episode": 42,
+  "dataset": "test",
+  "mode": "full",
+  "success": true,
+  "outcome": "success",
+  "execution_steps": 739,
+  "policy_calls": 47,
+  "seconds": 27.358745489269495,
+  "initial_rgb_sha256": "bef0c9df57f82abb00926b2e6037b38ea70b2b2128d5769aae54c2e187ff9e3a",
+  "initial_state_sha256": "1618adc1c73ee0da44ec3c968736d2b7b0c8995a297654105c6d0f8c9f35514e",
+  "initial_frame_count": 1,
+  "peak_transmitted_history_frames": 16,
+  "policy_seed": 42,
+  "task_goal": "first press the button, then pick up all cubes that have been highlighteted with white areas on the table",
+  "first_manipulation": {
+    "step": 218,
+    "objects": [
+      "cube_red_0"
+    ],
+    "targets": [
+      "cube_red_0",
+      "cube_blue_3"
+    ],
+    "unambiguous": true,
+    "target_correct": true,
+    "task_stage": 1
+  },
+  "maximum_task_stage": 4
+}

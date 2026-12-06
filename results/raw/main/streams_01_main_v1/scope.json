@@ -1,0 +1,8 @@
+{
+  "official_components": "TDA update_cache and compute_cache_logits; TPT text prompt construction",
+  "interventions": "study-defined global-capacity admission, output codebooks, persistence and selective eligibility",
+  "prototype": "confidence-selected prototype control, not PTA",
+  "prompt": "single-view prompt persistence control, not DynaPrompt",
+  "probe_policy": "read-only; no probe labels update state",
+  "selection_information": "all methods receive current semantic-to-output codebook"
+}

@@ -1,0 +1,9 @@
+{
+  "run_id": "protocol_control_v1", "cpu_threads": 2, "gpu_devices": [1],
+  "families": ["protocol_control"],
+  "protocol_control": {
+    "source_run": "natural_main_v4", "shots": 8, "queries": 64, "batch_size": 1,
+    "tasks": ["boolean_expressions", "causal_judgement", "formal_fallacies", "sports_understanding", "web_of_lies", "navigate", "hyperbaton"],
+    "language": {"checkpoint": "/home/featurize/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e", "device": "cuda:1", "max_context": 8192}
+  }
+}

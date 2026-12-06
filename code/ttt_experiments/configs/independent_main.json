@@ -1,0 +1,23 @@
+{
+  "run_id": "independent_main_v3", "cpu_threads": 2, "gpu_devices": [1],
+  "families": ["backbones", "natural"],
+  "backbones": {
+    "modalities": ["language", "visual"], "split": "evaluation", "rules": 64,
+    "draws": 3, "shots": [4, 8, 16], "queries": 16, "query_sampling": "fixed_balanced", "batch_size": 4,
+    "feature_dimension": 32, "projection_seed": 123, "regularization": 0.5,
+    "residual_scales": [1, 4, 16], "centered_scale": 4, "head_steps": 64, "icl": true,
+    "lora_rule_limit": 8, "lora_draw_limit": 1,
+    "lora": {"enabled": true, "rank": 8, "steps": [4, 16, 64], "learning_rate": 0.001},
+    "language": {"checkpoint": "/home/featurize/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e", "device": "cuda:1"},
+    "visual": {"checkpoint": "/home/featurize/work/normality_survey_20261128/full_mvtec_v1/weights/ViT-B-32.pt", "device": "cuda:1"}
+  },
+  "natural": {
+    "tasks": ["boolean_expressions", "causal_judgement", "formal_fallacies", "sports_understanding", "web_of_lies", "navigate", "hyperbaton"],
+    "draws": 3, "shots": [4, 8, 16], "queries": 64, "batch_size": 1,
+    "feature_dimension": 32, "projection_seed": 123, "regularization": 0.5,
+    "residual_scales": [1, 4, 16], "centered_scale": 4, "head_steps": 64, "icl": true,
+    "lora_draw_limit": 1,
+    "lora": {"enabled": true, "rank": 8, "steps": [4, 16], "learning_rate": 0.001},
+    "language": {"checkpoint": "/home/featurize/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e", "device": "cuda:1", "max_context": 8192}
+  }
+}

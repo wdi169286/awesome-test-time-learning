@@ -1,0 +1,3353 @@
+{
+  "protocol": "ttl_ch8_20261204_v2",
+  "static_cohort_offset": 3000000,
+  "reports": {
+    "E1": {
+      "accuracy": [
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 1.0,
+          "seed_sd": 0.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.996875,
+          "seed_sd": 0.0006765823467066184,
+          "ci95": [
+            0.99375,
+            0.99921875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.8403645833333333,
+          "seed_sd": 0.001193379087228064,
+          "ci95": [
+            0.8238248697916667,
+            0.8561197916666666
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9467447916666667,
+          "seed_sd": 0.0025113673856752327,
+          "ci95": [
+            0.935283203125,
+            0.95703125
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.652734375,
+          "seed_sd": 0.003197403426512664,
+          "ci95": [
+            0.63046875,
+            0.6747395833333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.48333333333333334,
+          "seed_sd": 0.005274642994929429,
+          "ci95": [
+            0.46392903645833333,
+            0.50365234375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.43450520833333334,
+          "seed_sd": 0.0014788823817188327,
+          "ci95": [
+            0.41666341145833335,
+            0.4515625
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.4766927083333333,
+          "seed_sd": 0.0013718299157360401,
+          "ci95": [
+            0.457421875,
+            0.4945345052083333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.99921875,
+          "seed_sd": 1.3597399555105182e-16,
+          "ci95": [
+            0.99765625,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 1.0,
+          "seed_sd": 0.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.6911458333333333,
+          "seed_sd": 0.0008131507810414741,
+          "ci95": [
+            0.6662760416666667,
+            0.7175813802083333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9647135416666667,
+          "seed_sd": 0.00022552744890218474,
+          "ci95": [
+            0.9553385416666667,
+            0.9733072916666666
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.539453125,
+          "seed_sd": 0.0003906249999999778,
+          "ci95": [
+            0.51875,
+            0.561201171875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.5227864583333334,
+          "seed_sd": 0.0013718299157360085,
+          "ci95": [
+            0.5052083333333334,
+            0.540625
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.5067708333333333,
+          "seed_sd": 0.00045105489780443355,
+          "ci95": [
+            0.48828125,
+            0.524609375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.5467447916666667,
+          "seed_sd": 0.00022552744890218474,
+          "ci95": [
+            0.527734375,
+            0.5649739583333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.99765625,
+          "seed_sd": 0.0003906249999999778,
+          "ci95": [
+            0.994921875,
+            0.9997395833333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9970052083333333,
+          "seed_sd": 0.0004510548978044336,
+          "ci95": [
+            0.9916666666666667,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.7734375,
+          "seed_sd": 0.0030508787796510554,
+          "ci95": [
+            0.75078125,
+            0.797529296875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9938802083333333,
+          "seed_sd": 0.00045105489780436947,
+          "ci95": [
+            0.9878873697916667,
+            0.9981770833333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5565104166666667,
+          "seed_sd": 0.001578692142315403,
+          "ci95": [
+            0.5348958333333333,
+            0.5790397135416666
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.486328125,
+          "seed_sd": 0.0020669932117692094,
+          "ci95": [
+            0.467578125,
+            0.5046907552083333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.465234375,
+          "seed_sd": 0.002029747040119791,
+          "ci95": [
+            0.44674479166666664,
+            0.48437825520833333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.486328125,
+          "seed_sd": 0.002439452343124382,
+          "ci95": [
+            0.4669270833333333,
+            0.5049479166666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9970052083333333,
+          "seed_sd": 0.00022552744890224884,
+          "ci95": [
+            0.994140625,
+            0.99921875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9983072916666667,
+          "seed_sd": 0.0008131507810414741,
+          "ci95": [
+            0.99375,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.775390625,
+          "seed_sd": 0.0011718750000000444,
+          "ci95": [
+            0.7528645833333333,
+            0.799091796875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.99375,
+          "seed_sd": 0.0003906249999999778,
+          "ci95": [
+            0.987626953125,
+            0.998046875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5592447916666666,
+          "seed_sd": 0.0009021097956088031,
+          "ci95": [
+            0.5378873697916666,
+            0.5816438802083334
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.48333333333333334,
+          "seed_sd": 0.0012556836928376163,
+          "ci95": [
+            0.46470703125,
+            0.5014322916666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.46236979166666664,
+          "seed_sd": 0.0014788823817188203,
+          "ci95": [
+            0.4440104166666667,
+            0.481640625
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.4825520833333333,
+          "seed_sd": 0.0018042195912175742,
+          "ci95": [
+            0.46393229166666666,
+            0.5010416666666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 1.0,
+          "seed_sd": 0.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9990885416666667,
+          "seed_sd": 0.00022552744890224884,
+          "ci95": [
+            0.99765625,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.8393229166666667,
+          "seed_sd": 0.0008131507810414563,
+          "ci95": [
+            0.82265625,
+            0.855859375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9467447916666667,
+          "seed_sd": 0.00045105489780436947,
+          "ci95": [
+            0.9360677083333333,
+            0.9574251302083333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.6548177083333333,
+          "seed_sd": 0.0009830513587592152,
+          "ci95": [
+            0.6307291666666667,
+            0.677734375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.49609375,
+          "seed_sd": 0.0030508787796510554,
+          "ci95": [
+            0.47369791666666666,
+            0.5175813802083333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.43841145833333334,
+          "seed_sd": 0.002931856835728568,
+          "ci95": [
+            0.419658203125,
+            0.45703450520833333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.4571614583333333,
+          "seed_sd": 0.001578692142315403,
+          "ci95": [
+            0.440361328125,
+            0.47356770833333334
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.999609375,
+          "seed_sd": 0.0,
+          "ci95": [
+            0.998828125,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 1.0,
+          "seed_sd": 0.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.6985677083333334,
+          "seed_sd": 0.00022552744890218474,
+          "ci95": [
+            0.671220703125,
+            0.7255208333333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.961328125,
+          "seed_sd": 0.0003906249999999778,
+          "ci95": [
+            0.9526041666666667,
+            0.9697916666666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5358072916666666,
+          "seed_sd": 0.0004510548978044336,
+          "ci95": [
+            0.513408203125,
+            0.5578157552083334
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.5229166666666667,
+          "seed_sd": 0.00045105489780436947,
+          "ci95": [
+            0.5013020833333334,
+            0.54296875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.5096354166666667,
+          "seed_sd": 0.00022552744890218474,
+          "ci95": [
+            0.49049479166666665,
+            0.5274739583333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.5438802083333333,
+          "seed_sd": 0.001127637244510988,
+          "ci95": [
+            0.5247395833333334,
+            0.562763671875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9986979166666666,
+          "seed_sd": 0.00022552744890218474,
+          "ci95": [
+            0.9967447916666666,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9975260416666667,
+          "seed_sd": 0.0005966895436140683,
+          "ci95": [
+            0.9934895833333334,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.7748697916666667,
+          "seed_sd": 0.003932205435036846,
+          "ci95": [
+            0.748828125,
+            0.7998697916666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9947916666666666,
+          "seed_sd": 0.0005966895436140562,
+          "ci95": [
+            0.991015625,
+            0.9979166666666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5600260416666667,
+          "seed_sd": 0.0017614256846964539,
+          "ci95": [
+            0.5373665364583333,
+            0.5826920572916666
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.484765625,
+          "seed_sd": 0.002949154076277638,
+          "ci95": [
+            0.46236979166666664,
+            0.5046875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.461328125,
+          "seed_sd": 0.003726325005534927,
+          "ci95": [
+            0.44296875,
+            0.479560546875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.478515625,
+          "seed_sd": 0.0031974034265126942,
+          "ci95": [
+            0.46015625,
+            0.4973958333333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9986979166666666,
+          "seed_sd": 0.00022552744890218474,
+          "ci95": [
+            0.9967447916666666,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9994791666666667,
+          "seed_sd": 0.00045105489780436947,
+          "ci95": [
+            0.99765625,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.77421875,
+          "seed_sd": 0.003726325005534988,
+          "ci95": [
+            0.7481705729166667,
+            0.79921875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9944010416666667,
+          "seed_sd": 0.00045105489780436947,
+          "ci95": [
+            0.990625,
+            0.99765625
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5598958333333334,
+          "seed_sd": 0.0005966895436140562,
+          "ci95": [
+            0.537109375,
+            0.5821647135416667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.4837239583333333,
+          "seed_sd": 0.003712650372235206,
+          "ci95": [
+            0.4617154947916667,
+            0.5035188802083334
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.4608072916666667,
+          "seed_sd": 0.003157384284630781,
+          "ci95": [
+            0.44205403645833335,
+            0.47890625
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.47760416666666666,
+          "seed_sd": 0.002983447718070208,
+          "ci95": [
+            0.459375,
+            0.4966178385416667
+          ],
+          "seeds": 3,
+          "units": 160
+        }
+      ],
+      "paired_effect": [
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "family": "recall"
+          },
+          "mean": -0.003125,
+          "seed_sd": 0.0006765823467065928,
+          "ci95": [
+            -0.00625,
+            -0.00078125
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "family": "source"
+          },
+          "mean": 0.10638020833333334,
+          "seed_sd": 0.003692043458009853,
+          "ci95": [
+            0.088671875,
+            0.125
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "family": "heldout"
+          },
+          "mean": -0.16940104166666667,
+          "seed_sd": 0.0022211877746395815,
+          "ci95": [
+            -0.193623046875,
+            -0.14583007812499998
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "family": "composition"
+          },
+          "mean": 0.0421875,
+          "seed_sd": 0.001033496605884606,
+          "ci95": [
+            0.023307291666666667,
+            0.060286458333333334
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "family": "recall"
+          },
+          "mean": 0.00078125,
+          "seed_sd": 1.3278710503032405e-19,
+          "ci95": [
+            0.0,
+            0.00234375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "family": "source"
+          },
+          "mean": 0.2735677083333333,
+          "seed_sd": 0.0005966895436140381,
+          "ci95": [
+            0.246875,
+            0.299482421875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "family": "heldout"
+          },
+          "mean": -0.016666666666666666,
+          "seed_sd": 0.0016263015620829162,
+          "ci95": [
+            -0.03802408854166666,
+            0.004427083333333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "family": "composition"
+          },
+          "mean": 0.03997395833333333,
+          "seed_sd": 0.00022552744890220078,
+          "ci95": [
+            0.016796875,
+            0.062890625
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "family": "recall"
+          },
+          "mean": -0.0006510416666666666,
+          "seed_sd": 0.00022552744890219758,
+          "ci95": [
+            -0.006380208333333333,
+            0.0037760416666666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "family": "source"
+          },
+          "mean": 0.22044270833333332,
+          "seed_sd": 0.0035011275155595726,
+          "ci95": [
+            0.19609049479166668,
+            0.24336263020833335
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "family": "heldout"
+          },
+          "mean": -0.07018229166666666,
+          "seed_sd": 0.003501127515559573,
+          "ci95": [
+            -0.0921875,
+            -0.04986979166666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "family": "composition"
+          },
+          "mean": 0.02109375,
+          "seed_sd": 0.0006765823467065923,
+          "ci95": [
+            -0.000390625,
+            0.04283854166666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "family": "recall"
+          },
+          "mean": 0.0013020833333333333,
+          "seed_sd": 0.0009830513587592122,
+          "ci95": [
+            -0.003515625,
+            0.005078125
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "family": "source"
+          },
+          "mean": 0.218359375,
+          "seed_sd": 0.001408418466978114,
+          "ci95": [
+            0.194921875,
+            0.240625
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "family": "heldout"
+          },
+          "mean": -0.07591145833333333,
+          "seed_sd": 0.0012556836928376263,
+          "ci95": [
+            -0.096875,
+            -0.055338541666666664
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "family": "composition"
+          },
+          "mean": 0.020182291666666668,
+          "seed_sd": 0.0018460217290049259,
+          "ci95": [
+            -0.0015657552083333324,
+            0.042317708333333336
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "family": "recall"
+          },
+          "mean": -0.0009114583333333333,
+          "seed_sd": 0.0002255274489021975,
+          "ci95": [
+            -0.00234375,
+            0.0
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "family": "source"
+          },
+          "mean": 0.107421875,
+          "seed_sd": 0.0011718750000000028,
+          "ci95": [
+            0.08932291666666667,
+            0.12643229166666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "family": "heldout"
+          },
+          "mean": -0.15872395833333333,
+          "seed_sd": 0.0038538147361845657,
+          "ci95": [
+            -0.18658854166666666,
+            -0.13266601562499994
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "family": "composition"
+          },
+          "mean": 0.01875,
+          "seed_sd": 0.0014084184669781196,
+          "ci95": [
+            -0.0002636718749999989,
+            0.037109375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "family": "recall"
+          },
+          "mean": 0.000390625,
+          "seed_sd": 6.639355251516202e-20,
+          "ci95": [
+            0.0,
+            0.001171875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "family": "source"
+          },
+          "mean": 0.26276041666666666,
+          "seed_sd": 0.0005966895436140623,
+          "ci95": [
+            0.23554361979166666,
+            0.29180013020833334
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "family": "heldout"
+          },
+          "mean": -0.012890625,
+          "seed_sd": 2.1245936804851847e-18,
+          "ci95": [
+            -0.04180013020833333,
+            0.014716796875000012
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "family": "composition"
+          },
+          "mean": 0.03424479166666667,
+          "seed_sd": 0.0009021097956087911,
+          "ci95": [
+            0.012890625,
+            0.055989583333333336
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "family": "recall"
+          },
+          "mean": -0.001171875,
+          "seed_sd": 0.000390625,
+          "ci95": [
+            -0.005598958333333333,
+            0.0020865885416666784
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "family": "source"
+          },
+          "mean": 0.219921875,
+          "seed_sd": 0.0035156250000000083,
+          "ci95": [
+            0.194921875,
+            0.24557291666666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "family": "heldout"
+          },
+          "mean": -0.07526041666666666,
+          "seed_sd": 0.004709151385423206,
+          "ci95": [
+            -0.10260416666666666,
+            -0.048177083333333336
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "family": "composition"
+          },
+          "mean": 0.0171875,
+          "seed_sd": 0.0006765823467065923,
+          "ci95": [
+            -0.002734375,
+            0.037109375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "family": "recall"
+          },
+          "mean": 0.00078125,
+          "seed_sd": 0.00039062499999999997,
+          "ci95": [
+            -0.001171875,
+            0.002864583333333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "family": "source"
+          },
+          "mean": 0.22018229166666667,
+          "seed_sd": 0.00395156013163893,
+          "ci95": [
+            0.19530924479166667,
+            0.24583658854166668
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "family": "heldout"
+          },
+          "mean": -0.076171875,
+          "seed_sd": 0.003964410767614149,
+          "ci95": [
+            -0.10390950520833334,
+            -0.05
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "family": "composition"
+          },
+          "mean": 0.016796875,
+          "seed_sd": 0.001033496605884606,
+          "ci95": [
+            -0.002994791666666667,
+            0.03659179687500001
+          ],
+          "seeds": 3,
+          "units": 160
+        }
+      ],
+      "relation_clustered_accuracy": [
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 1.0,
+          "seed_sd": 0.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9964668367346938,
+          "seed_sd": 0.0004418496958083764,
+          "ci95": [
+            0.9921301020408163,
+            0.9994897959183673
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.8390753600823045,
+          "seed_sd": 0.0021427886087589964,
+          "ci95": [
+            0.8164660838293651,
+            0.8602718529541447
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9458452748383304,
+          "seed_sd": 0.004083371758995182,
+          "ci95": [
+            0.9283970711162552,
+            0.9616515560699589
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.6593946909571909,
+          "seed_sd": 0.0022464864870920154,
+          "ci95": [
+            0.6218670503397066,
+            0.6958386534617004
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.48771445857383355,
+          "seed_sd": 0.004347270049939274,
+          "ci95": [
+            0.4601780133928572,
+            0.521035563973064
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.4290536175710595,
+          "seed_sd": 0.001165709991482798,
+          "ci95": [
+            0.408672076873385,
+            0.44985545865633075
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.47701469638242894,
+          "seed_sd": 0.0010742775214311877,
+          "ci95": [
+            0.4561045502260982,
+            0.49732114018087853
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9992857142857142,
+          "seed_sd": 1.3597399555105182e-16,
+          "ci95": [
+            0.9978571428571428,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 1.0,
+          "seed_sd": 0.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.6895454420194005,
+          "seed_sd": 0.0007899535196545024,
+          "ci95": [
+            0.6558033647486774,
+            0.7204826836695327
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9618620480599647,
+          "seed_sd": 0.0004173091754008411,
+          "ci95": [
+            0.9458964740410053,
+            0.975242676642416
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5439864793771043,
+          "seed_sd": 0.00025945396806613684,
+          "ci95": [
+            0.5242127459490741,
+            0.5648721064814813
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.5241774140211641,
+          "seed_sd": 0.001307370409344335,
+          "ci95": [
+            0.505923112261003,
+            0.5421064373271405
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.5092175387596899,
+          "seed_sd": 0.00041958595144591765,
+          "ci95": [
+            0.4881982800387597,
+            0.530366703003876
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.5431726421188631,
+          "seed_sd": 0.0006966825713314044,
+          "ci95": [
+            0.5212939074612403,
+            0.5644946099806203
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9975496031746031,
+          "seed_sd": 0.0005226018726614286,
+          "ci95": [
+            0.9947420634920634,
+            0.999702380952381
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.997485119047619,
+          "seed_sd": 0.00025774565588825693,
+          "ci95": [
+            0.9925297619047619,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.7698362176660787,
+          "seed_sd": 0.0036631162819621473,
+          "ci95": [
+            0.7358092895723104,
+            0.8012296764770723
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9860780423280423,
+          "seed_sd": 0.0004009376869371746,
+          "ci95": [
+            0.9636815889550263,
+            0.9983052248677249
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5611231737012986,
+          "seed_sd": 0.0018265933981800385,
+          "ci95": [
+            0.5355385486186267,
+            0.5882570628156567
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.48820515422077926,
+          "seed_sd": 0.0016352139311193992,
+          "ci95": [
+            0.47068237621753245,
+            0.5073416155603655
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.46531007751937986,
+          "seed_sd": 0.0026252079459415404,
+          "ci95": [
+            0.4427679869186047,
+            0.4882247254521964
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.47769702842377265,
+          "seed_sd": 0.0029345114062144374,
+          "ci95": [
+            0.4551738129844961,
+            0.499031613372093
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9968154761904761,
+          "seed_sd": 0.00020619652471063116,
+          "ci95": [
+            0.993452380952381,
+            0.9994642857142857
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.998452380952381,
+          "seed_sd": 0.0007434521426665338,
+          "ci95": [
+            0.9942857142857143,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.771609531158142,
+          "seed_sd": 0.0007866689571889131,
+          "ci95": [
+            0.7384304269547325,
+            0.802322944223986
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9859815917107583,
+          "seed_sd": 0.0003187251474123683,
+          "ci95": [
+            0.9638527199074074,
+            0.9981481481481481
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5640609217171716,
+          "seed_sd": 0.0012206614791450885,
+          "ci95": [
+            0.5382417534722221,
+            0.5912559119844277
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.48592028920153923,
+          "seed_sd": 0.0009289807898476304,
+          "ci95": [
+            0.46930555273719343,
+            0.50442925065386
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.4621204780361757,
+          "seed_sd": 0.0013999304301991317,
+          "ci95": [
+            0.43994640261627904,
+            0.4845694040697674
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.4745962532299741,
+          "seed_sd": 0.0017409165586523595,
+          "ci95": [
+            0.4522675427971576,
+            0.49567385335917313
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 1.0,
+          "seed_sd": 0.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9990258487654321,
+          "seed_sd": 0.0003341147391143122,
+          "ci95": [
+            0.9976176697530865,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.8339869010875955,
+          "seed_sd": 0.00108597262784892,
+          "ci95": [
+            0.8113808111496913,
+            0.8530702355691505
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9465707212669017,
+          "seed_sd": 0.00044680070238701245,
+          "ci95": [
+            0.9328890806419018,
+            0.9594272268610377
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.6465019615800867,
+          "seed_sd": 0.00027302468263892604,
+          "ci95": [
+            0.602183636025433,
+            0.6872321569489538
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.48926012355699855,
+          "seed_sd": 0.0054813094926212,
+          "ci95": [
+            0.46279375225468977,
+            0.517879881403319
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.4433403558052434,
+          "seed_sd": 0.003818988127869329,
+          "ci95": [
+            0.42267146535580524,
+            0.46477869460049936
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.45894584893882645,
+          "seed_sd": 0.0016486752975948765,
+          "ci95": [
+            0.4409322331460674,
+            0.4766388693820225
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9995659722222222,
+          "seed_sd": 0.0,
+          "ci95": [
+            0.9986979166666666,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 1.0,
+          "seed_sd": 0.0,
+          "ci95": [
+            1.0,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.6976617614638448,
+          "seed_sd": 0.0002505860543357822,
+          "ci95": [
+            0.6692414847883597,
+            0.7254836826223545
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9627783289241623,
+          "seed_sd": 0.0003055881812025759,
+          "ci95": [
+            0.9532634583057761,
+            0.9715363894400354
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5276900703463203,
+          "seed_sd": 0.00045513277910944137,
+          "ci95": [
+            0.4983998917748918,
+            0.5557708671536796
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.518592058982684,
+          "seed_sd": 0.0005821621281023714,
+          "ci95": [
+            0.49667723552489185,
+            0.5412265540449134
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.5130383895131085,
+          "seed_sd": 0.000175561797752799,
+          "ci95": [
+            0.4943700257490636,
+            0.532713600187266
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.5381125156054931,
+          "seed_sd": 0.0006655244268583254,
+          "ci95": [
+            0.5186092579588015,
+            0.5573496995942572
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9986689814814815,
+          "seed_sd": 0.0002004688434685232,
+          "ci95": [
+            0.9965277777777778,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9980324074074074,
+          "seed_sd": 0.00041022705088993006,
+          "ci95": [
+            0.9942100694444443,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.7705563822751322,
+          "seed_sd": 0.004316328528888593,
+          "ci95": [
+            0.7392305479772926,
+            0.7994555707120811
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9957816633597885,
+          "seed_sd": 0.0005067789319484725,
+          "ci95": [
+            0.9928157035383598,
+            0.9983136470734129
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.549787270021645,
+          "seed_sd": 0.00144762448759986,
+          "ci95": [
+            0.5146231737012987,
+            0.5834274469020564
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.48088575487012986,
+          "seed_sd": 0.00248165985825844,
+          "ci95": [
+            0.46126052658279215,
+            0.5007661661255411
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.4667251872659176,
+          "seed_sd": 0.003964277138397547,
+          "ci95": [
+            0.44672811329588014,
+            0.4866615948813982
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.4764240012484394,
+          "seed_sd": 0.0025658018444587333,
+          "ci95": [
+            0.4571431218789013,
+            0.49462488295880147
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "recall"
+          },
+          "mean": 0.9986689814814815,
+          "seed_sd": 0.0002004688434685232,
+          "ci95": [
+            0.9965277777777778,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "recall"
+          },
+          "mean": 0.9994212962962963,
+          "seed_sd": 0.0005011721086715644,
+          "ci95": [
+            0.9973958333333334,
+            1.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "source"
+          },
+          "mean": 0.7701788470017635,
+          "seed_sd": 0.0038386506759171433,
+          "ci95": [
+            0.7395174713403879,
+            0.79825443328373
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "source"
+          },
+          "mean": 0.9952511849647266,
+          "seed_sd": 0.00039098206131761906,
+          "ci95": [
+            0.9921942170965611,
+            0.9978878864914023
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "heldout"
+          },
+          "mean": 0.5494855925324675,
+          "seed_sd": 0.000576577393750288,
+          "ci95": [
+            0.5144652073187229,
+            0.5828568046536796
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "heldout"
+          },
+          "mean": 0.47914806547619043,
+          "seed_sd": 0.0035625451750607865,
+          "ci95": [
+            0.4596207555465368,
+            0.49902960971320337
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "False",
+            "family": "composition"
+          },
+          "mean": 0.4658356741573034,
+          "seed_sd": 0.003671905300105529,
+          "ci95": [
+            0.4454763576779026,
+            0.48606497737203497
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "updated": "True",
+            "family": "composition"
+          },
+          "mean": 0.4761704119850187,
+          "seed_sd": 0.003149256565326202,
+          "ci95": [
+            0.45677180867665423,
+            0.49434417915106116
+          ],
+          "seeds": 3,
+          "units": 89
+        }
+      ],
+      "relation_clustered_update_effect": [
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "family": "recall"
+          },
+          "mean": -0.003533163265306123,
+          "seed_sd": 0.0004418496958083873,
+          "ci95": [
+            -0.007869897959183674,
+            -0.0005102040816326533
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "family": "source"
+          },
+          "mean": 0.10676991475602587,
+          "seed_sd": 0.006097125317121862,
+          "ci95": [
+            0.07990596064814816,
+            0.13527011339836864
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "family": "heldout"
+          },
+          "mean": -0.1716802323833574,
+          "seed_sd": 0.002817246253486729,
+          "ci95": [
+            -0.21803564194775132,
+            -0.12665498267646705
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "conventional",
+            "family": "composition"
+          },
+          "mean": 0.04796107881136951,
+          "seed_sd": 0.0010443626475597526,
+          "ci95": [
+            0.025876433301033595,
+            0.06859849402454782
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "family": "recall"
+          },
+          "mean": 0.0007142857142857149,
+          "seed_sd": 0.0,
+          "ci95": [
+            0.0,
+            0.0021428571428571447
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "family": "source"
+          },
+          "mean": 0.2723166060405644,
+          "seed_sd": 0.0004343491608486896,
+          "ci95": [
+            0.2424154334766314,
+            0.30485625413359796
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "family": "heldout"
+          },
+          "mean": -0.01980906535594036,
+          "seed_sd": 0.0014502965528218708,
+          "ci95": [
+            -0.04546469813462002,
+            -1.4989929052440148e-05
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "recall",
+            "family": "composition"
+          },
+          "mean": 0.03395510335917312,
+          "seed_sd": 0.0008222469256466545,
+          "ci95": [
+            0.005649426679586567,
+            0.06052365956072353
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "family": "recall"
+          },
+          "mean": -6.448412698412543e-05,
+          "seed_sd": 0.000343660874517635,
+          "ci95": [
+            -0.005833333333333332,
+            0.004405133928571433
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "family": "source"
+          },
+          "mean": 0.21624182466196357,
+          "seed_sd": 0.004063447107799859,
+          "ci95": [
+            0.1849288676697531,
+            0.25053051284171074
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "family": "heldout"
+          },
+          "mean": -0.07291801948051947,
+          "seed_sd": 0.0033912406345699294,
+          "ci95": [
+            -0.09589933186026936,
+            -0.05362844403860028
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "task",
+            "family": "composition"
+          },
+          "mean": 0.012386950904392766,
+          "seed_sd": 0.0013810972554924794,
+          "ci95": [
+            -0.015690104166666666,
+            0.03863866682816537
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "family": "recall"
+          },
+          "mean": 0.001636904761904762,
+          "seed_sd": 0.0008987898137227066,
+          "ci95": [
+            -0.003304315476190472,
+            0.005953125000000004
+          ],
+          "seeds": 3,
+          "units": 35
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "family": "source"
+          },
+          "mean": 0.2143720605526161,
+          "seed_sd": 0.0010803473783015372,
+          "ci95": [
+            0.18374621086860674,
+            0.24849478477733686
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "family": "heldout"
+          },
+          "mean": -0.07814063251563251,
+          "seed_sd": 0.001896544618463971,
+          "ci95": [
+            -0.10085093870250122,
+            -0.058191757605820085
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "source": "joint",
+            "family": "composition"
+          },
+          "mean": 0.012475775193798453,
+          "seed_sd": 0.001942710141999204,
+          "ci95": [
+            -0.015342881944444444,
+            0.03841650516795865
+          ],
+          "seeds": 3,
+          "units": 86
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "family": "recall"
+          },
+          "mean": -0.0009741512345679003,
+          "seed_sd": 0.00033411473911436736,
+          "ci95": [
+            -0.0023823302469135783,
+            0.0
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "family": "source"
+          },
+          "mean": 0.1125838201793063,
+          "seed_sd": 0.0015242195485595778,
+          "ci95": [
+            0.08385985036375662,
+            0.14247523285934743
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "family": "heldout"
+          },
+          "mean": -0.15724183802308803,
+          "seed_sd": 0.005209650999873494,
+          "ci95": [
+            -0.20754397490530305,
+            -0.10615537912608225
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "conventional",
+            "family": "composition"
+          },
+          "mean": 0.01560549313358302,
+          "seed_sd": 0.0027353690797948882,
+          "ci95": [
+            -0.004897491416978773,
+            0.03532742275280899
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "family": "recall"
+          },
+          "mean": 0.00043402777777777775,
+          "seed_sd": 0.0,
+          "ci95": [
+            0.0,
+            0.0013020833333333333
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "family": "source"
+          },
+          "mean": 0.2651165674603175,
+          "seed_sd": 0.0004861211872373595,
+          "ci95": [
+            0.23561533771494708,
+            0.2961543416556437
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "family": "heldout"
+          },
+          "mean": -0.00909801136363636,
+          "seed_sd": 0.00021275471039792156,
+          "ci95": [
+            -0.02949754802489177,
+            0.01388109611742425
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "recall",
+            "family": "composition"
+          },
+          "mean": 0.025074126092384522,
+          "seed_sd": 0.0004977118766453263,
+          "ci95": [
+            0.0036784098002496913,
+            0.04601338171036205
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "family": "recall"
+          },
+          "mean": -0.000636574074074076,
+          "seed_sd": 0.00021845585750204864,
+          "ci95": [
+            -0.0046875000000000016,
+            0.0025462962962962935
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "family": "source"
+          },
+          "mean": 0.22522528108465606,
+          "seed_sd": 0.0039620063125724095,
+          "ci95": [
+            0.19660319871582896,
+            0.25654172867063496
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "family": "heldout"
+          },
+          "mean": -0.06890151515151513,
+          "seed_sd": 0.0038461377089023755,
+          "ci95": [
+            -0.09639818102904042,
+            -0.041711766098484836
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "task",
+            "family": "composition"
+          },
+          "mean": 0.009698813982521847,
+          "seed_sd": 0.001404559403405437,
+          "ci95": [
+            -0.012368328651685393,
+            0.03133017322097379
+          ],
+          "seeds": 3,
+          "units": 89
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "family": "recall"
+          },
+          "mean": 0.0007523148148148132,
+          "seed_sd": 0.00043691171500409435,
+          "ci95": [
+            -0.0015046296296296305,
+            0.0031264467592592594
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "family": "source"
+          },
+          "mean": 0.225072337962963,
+          "seed_sd": 0.00415144611762119,
+          "ci95": [
+            0.19709838651895942,
+            0.2562429556602734
+          ],
+          "seeds": 3,
+          "units": 36
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "family": "heldout"
+          },
+          "mean": -0.07033752705627706,
+          "seed_sd": 0.004066477954300679,
+          "ci95": [
+            -0.09799671378968251,
+            -0.04274617266414141
+          ],
+          "seeds": 3,
+          "units": 20
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "source": "joint",
+            "family": "composition"
+          },
+          "mean": 0.010334737827715355,
+          "seed_sd": 0.0020246774218172017,
+          "ci95": [
+            -0.012076213327091136,
+            0.03268590043695381
+          ],
+          "seeds": 3,
+          "units": 89
+        }
+      ],
+      "preparation_update_interaction": [
+        {
+          "key": {
+            "input": "symbols",
+            "family": "recall"
+          },
+          "mean": 0.004427083333333333,
+          "seed_sd": 0.001578692142315383,
+          "ci95": [
+            -0.001044921874999999,
+            0.009375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "family": "source"
+          },
+          "mean": 0.11197916666666667,
+          "seed_sd": 0.0022888536238602803,
+          "ci95": [
+            0.090751953125,
+            0.13359375
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "family": "heldout"
+          },
+          "mean": 0.09348958333333333,
+          "seed_sd": 0.0033222267766075697,
+          "ci95": [
+            0.07083333333333333,
+            0.11680013020833334
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "family": "composition"
+          },
+          "mean": -0.022005208333333335,
+          "seed_sd": 0.0020045318122839393,
+          "ci95": [
+            -0.03854166666666667,
+            -0.00390625
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "family": "recall"
+          },
+          "mean": 0.0016927083333333334,
+          "seed_sd": 0.00022552744890219753,
+          "ci95": [
+            -0.00078125,
+            0.0048177083333333336
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "family": "source"
+          },
+          "mean": 0.11276041666666667,
+          "seed_sd": 0.004176826805298295,
+          "ci95": [
+            0.09283854166666666,
+            0.13385416666666666
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "family": "heldout"
+          },
+          "mean": 0.08255208333333333,
+          "seed_sd": 0.007206299011469638,
+          "ci95": [
+            0.0578125,
+            0.10638671875000003
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "family": "composition"
+          },
+          "mean": -0.001953125,
+          "seed_sd": 0.0023437500000000003,
+          "ci95": [
+            -0.021875,
+            0.017708333333333333
+          ],
+          "seeds": 3,
+          "units": 160
+        }
+      ],
+      "matched_loss_preparation_update_interaction": [
+        {
+          "key": {
+            "input": "symbols",
+            "family": "recall"
+          },
+          "mean": 0.0024739583333333332,
+          "seed_sd": 0.0008131507810414581,
+          "ci95": [
+            -0.00390625,
+            0.007942708333333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "family": "source"
+          },
+          "mean": 0.1140625,
+          "seed_sd": 0.002734375000000002,
+          "ci95": [
+            0.09270182291666668,
+            0.13567708333333334
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "family": "heldout"
+          },
+          "mean": 0.09921875,
+          "seed_sd": 0.004504907263543282,
+          "ci95": [
+            0.075126953125,
+            0.123046875
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "symbols",
+            "family": "composition"
+          },
+          "mean": -0.02109375,
+          "seed_sd": 0.000781249999999999,
+          "ci95": [
+            -0.037890625,
+            -0.0032552083333333335
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "family": "recall"
+          },
+          "mean": -0.00026041666666666666,
+          "seed_sd": 0.0005966895436140418,
+          "ci95": [
+            -0.004820963541666666,
+            0.0037760416666666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "family": "source"
+          },
+          "mean": 0.1125,
+          "seed_sd": 0.003100489817653819,
+          "ci95": [
+            0.092578125,
+            0.13333333333333333
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "family": "heldout"
+          },
+          "mean": 0.08346354166666667,
+          "seed_sd": 0.006068323019651587,
+          "ci95": [
+            0.058203125,
+            0.10768229166666667
+          ],
+          "seeds": 3,
+          "units": 160
+        },
+        {
+          "key": {
+            "input": "rendered_symbols",
+            "family": "composition"
+          },
+          "mean": -0.0015625,
+          "seed_sd": 0.0020669932117692116,
+          "ci95": [
+            -0.021484375,
+            0.01810221354166668
+          ],
+          "seeds": 3,
+          "units": 160
+        }
+      ]
+    }
+  },
+  "resources": {},
+  "coverage": {
+    "E1": {
+      "expected": [
+        "main"
+      ],
+      "completed": [
+        "main"
+      ],
+      "pending": []
+    },
+    "E2_language": {
+      "expected": [
+        "Qwen/Qwen3-1.7B",
+        "Qwen/Qwen3-0.6B"
+      ],
+      "completed": [],
+      "pending": [
+        "Qwen/Qwen3-1.7B",
+        "Qwen/Qwen3-0.6B"
+      ]
+    },
+    "E2_vision": {
+      "expected": [
+        "rendered:ViT-B/32",
+        "rendered:RN50",
+        "pets:ViT-B/32",
+        "pets:RN50"
+      ],
+      "completed": [],
+      "pending": [
+        "rendered:ViT-B/32",
+        "rendered:RN50",
+        "pets:ViT-B/32",
+        "pets:RN50"
+      ]
+    },
+    "E3": {
+      "expected": [
+        "tda:main",
+        "prototype:main",
+        "prompt:main",
+        "tda:fixed_pool_rebind",
+        "prototype:fixed_pool_rebind"
+      ],
+      "completed": [],
+      "pending": [
+        "tda:main",
+        "prototype:main",
+        "prompt:main",
+        "tda:fixed_pool_rebind",
+        "prototype:fixed_pool_rebind"
+      ]
+    },
+    "E3_language": {
+      "expected": [
+        "main"
+      ],
+      "completed": [],
+      "pending": [
+        "main"
+      ]
+    },
+    "E4_text": {
+      "expected": [
+        "main"
+      ],
+      "completed": [],
+      "pending": [
+        "main"
+      ]
+    },
+    "E4_vision": {
+      "expected": [
+        "main"
+      ],
+      "completed": [],
+      "pending": [
+        "main"
+      ]
+    },
+    "E4_robot": {
+      "expected": [
+        "main"
+      ],
+      "completed": [],
+      "pending": [
+        "main"
+      ]
+    }
+  },
+  "reporting": "mean, sample SD over seeds, crossed 95% interval; intervals conditional on declared task and checkpoint families",
+  "pending": [
+    "E2_language",
+    "E2_vision",
+    "E3",
+    "E3_language",
+    "E4_text",
+    "E4_vision",
+    "E4_robot"
+  ]
+}

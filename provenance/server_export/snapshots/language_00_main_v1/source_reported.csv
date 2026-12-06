@@ -1,0 +1,41 @@
+panel,method,model,benchmark,protocol,metric,reference,value,delta,cost,citation,source_file,page,locator,warning
+A,TTT-NTP,Llama-3.1-8B,RULER Full-13,4--32K mean,Acc.,55.8,59.7,3.9,0.4B CPT tokens,tttntp,chapter4_20261203/tttntp.pdf,8,Table 1,Base-to-TTL differences include source preparation
+A,TTT-NTP,Mistral-7B-v0.3,RULER Full-13,4--32K mean,Acc.,70.6,73.63,3.03,0.1B CPT tokens,tttntp,chapter4_20261203/tttntp.pdf,8,Table 1,Base-to-TTL differences include source preparation
+A,TTT-NTP,Qwen3-4B,RULER Full-13,4--32K mean,Acc.,81.92,85.98,4.06,2B CPT tokens,tttntp,chapter4_20261203/tttntp.pdf,8,Table 1,Base-to-TTL differences include source preparation
+A,TTT-NTP,Qwen3-0.6B,RULER Full-13,4--32K mean,Acc.,68.55,71.43,2.88,0.2B CPT tokens,tttntp,chapter4_20261203/tttntp.pdf,8,Table 1,Base-to-TTL differences include source preparation
+A,TTT-E2E,3B,128K LM,H100 latency,Speed,1.0,2.7,1.7,164B source tokens,ttte2e,ttte2e.pdf,1,Abstract and Figure 1,"Relative speed, not an accuracy gain"
+A,Mem-TTT,GR00T N1.7,RMBench,released setting,Success,23.4,79.9,56.5,NR,memttt,memttt.pdf,1,Abstract,Recall preparation plus memory integration
+A,Mem-TTT,real robot,4-task mean,bimanual,Success,33.5,77.8,44.3,NR,memttt,memttt.pdf,1,Abstract,Cross-study rankings are not defined
+B,Contextual TTT,Llama-3.1-8B,BBH,10-shot / 5 draws,Acc.,50.5,57.8,7.3,rank 64,fewshotttt,fewshotttt.pdf,7,Figure 8,Shared TTT has different cross-task state access
+B,No permutations,Llama-3.1-8B,BBH,10-shot / 5 draws,Acc.,50.5,55.7,5.2,rank 64,fewshotttt,fewshotttt.pdf,7,Figure 8,Shared TTT has different cross-task state access
+B,Direct I/O,Llama-3.1-8B,BBH,10-shot / 5 draws,Acc.,50.5,51.5,1.0,rank 64,fewshotttt,fewshotttt.pdf,7,Figure 8,Shared TTT has different cross-task state access
+B,Shared TTT,Llama-3.1-8B,BBH,10-shot / 5 draws,Acc.,50.5,59.8,9.3,rank 64,fewshotttt,fewshotttt.pdf,7,Figure 8,Shared TTT has different cross-task state access
+B,No demo loss,Llama-3.1-8B,BBH,10-shot / 5 draws,Acc.,50.5,54.4,3.9,rank 64,fewshotttt,fewshotttt.pdf,7,Figure 8,Shared TTT has different cross-task state access
+B,Input/output loss,Llama-3.1-8B,BBH,10-shot / 5 draws,Acc.,50.5,55.9,5.4,rank 64,fewshotttt,fewshotttt.pdf,7,Figure 8,Shared TTT has different cross-task state access
+B,WAM-TTT,LDA / WAM,9 manipulation tasks,Orig.,Progress,48.4,61.1,12.7,25 trials / cell,wamttt,wamttt.pdf,18,Table C.1,Reference is WAM-ICL; source preparation differs; progress is not success
+B,WAM-TTT,LDA / WAM,9 manipulation tasks,New,Progress,7.1,46.2,39.1,25 trials / cell,wamttt,wamttt.pdf,18,Table C.1,Reference is WAM-ICL; source preparation differs; progress is not success
+C,TPT,CLIP RN50,ImageNet,episodic,Acc.,59.81,60.74,0.93,12h50m,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP RN50,ImageNet-A,episodic,Acc.,23.24,26.67,3.43,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP RN50,ImageNet-V2,episodic,Acc.,52.91,54.7,1.79,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP RN50,ImageNet-R,episodic,Acc.,60.72,59.11,-1.61,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP RN50,ImageNet-Sketch,episodic,Acc.,35.48,35.09,-0.39,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP RN50,ImageNet,online cache,Acc.,59.81,61.35,1.54,16m,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP RN50,ImageNet-A,online cache,Acc.,23.24,30.29,7.05,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP RN50,ImageNet-V2,online cache,Acc.,52.91,55.54,2.63,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP RN50,ImageNet-R,online cache,Acc.,60.72,62.58,1.86,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP RN50,ImageNet-Sketch,online cache,Acc.,35.48,38.12,2.64,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP ViT-B/16,ImageNet,episodic,Acc.,68.34,68.98,0.64,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP ViT-B/16,ImageNet-A,episodic,Acc.,49.89,54.77,4.88,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP ViT-B/16,ImageNet-V2,episodic,Acc.,61.88,63.45,1.57,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP ViT-B/16,ImageNet-R,episodic,Acc.,77.65,77.06,-0.59,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TPT,CLIP ViT-B/16,ImageNet-Sketch,episodic,Acc.,48.24,47.94,-0.3,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP ViT-B/16,ImageNet,online cache,Acc.,68.34,69.51,1.17,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP ViT-B/16,ImageNet-A,online cache,Acc.,49.89,60.11,10.22,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP ViT-B/16,ImageNet-V2,online cache,Acc.,61.88,64.67,2.79,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP ViT-B/16,ImageNet-R,online cache,Acc.,77.65,80.24,2.59,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+C,TDA,CLIP ViT-B/16,ImageNet-Sketch,online cache,Acc.,48.24,50.54,2.3,NR,tda,tda.pdf,6,Table 1; cost from Table 2,TPT and CLIP values are carried from TPT; timing is TDA authors hardware
+D,TTRL,Qwen2.5-Math-7B,AIME 2024,3K / sampled pass@1,Pass@1,12.9,40.2,27.3,16 draws / query,ttrl,ttrl.pdf,6,Table 1,Pinned local v3; not early abstract relative gains
+D,TTRL,Qwen2.5-Math-7B,AMC,3K / sampled pass@1,Pass@1,35.6,68.1,32.5,16 draws / query,ttrl,ttrl.pdf,6,Table 1,Pinned local v3; not early abstract relative gains
+D,TTRL,Qwen2.5-Math-7B,MATH-500,3K / sampled pass@1,Pass@1,46.7,83.4,36.7,16 draws / query,ttrl,ttrl.pdf,6,Table 1,Pinned local v3; not early abstract relative gains
+D,TTRL,Qwen2.5-Math-7B,GPQA,3K / sampled pass@1,Pass@1,29.1,27.7,-1.4,16 draws / query,ttrl,ttrl.pdf,6,Table 1,Pinned local v3; not early abstract relative gains
+D,TTRSD,InternVL3-2B,MMMU,20 unlabeled inputs,Acc.,35.79,49.32,13.53,20 inputs,ttrsd,ttrsd.pdf,1,Abstract,Self-distillation differs from frozen reranking

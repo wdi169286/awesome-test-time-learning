@@ -1,0 +1,15 @@
+{
+  "code_sha256": "9c037ff4478036fdda80761a1fe755df3aef9de5a12960af31b39d041a5096b3",
+  "tasks": [
+    "VideoUnmaskSwap",
+    "PickHighlight"
+  ],
+  "checkpoint": "Yinpei/mme_vla_suite recurrent-ttt-context 79999",
+  "action_space": "joint_angle",
+  "control": "pd_joint_pos",
+  "sampling": "released checkpoint with policy RNG seed42 reset per episode",
+  "execution_horizon": 16,
+  "max_execution_steps": 1300,
+  "no_oracle_executor": true,
+  "no_oracle_subgoal": true
+}

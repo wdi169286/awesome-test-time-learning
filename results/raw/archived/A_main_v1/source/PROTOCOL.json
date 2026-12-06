@@ -1,0 +1,63 @@
+{
+  "protocol_id": "source_update_read_20261203_v1",
+  "status": "development_then_lock_before_main_evaluation",
+  "purpose": "Test prepared state use, task-relevant evidence and conditional applicability under paired observations. No positive result is required.",
+  "existing_records": "Read-only. All earlier experiments and the r106 archives retain their original provenance.",
+  "resources": {"cpu_threads_per_job": 2, "native_gpu_memory_limit_gib": 2, "language_gpu_memory_limit_gib": 12, "vision_gpu_memory_limit_gib": 8},
+  "A": {
+    "model": "Small source-trained TTT-Linear with learned keys, queries, label embeddings, initialization and nonlinear task readout",
+    "input_bits": 10, "key_dimension": 32, "value_dimension": 8,
+    "support": 16, "queries": 16, "inner_steps": 4,
+    "inner_objective": "One half squared output-vector error, averaged over support examples; output coordinates are summed",
+    "updates": ["gradient", "diagonal_preconditioned_gradient"],
+    "source_seeds": [3101,3102,3103,3104,3105],
+    "outer_steps": 3000, "outer_batch": 32, "outer_learning_rate": 0.002,
+    "source_tasks": ["fresh random association", "degree-one and selected degree-two parity rules"],
+    "evaluation_tasks": ["fresh association", "held-out degree-two rules", "held-out degree-three compositions", "unseen entries of a random truth table"],
+    "calibration": "Source-validation episodes only, common multiplier grid [0.25,0.5,1,2,4], followed by one positive logit scale",
+    "probe": "Separate source-validation-fitted linear decoder on key-addressed fast-state reads. No evaluation labels fit a probe.",
+    "interventions": ["zero-write reference", "frozen attention using the same supports", "within-model state from label-complemented valid history", "fact-preserving support permutation"],
+    "episodes_per_family": 500,
+    "statistical_units": "Source seeds crossed with independent association episodes or held-out rule identities. Repeated supports and queries remain clustered by rule."
+  },
+  "B1": {
+    "backbone": "Existing Qwen3-1.7B checkpoint, BF16, fixed backbone and fresh rank-eight q/v adapters",
+    "tasks": 40, "support_draws": 2, "demonstrations": 10, "queries": 16,
+    "families": ["fresh instances of development-level relations", "held-out degree-three relation compositions"],
+    "identifiability": "Binary affine-parity support design has full GF(2) rank, including the intercept column",
+    "verbalizers": [["A","B"],["dax","wug"]],
+    "conditions": ["frozen ICL", "contextual updates on correct support labels", "contextual updates on shuffled support labels"],
+    "updates": 4,
+    "scope": "Novel relative to the declared development relation bank, without claiming absence from foundation-model pretraining"
+  },
+  "B2": {
+    "backbone": "Pinned official TPT modules with existing CLIP ViT-B/32",
+    "independent_scene_identities": 500,
+    "evidence": ["known target-preserving views", "known target-erased views", "relation counterfactual with updated label"],
+    "semantic_annotation": "Renderer scene graph and exact target masks; never CLIP confidence",
+    "factorial": "All or fixed selected views crossed with zero or four prompt updates. Pair each update with the same readout at zero steps.",
+    "additional_references": ["original-image readout used by TPT", "ordinary probability aggregation", "zero-temperature selected-view vote"],
+    "views": 64, "selected_views": 6,
+    "outcomes": ["correctness", "NLL", "ECE", "introduced errors", "local entropy", "disjoint-query transfer"],
+    "scope": "Controlled rendered-semantic diagnostic, not a reproduction of ImageNet robustness"
+  },
+  "C": {
+    "phases": ["fixed history with changed query addressing", "online writing under stable, abrupt, returning and interleaved schedules"],
+    "conditions": ["reset", "retain", "recency decay", "available-cue routing", "oracle routing reference"],
+    "stream_seeds": [5101,5102,5103,5104,5105],
+    "controls": "Common observations, fixed total cache or state capacity, separate class mixtures and temporal correlation, and disjoint read-only probes",
+    "natural_image_extension": "CIFAR-10 and independently collected CIFAR-10.1 share the same class set; domain changes are separated from task-label changes",
+    "information_audit": "Record the query cue, cache provenance, pseudo-label, admission, routing and age. Oracle identity is an extra-information diagnostic."
+  },
+  "D": {
+    "status": "feasibility_audit_required_before_scope_lock",
+    "preferred_platform": "Original RoboMME VideoUnmaskSwap and PickHighlight",
+    "primary_measurements": ["historical fact availability", "valid within-model state intervention and target selection", "paired-initial-state closed-loop completion"],
+    "restrictions": "No claim of a new memory-swap protocol, no raw state swaps across independently trained representations, no offline action loss substituted for rollout outcomes, no RoboMME-Plus development or test starts without a separate budget ledger"
+  },
+  "reporting": {
+    "preserve": ["configuration", "source hash", "checkpoint", "task and support identity", "query identity", "state identity", "raw logits or responses", "losses", "cost", "failures and fixes"],
+    "intervals": "Paired outer-unit resampling, separating source-seed and query variation",
+    "placeholder_values": "Historical dummy values are drafting artifacts only and will be removed from the scientific article."
+  }
+}

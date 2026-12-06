@@ -1,0 +1,78 @@
+{
+  "kind": "posthoc_source_family_positive_control",
+  "records": 10000,
+  "source_rule_accuracy_matrix": [
+    [
+      0.60865,
+      0.60385
+    ],
+    [
+      0.618925,
+      0.622625
+    ]
+  ],
+  "parity_reference_accuracy": 1.0,
+  "source_checkpoint_updates": "No retraining or calibration revision",
+  "selection_audit": [
+    {
+      "model": "3101_diagonal",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 2000,
+      "checkpoint_sha256": "266832b4e63047c83d5a91ae2250adcb6b5d1b5b5223061f0940d35c8d8f5fcf"
+    },
+    {
+      "model": "3101_gradient",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 3000,
+      "checkpoint_sha256": "e9da47ebc57a57aad625733cae47e2e386ce229f315939000e98dad39e22ff2e"
+    },
+    {
+      "model": "3102_diagonal",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 2250,
+      "checkpoint_sha256": "380bc9dd19cfe669ed7ed772b9141099d0e812d9499dd701b1505178f9c0b0a0"
+    },
+    {
+      "model": "3102_gradient",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 3000,
+      "checkpoint_sha256": "62a56e7366d08e32a9ba9eca7cf635c1735fe93294ab9720f5afe5e07bc0f55d"
+    },
+    {
+      "model": "3103_diagonal",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 2750,
+      "checkpoint_sha256": "0a15d55e554c9f583abad5861b0e0da494c53092a1491f23d1479c202a608918"
+    },
+    {
+      "model": "3103_gradient",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 2750,
+      "checkpoint_sha256": "7914a23240eefdfee8ff2e58d4bc8db97faf1ddd52b9687ab66e154357f1f5ed"
+    },
+    {
+      "model": "3104_diagonal",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 3000,
+      "checkpoint_sha256": "57bd005e865e025cb96c366537ab0518a6c79aec43427f5ebcac49eed2a01003"
+    },
+    {
+      "model": "3104_gradient",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 3000,
+      "checkpoint_sha256": "b951022b4f802943f43dd673a308553a268f63dc5e2ebf060d03b98c31803585"
+    },
+    {
+      "model": "3105_diagonal",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 2500,
+      "checkpoint_sha256": "07614d036ef96ed5e5be16ce7dcba1247ff6958c250a7ed3464b4b5e700f893d"
+    },
+    {
+      "model": "3105_gradient",
+      "total_steps": 3000,
+      "selected_checkpoint_step": 2750,
+      "checkpoint_sha256": "81f18606b2515f34f25e38ebba882c9f31dddd4c198081336493e490f44e931e"
+    }
+  ]
+}

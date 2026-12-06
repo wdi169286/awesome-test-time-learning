@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "source_hashes": {
+    "source_reference.py": "864fcd27ce93e37a79e783d24c45a91b5bb1d37fe81c963935e967373a6b9579",
+    "native.py": "8b849c03735c0559823b6dc02078a1ab1c56e678a846b8c713e144f7f80c7576",
+    "common.py": "7514a3378f206458105a25dc3519d4dd7450a5429ff6b483301cd186df5f9b9b",
+    "PROTOCOL.json": "47526cf88ced517c0b5898e6c746cb32eb091631c314b8e240a7acc8733d3b79"
+  },
+  "checks": [
+    "independent_GF2_solver",
+    "support_only_fit",
+    "source_and_heldout_rule_positive_controls"
+  ]
+}

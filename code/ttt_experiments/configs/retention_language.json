@@ -1,0 +1,13 @@
+{
+  "run_id": "retention_language_v1", "cpu_threads": 2, "gpu_devices": [1],
+  "families": ["retention_language"],
+  "retention_language": {
+    "rules": 8, "rule_offset": 8, "shots": 8, "new_queries": 16,
+    "old_tasks": ["boolean_expressions", "causal_judgement", "formal_fallacies", "sports_understanding", "web_of_lies", "navigate", "hyperbaton"],
+    "old_queries_per_task": 32, "batch_size": 4,
+    "feature_dimension": 32, "projection_seed": 123, "regularization": 0.5,
+    "residual_scales": [1, 4, 16], "centered_scale": 4, "head_steps": 64,
+    "lora": {"enabled": true, "rank": 8, "steps": [4, 16, 64], "learning_rate": 0.001},
+    "language": {"checkpoint": "/home/featurize/.cache/huggingface/hub/models--Qwen--Qwen3-1.7B/snapshots/70d244cc86ccca08cf5af4e1e306ecf908b1ad5e", "device": "cuda:1"}
+  }
+}

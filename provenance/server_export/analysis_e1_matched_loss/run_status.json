@@ -1,0 +1,464 @@
+[
+  {
+    "job": "E1_main_v1",
+    "state": "complete",
+    "block": "E1",
+    "pilot": false,
+    "seconds": 1970.5935039520264
+  },
+  {
+    "job": "E1_pilot_v1",
+    "state": "complete",
+    "block": "E1",
+    "pilot": true,
+    "seconds": 8.71854543685913
+  },
+  {
+    "job": "E2_lang_pilot_v1",
+    "state": "superseded",
+    "pilot": true,
+    "reason": "Replaced network download with verified existing public checkpoint on shared storage"
+  },
+  {
+    "job": "E2_lang_pilot_v2",
+    "state": "complete",
+    "block": "E2_language",
+    "pilot": true,
+    "seconds": 32.75737547874451
+  },
+  {
+    "job": "E2_vis_pilot_v1",
+    "state": "complete",
+    "block": "E2_vision",
+    "pilot": true,
+    "seconds": 16.704015254974365
+  },
+  {
+    "job": "E3_language_pilot_v1",
+    "state": "complete",
+    "block": "E3_language",
+    "pilot": true,
+    "seconds": 35.67461681365967
+  },
+  {
+    "job": "E3_prompt_pilot_v1",
+    "state": "failed",
+    "block": "E3",
+    "pilot": true,
+    "error": "RuntimeError",
+    "message": "expected mat1 and mat2 to have the same dtype, but got: c10::Half != float",
+    "seconds": 14.155430316925049
+  },
+  {
+    "job": "E3_prompt_pilot_v2",
+    "state": "complete",
+    "block": "E3",
+    "pilot": true,
+    "seconds": 44.1128876209259
+  },
+  {
+    "job": "E3_prototype_pilot_v1",
+    "state": "complete",
+    "block": "E3",
+    "pilot": true,
+    "seconds": 28.71034264564514
+  },
+  {
+    "job": "E3_tda_pilot_v1",
+    "state": "complete",
+    "block": "E3",
+    "pilot": true,
+    "seconds": 108.53264260292053
+  },
+  {
+    "job": "E4_robot_pilot_v1",
+    "state": "complete",
+    "block": "E4_robot",
+    "pilot": true,
+    "seconds": 227.13575983047485
+  },
+  {
+    "job": "E4_text_pilot_v1",
+    "state": "superseded",
+    "pilot": true,
+    "reason": "Replaced network download with verified existing public checkpoint on shared storage"
+  },
+  {
+    "job": "E4_text_pilot_v2",
+    "state": "complete",
+    "block": "E4_text",
+    "pilot": true,
+    "seconds": 26.064528465270996
+  },
+  {
+    "job": "E4_text_pilot_v3",
+    "state": "complete",
+    "block": "E4_text",
+    "pilot": true,
+    "seconds": 9.331391334533691
+  },
+  {
+    "job": "E4_vision_pilot_v1",
+    "state": "failed",
+    "block": "E4_vision",
+    "pilot": true,
+    "error": "TypeError",
+    "message": "Qwen2_5_VLForConditionalGeneration.forward() got an unexpected keyword argument 'logits_to_keep'",
+    "seconds": 1358.9441010951996
+  },
+  {
+    "job": "RN50_pets_pilot_v1",
+    "state": "complete",
+    "block": "E2_vision",
+    "pilot": true,
+    "seconds": 27.979399919509888
+  },
+  {
+    "job": "assets_v1",
+    "state": "complete",
+    "block": "assets",
+    "pilot": false,
+    "seconds": 115.38393211364746
+  },
+  {
+    "job": "feedback_00_main_v1",
+    "state": "complete",
+    "block": "E4_text",
+    "pilot": false,
+    "seconds": 100.08568620681763
+  },
+  {
+    "job": "feedback_00_main_v2",
+    "state": "complete",
+    "block": "E4_text",
+    "pilot": false,
+    "seconds": 98.29259061813354
+  },
+  {
+    "job": "feedback_00_pilot_v1",
+    "state": "complete",
+    "block": "E4_text",
+    "pilot": true,
+    "seconds": 31.07160711288452
+  },
+  {
+    "job": "feedback_00_pilot_v2",
+    "state": "complete",
+    "block": "E4_text",
+    "pilot": true,
+    "seconds": 7.247571706771851
+  },
+  {
+    "job": "feedback_01_pilot_v1",
+    "state": "failed",
+    "block": "E4_vision",
+    "pilot": true,
+    "error": "TypeError",
+    "message": "Qwen2_5_VLForConditionalGeneration.forward() got an unexpected keyword argument 'logits_to_keep'",
+    "seconds": 1010.6400754451752
+  },
+  {
+    "job": "feedback_01_pilot_v2",
+    "state": "failed",
+    "block": "E4_vision",
+    "pilot": true,
+    "error": "TypeError",
+    "message": "Qwen2_5_VLForConditionalGeneration.forward() got an unexpected keyword argument 'logits_to_keep'",
+    "seconds": 522.863169670105
+  },
+  {
+    "job": "feedback_vision_00_main_v3",
+    "state": "complete",
+    "block": "E4_vision",
+    "pilot": false,
+    "seconds": 279.90362429618835
+  },
+  {
+    "job": "feedback_vision_00_pilot_v3",
+    "state": "complete",
+    "block": "E4_vision",
+    "pilot": true,
+    "seconds": 13.698248624801636
+  },
+  {
+    "job": "fixed_pool_pilot_v1",
+    "state": "complete",
+    "block": "E3",
+    "pilot": true,
+    "seconds": 5.210331439971924
+  },
+  {
+    "job": "invariant_tests_v1",
+    "state": "complete",
+    "block": "invariants",
+    "pilot": true,
+    "seconds": 0.8774182796478271
+  },
+  {
+    "job": "invariant_tests_v2",
+    "state": "complete",
+    "block": "invariants",
+    "pilot": true,
+    "seconds": 0.8121421337127686
+  },
+  {
+    "job": "language_00_main_v1",
+    "state": "complete",
+    "block": "E2_language",
+    "pilot": false,
+    "seconds": 666.5367343425751
+  },
+  {
+    "job": "language_00_pilot_v1",
+    "state": "complete",
+    "block": "E2_language",
+    "pilot": true,
+    "seconds": 42.63130712509155
+  },
+  {
+    "job": "language_01_main_v1",
+    "state": "complete",
+    "block": "E3_language",
+    "pilot": false,
+    "seconds": 857.8077802658081
+  },
+  {
+    "job": "language_01_pilot_v1",
+    "state": "complete",
+    "block": "E3_language",
+    "pilot": true,
+    "seconds": 49.15713143348694
+  },
+  {
+    "job": "language_02_main_v1",
+    "state": "complete",
+    "block": "E2_language",
+    "pilot": false,
+    "seconds": 546.3252470493317
+  },
+  {
+    "job": "language_02_pilot_v1",
+    "state": "complete",
+    "block": "E2_language",
+    "pilot": true,
+    "seconds": 15.835639715194702
+  },
+  {
+    "job": "public_asset_download_v1",
+    "state": "complete",
+    "block": "asset_download",
+    "pilot": true,
+    "seconds": 231.22836256027222
+  },
+  {
+    "job": "queue_feedback_v1",
+    "state": "superseded",
+    "pilot": false,
+    "reason": "Static feedback protocol amended after text-interface/zero-update audit; v2 uses official chat interface and disjoint cohorts. Initial outputs retained."
+  },
+  {
+    "job": "queue_feedback_v2",
+    "state": "failed",
+    "block": "pipeline_feedback",
+    "pilot": false,
+    "error": "RuntimeError",
+    "message": "Stage failed; dependent main experiments were not launched: feedback_01_pilot_v2",
+    "seconds": 633.6422307491302
+  },
+  {
+    "job": "queue_feedback_vision_v3",
+    "state": "complete",
+    "block": "pipeline_feedback_vision",
+    "pilot": false,
+    "seconds": 297.0785620212555
+  },
+  {
+    "job": "queue_language_v1",
+    "state": "complete",
+    "block": "pipeline_language",
+    "pilot": false,
+    "seconds": 2197.5253484249115
+  },
+  {
+    "job": "queue_robot_v1",
+    "state": "running",
+    "block": "pipeline_robot",
+    "pilot": false,
+    "started": 1796365842.6820886
+  },
+  {
+    "job": "queue_streams_v1",
+    "state": "running",
+    "block": "pipeline_streams",
+    "pilot": false,
+    "started": 1796367732.3252687
+  },
+  {
+    "job": "queue_vision_v1",
+    "state": "failed",
+    "block": "pipeline_vision",
+    "pilot": false,
+    "error": "RuntimeError",
+    "message": "Stage failed; dependent main experiments were not launched: vision_01_pilot_v1",
+    "seconds": 1524.9863364696503
+  },
+  {
+    "job": "queue_vision_v2",
+    "state": "failed",
+    "block": "pipeline_vision",
+    "pilot": false,
+    "error": "RuntimeError",
+    "message": "Stage failed; dependent main experiments were not launched: vision_01_main_v2",
+    "seconds": 1282.0801043510437
+  },
+  {
+    "job": "queue_vision_v3",
+    "state": "running",
+    "block": "pipeline_vision",
+    "pilot": false,
+    "started": 1796369884.674644
+  },
+  {
+    "job": "result_collector_v1",
+    "state": "superseded",
+    "pilot": false,
+    "reason": "Collector release v2 adds fixed-pool read controls, configuration coverage and atomic report artifacts; completed raw results unchanged."
+  },
+  {
+    "job": "result_collector_v2",
+    "state": "running",
+    "block": "collector",
+    "pilot": false,
+    "started": 1796368951.5222175
+  },
+  {
+    "job": "robot_00_main_v1",
+    "state": "running",
+    "block": "E4_robot",
+    "pilot": false,
+    "started": 1796365928.3252535
+  },
+  {
+    "job": "robot_00_pilot_v1",
+    "state": "complete",
+    "block": "E4_robot",
+    "pilot": true,
+    "seconds": 84.31909942626953
+  },
+  {
+    "job": "stream_cohort_check_v1",
+    "state": "complete",
+    "block": "stream_integrity",
+    "pilot": true,
+    "seconds": 6.5240373611450195
+  },
+  {
+    "job": "streams_00_main_v1",
+    "state": "complete",
+    "block": "E3",
+    "pilot": false,
+    "seconds": 1048.3360888957977
+  },
+  {
+    "job": "streams_00_main_v1_read_control",
+    "state": "complete",
+    "block": "E3",
+    "pilot": false,
+    "seconds": 369.69440054893494
+  },
+  {
+    "job": "streams_00_pilot_v1",
+    "state": "complete",
+    "block": "E3",
+    "pilot": true,
+    "seconds": 9.850649356842041
+  },
+  {
+    "job": "streams_01_main_v1",
+    "state": "complete",
+    "block": "E3",
+    "pilot": false,
+    "seconds": 1143.1370918750763
+  },
+  {
+    "job": "streams_01_main_v1_read_control",
+    "state": "complete",
+    "block": "E3",
+    "pilot": false,
+    "seconds": 267.5732569694519
+  },
+  {
+    "job": "streams_01_pilot_v1",
+    "state": "complete",
+    "block": "E3",
+    "pilot": true,
+    "seconds": 17.305877208709717
+  },
+  {
+    "job": "streams_02_main_v1",
+    "state": "running",
+    "block": "E3",
+    "pilot": false,
+    "started": 1796369991.2294247
+  },
+  {
+    "job": "streams_02_pilot_v1",
+    "state": "complete",
+    "block": "E3",
+    "pilot": true,
+    "seconds": 31.526889085769653
+  },
+  {
+    "job": "vision_00_main_v1",
+    "state": "complete",
+    "block": "E2_vision",
+    "pilot": false,
+    "seconds": 1472.9211821556091
+  },
+  {
+    "job": "vision_00_pilot_v1",
+    "state": "complete",
+    "block": "E2_vision",
+    "pilot": true,
+    "seconds": 20.802178859710693
+  },
+  {
+    "job": "vision_01_main_v2",
+    "state": "failed",
+    "block": "E2_vision",
+    "pilot": false,
+    "error": "ValueError",
+    "message": "Invalid trimap",
+    "seconds": 1254.5239000320435
+  },
+  {
+    "job": "vision_01_main_v3",
+    "state": "running",
+    "block": "E2_vision",
+    "pilot": false,
+    "started": 1796369916.2744749
+  },
+  {
+    "job": "vision_01_pilot_v1",
+    "state": "failed",
+    "block": "E2_vision",
+    "pilot": true,
+    "error": "AssertionError",
+    "message": "",
+    "seconds": 16.37381339073181
+  },
+  {
+    "job": "vision_01_pilot_v2",
+    "state": "complete",
+    "block": "E2_vision",
+    "pilot": true,
+    "seconds": 22.8266441822052
+  },
+  {
+    "job": "vision_01_pilot_v3",
+    "state": "complete",
+    "block": "E2_vision",
+    "pilot": true,
+    "seconds": 27.759486436843872
+  }
+]

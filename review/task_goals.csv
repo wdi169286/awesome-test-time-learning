@@ -1,0 +1,23 @@
+citation_key,method_variant,learning_problems,acquisition,utilization,transfer_and_success_test
+tttlayers,Native sequence memory,context assimilation,Observed prefix associations,Jointly prepared writes and sequence reads,Later-token prediction with permitted prefix access
+ttte2e,Observed-context adaptation,context assimilation,Observed context tokens,Meta-prepared token updates in the language model,Later questions requiring the supplied context
+fewshotttt,Contextual demonstrations,task induction,Labeled demonstrations and task-preserving transformations,Contextual sequence learning and the answer interface,Disjoint demonstrated-task queries under stated preparation
+ttrl,Agreement-based learning,policy improvement,Sampled-answer agreement,Reward-weighted policy updates,Transductive outcomes distinguished from fresh-question tests
+sun2020,Auxiliary-task adaptation,distribution adaptation,Unlabeled deployment self-supervision,Shared features prepared by main and auxiliary tasks,Independent task correctness under the encountered change
+tttpp,Aligned auxiliary adaptation,distribution adaptation,Self-supervision and source feature reference,Prepared representation and online alignment,Task accuracy conditional on feature and auxiliary-task assumptions
+tpt,Classification,distribution adaptation,Selected unlabeled image views,Prompt updates alter text-image classification,Current-image correctness with matched frozen views
+tpt,Bongard-HOI reasoning,task induction,Positive and negative support membership,Prompt and binary class-token fitting,Disjoint support-defined concept queries
+mit3,Video-specific adapters,context assimilation,"Video descriptions, generated QA and visual distillation",Adapters internalize video content,Later text-only questions about that video
+tda,Positive and negative caches,distribution adaptation,Historical test features and pseudo-labels,Similarity-based logit correction within the class budget,Current or future images under specified history eligibility
+ttrv,Visual-answer learning,policy improvement,Generated-answer frequency,Effective normalized rewards update generation,Independent visual answer quality
+ttrsd,Targeted self-distillation,policy improvement,Multi-view distillation and visual sensitivity,Updates selected answer-token positions,Semantic correctness independently of sensitivity
+robottt,Visuomotor history,context assimilation,Observed episode history,Long-context source training prepares history use,History-conditioned closed-loop behavior
+t2mem,Action-prepared memory,context assimilation,Observation associations,Alternating action-supervised memory-policy preparation,Cue use and completion on memory-dependent tasks
+memttt,Recall-prepared hierarchy,context assimilation,Historical visual and action streams,Recall followed by policy learning with fixed writers,Policy utility given retained content and execution
+wamttt,Human-video steering,task induction; context assimilation,Human video specifies a goal,Paired meta-training and prepared video-state access,Demonstrated-goal execution in robot configurations
+recastvla,State between policy calls,context assimilation,Earlier action-generation features,Future action losses prepare shared writes and reads,Persistent-state behavior under stated call timing
+tttvla,Environmental latent prompt,distribution adaptation,Environment buffer and grounding proxy,Joint action and proxy preparation,Deployment increment after source preparation
+t3vf,Visual-feedback adaptation,distribution adaptation,Predicted and attained visual pairs,Filtered prompt adaptation,Closed-loop correctness independently of agreement
+vane,Shadow-prompt adaptation,distribution adaptation,Live-policy visual pairs,Candidate validation before prompt commitment,Candidate actions beyond observed-policy validation
+ttvla,Progress-feedback updates,policy improvement,Interaction progress from an evaluator,Feedback-based policy optimization,Independent completion and recovery
+evolvevla,Continual feedback learning,policy improvement,Delayed progress evaluations,Policy learning and temporal credit assignment,Live outcomes after policy-induced distribution change

@@ -1,0 +1,22 @@
+{
+  "pid": 419850,
+  "arguments": [
+    "/environment/miniconda3/bin/python",
+    "-u",
+    "/home/featurize/work/ttt_mechanism_20261203/server_1/snapshots/A_main_v1/native.py",
+    "--config",
+    "/home/featurize/work/ttt_mechanism_20261203/server_1/snapshots/A_main_v1/PROTOCOL.json",
+    "--out",
+    "/home/featurize/work/ttt_mechanism_20261203/server_1/results/A_main_v1",
+    "--gpu",
+    "0"
+  ],
+  "source_hashes": {
+    "common.py": "7514a3378f206458105a25dc3519d4dd7450a5429ff6b483301cd186df5f9b9b",
+    "PROTOCOL.json": "163603adbce7147cc4d98f9b143accdc9c80fb806832c6a8763af845dfd6ad4f",
+    "inspect_results.py": "d6afdd89457fa8c35cb6d2a7c15ea3d85d5c0230314e2f5e2d54f29ab9c88ed3",
+    "native.py": "8b849c03735c0559823b6dc02078a1ab1c56e678a846b8c713e144f7f80c7576",
+    "preflight.json": "06aee131df8529a7a83f07258ee3c7e4b579bbd34e72ece74ad542c8492398b4"
+  },
+  "development": false
+}

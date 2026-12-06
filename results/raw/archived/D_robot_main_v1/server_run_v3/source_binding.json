@@ -1,0 +1,12 @@
+{
+  "checkpoint": "/home/featurize/work/ttt_mechanism_20261203/robot_environment/checkpoints/recurrent-ttt-context/79999",
+  "server_code_sha256": "158b5789041849156bbceeb61cb146ca41a8c7bfda90a02883c219edb3cd0ba0",
+  "slow_parameters": "released checkpoint, no optimizer or fine-tuning",
+  "history": "Official history sampling and vision encoding, without frame or token reduction",
+  "read_modes": [
+    "full",
+    "blocked",
+    "replica"
+  ],
+  "port": 18432
+}

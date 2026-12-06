@@ -1,0 +1,66 @@
+{
+  "version": "followup-freeze-v2-20261205",
+  "immutable_v1_protocol_sha256": "4b3b09cfa06e52ce9e41c8130d5a1a008403c60e1975f82d70d37f4686e6ed75",
+  "protocol_paths": "ttt_revisions/remaining_experiments_20261205/protocols/",
+  "finite_grid": [
+    [
+      16,
+      0.0001
+    ],
+    [
+      32,
+      0.0001
+    ],
+    [
+      64,
+      0.0001
+    ],
+    [
+      16,
+      5e-05
+    ],
+    [
+      32,
+      5e-05
+    ],
+    [
+      64,
+      5e-05
+    ],
+    [
+      32,
+      0.0002
+    ],
+    [
+      64,
+      0.0002
+    ]
+  ],
+  "selection": "First passing configuration in this exact finite order, source development only; all failed candidates retained. No protected query inference before full admission and implementation checks.",
+  "reference_selection": "Source development accuracy, measured wall time, then name; oracle excluded",
+  "calibration_seed": 7101,
+  "engineering_fixture_data_seed": 7501,
+  "engineering_student_seed": 7502,
+  "evolution_seeds": [
+    7201,
+    7202,
+    7203
+  ],
+  "formal_transfer_fits": 2688,
+  "logical_batch": 4,
+  "microbatch": 1,
+  "loss": "Full-vocabulary one-answer-token cross entropy; task metrics constrained over A-D/A-B",
+  "architecture": "Official pinned Transformers Qwen forwards, official PEFT LoRA; optimized last-position projection checked against official forward and teacher-forced loss",
+  "training": "AdamW, constant candidate LR; BF16 frozen backbone, FP32 adapter and optimizer state; exact paired reset each independent transfer fit",
+  "data_isolation": "Authoritative identity-checked gold API; full executable-answer audit; all image pairs including development split; new family never in evolution",
+  "recovery": "Immutable hash-bound releases; atomic checksummed units; shared per-host/device GPU leases; failed attempts archived; no completed unit overwritten",
+  "excluded_from_core": [
+    "E5B mutable controller",
+    "agreement-feedback evolution",
+    "loop continuation",
+    "VLA RSI",
+    "new E1 variants",
+    "new robot residual methods"
+  ],
+  "result_policy": "All fixed checkpoints and feedback arms required; no positive transfer gate; publish only fully audited complete cohorts"
+}

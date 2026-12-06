@@ -1,0 +1,166 @@
+{
+  "kind": "measured_live_read_access",
+  "episodes": 220,
+  "unique_task_episode_units": 100,
+  "resampling": "5000 paired episode resamples within each of the two fixed tasks; one released checkpoint, no source-seed or task-population claim",
+  "tasks": {
+    "VideoUnmaskSwap": {
+      "full": {
+        "n": 50,
+        "successes": 12,
+        "success_rate": 0.24,
+        "first_lift_events": 50,
+        "unambiguous_first_lifts": 50,
+        "first_lift_coverage": 1.0,
+        "correct_first_lifts": 18,
+        "correct_target_membership_given_unambiguous_lift": 0.36,
+        "completed_given_correct_first_lift": 0.6666666666666666,
+        "correct_first_lift_without_completion": 6,
+        "median_execution_steps": 112.5,
+        "median_seconds": 10.95867797988467,
+        "mean_maximum_stage": 1.56
+      },
+      "blocked": {
+        "n": 50,
+        "successes": 5,
+        "success_rate": 0.1,
+        "first_lift_events": 37,
+        "unambiguous_first_lifts": 37,
+        "first_lift_coverage": 0.74,
+        "correct_first_lifts": 8,
+        "correct_target_membership_given_unambiguous_lift": 0.21621621621621623,
+        "completed_given_correct_first_lift": 0.625,
+        "correct_first_lift_without_completion": 3,
+        "median_execution_steps": 199.5,
+        "median_seconds": 12.487889622803777,
+        "mean_maximum_stage": 1.22
+      },
+      "full_minus_blocked_success": {
+        "effect": 0.14,
+        "interval": [
+          0.06,
+          0.24
+        ],
+        "method": "paired episode bootstrap"
+      },
+      "discordant_pairs": {
+        "full_only": 7,
+        "blocked_only": 0
+      }
+    },
+    "PickHighlight": {
+      "full": {
+        "n": 50,
+        "successes": 8,
+        "success_rate": 0.16,
+        "first_lift_events": 50,
+        "unambiguous_first_lifts": 50,
+        "first_lift_coverage": 1.0,
+        "correct_first_lifts": 19,
+        "correct_target_membership_given_unambiguous_lift": 0.38,
+        "completed_given_correct_first_lift": 0.42105263157894735,
+        "correct_first_lift_without_completion": 11,
+        "median_execution_steps": 229.0,
+        "median_seconds": 16.925331104081124,
+        "mean_maximum_stage": 1.36
+      },
+      "blocked": {
+        "n": 50,
+        "successes": 2,
+        "success_rate": 0.04,
+        "first_lift_events": 12,
+        "unambiguous_first_lifts": 12,
+        "first_lift_coverage": 0.24,
+        "correct_first_lifts": 5,
+        "correct_target_membership_given_unambiguous_lift": 0.4166666666666667,
+        "completed_given_correct_first_lift": 0.4,
+        "correct_first_lift_without_completion": 3,
+        "median_execution_steps": 1300.0,
+        "median_seconds": 50.02557236375287,
+        "mean_maximum_stage": 1.12
+      },
+      "full_minus_blocked_success": {
+        "effect": 0.12,
+        "interval": [
+          0.04,
+          0.22
+        ],
+        "method": "paired episode bootstrap"
+      },
+      "discordant_pairs": {
+        "full_only": 6,
+        "blocked_only": 0
+      }
+    }
+  },
+  "preflight": {
+    "status": "passed",
+    "original_full_action_max_difference": 0.0,
+    "control": "Explicit dynamic JIT input blocks attention to memory keys, preserving input masks, position indices, nonmemory attention and original writes",
+    "delivery": [
+      {
+        "interface": "prefix",
+        "original_memory_read_edges": 270336,
+        "blocked_memory_read_edges": 0
+      },
+      {
+        "interface": "action_to_prefix",
+        "original_memory_read_edges": 10240,
+        "blocked_memory_read_edges": 0
+      }
+    ],
+    "original_sampler_ast_sha256": "51a558886d0a2d87b1f92ef4ba0c3aea8a6aa8eaf7242846bc69aca4f84a9122",
+    "inserted_mask_operations": 5,
+    "removing_insertions_recovers_original_AST": true,
+    "positions_preserved": true,
+    "memory_tokens_bitwise_unchanged": true,
+    "input_masks_bitwise_unchanged": true,
+    "parameter_hash": "0eaf5dd0ee315bd6f676547886efba4d845f56435903f6d1789d1157548320db"
+  },
+  "parameters_unchanged": true,
+  "repeatability": {
+    "VideoUnmaskSwap": {
+      "episodes": 10,
+      "completion_disagreements": 0,
+      "first_lift_identity_disagreements": 0,
+      "execution_step_disagreements": 0,
+      "first_chunk_max_absolute_difference": 0.0,
+      "entire_action_sequence_exact": 10
+    },
+    "PickHighlight": {
+      "episodes": 10,
+      "completion_disagreements": 0,
+      "first_lift_identity_disagreements": 0,
+      "execution_step_disagreements": 0,
+      "first_chunk_max_absolute_difference": 0.0,
+      "entire_action_sequence_exact": 10
+    }
+  },
+  "input_hashes": {
+    "robot_main_v1\\episodes.jsonl": "a8403c041a936d8bbafad9ac5671f43a7b19c6cecb0ee6fa384d3c5c152ba032",
+    "robot_main_v1\\actions.jsonl.gz": "b8f14913878a16f8cb76159d9e8e7f8877564f5447f1c70273358a27d74bc50f",
+    "server_run_v5\\read_control_preflight.json": "0ab17c0f04e675460ad4c2dae6353f3fef11df1ed4c14cde823b9f00a60e0566",
+    "server_run_v5\\final_parameter_check.json": "1145470e9987bbc8bb74950f4c24feb8c190e36d8f975277e793faeb3a8bdc69"
+  },
+  "pooled_fixed_tasks": {
+    "full_minus_blocked_success": 0.13,
+    "interval": [
+      0.07,
+      0.2
+    ]
+  },
+  "initial_pairing": {
+    "primary_pairs": 100,
+    "repeat_pairs": 20,
+    "initial_states_matched_within": 1e-06,
+    "initial_RGB_history_hashes_exact": true
+  },
+  "cost": {
+    "live_policy_calls": 7666,
+    "sum_episode_timed_sections_seconds": 5457.827084444929,
+    "whole_client_run_seconds": 5775.7390809468925,
+    "median_official_dispatch_timer_ms": 68.84035957045853,
+    "timer_limitation": "The official timer excludes history preparation and stops before conversion to NumPy synchronizes JAX. It is a dispatch diagnostic, not end-to-end inference latency. Episode wall times include actual execution and transport; whole-client timing also includes environment construction and final source-parameter verification."
+  },
+  "scope": "Whole-interface ablation may be out of distribution. It does not identify which historical fact is read or isolate intention from execution. First-lift membership is conditional on a physical event and is not latent decision accuracy."
+}

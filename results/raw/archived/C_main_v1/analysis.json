@@ -1,0 +1,1065 @@
+{
+  "kind": "measured",
+  "records": 64000,
+  "probe_images_per_domain": 200,
+  "stream_order_seeds": 5,
+  "contrasts": {
+    "iid_AAAA_current": {
+      "decay": {
+        "accuracy": 0.888,
+        "minus_reset": -0.01,
+        "interval": [
+          -0.035,
+          0.011000000000000001
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.89,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.031999999999999994,
+          0.013
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.9,
+        "minus_reset": 0.002,
+        "interval": [
+          -0.016,
+          0.020999999999999998
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.89,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.03,
+          0.012024999999999638
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.9,
+        "minus_reset": 0.002,
+        "interval": [
+          -0.015000000000000001,
+          0.019000000000000003
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.9,
+        "minus_reset": 0.002,
+        "interval": [
+          -0.016,
+          0.020999999999999998
+        ]
+      },
+      "reset": {
+        "accuracy": 0.898,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.9,
+        "minus_reset": 0.002,
+        "interval": [
+          -0.016,
+          0.020999999999999998
+        ]
+      }
+    },
+    "iid_AAAA_other": {
+      "decay": {
+        "accuracy": 0.879,
+        "minus_reset": -0.02,
+        "interval": [
+          -0.047025,
+          0.005000000000000001
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.04100000000000001,
+          0.011
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.043000000000000003,
+          0.012000000000000002
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.043000000000000003,
+          0.012000000000000002
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.04100000000000001,
+          0.011
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.043000000000000003,
+          0.012000000000000002
+        ]
+      },
+      "reset": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.895,
+        "minus_reset": -0.004,
+        "interval": [
+          -0.028000000000000004,
+          0.017024999999999638
+        ]
+      }
+    },
+    "iid_AABB_current": {
+      "decay": {
+        "accuracy": 0.88,
+        "minus_reset": -0.016,
+        "interval": [
+          -0.041999999999999996,
+          0.009000000000000001
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.029,
+          0.014
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.866,
+        "minus_reset": -0.03,
+        "interval": [
+          -0.067025,
+          0.005999999999999998
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.885,
+        "minus_reset": -0.011,
+        "interval": [
+          -0.036000000000000004,
+          0.013000000000000001
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.028,
+          0.014
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.832,
+        "minus_reset": -0.064,
+        "interval": [
+          -0.10700000000000001,
+          -0.024000000000000007
+        ]
+      },
+      "reset": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.021,
+          0.02
+        ]
+      }
+    },
+    "iid_AABB_other": {
+      "decay": {
+        "accuracy": 0.883,
+        "minus_reset": -0.016,
+        "interval": [
+          -0.037000000000000005,
+          0.003999999999999998
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.889,
+        "minus_reset": -0.01,
+        "interval": [
+          -0.029,
+          0.006000000000000001
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.035,
+          0.006
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.89,
+        "minus_reset": -0.009,
+        "interval": [
+          -0.028000000000000004,
+          0.009
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.897,
+        "minus_reset": -0.002,
+        "interval": [
+          -0.016,
+          0.012
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.891,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.028,
+          0.011
+        ]
+      },
+      "reset": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.014,
+          0.014000000000000002
+        ]
+      }
+    },
+    "iid_ABBA_current": {
+      "decay": {
+        "accuracy": 0.888,
+        "minus_reset": -0.013,
+        "interval": [
+          -0.032,
+          0.001
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.889,
+        "minus_reset": -0.012,
+        "interval": [
+          -0.030000000000000006,
+          0.004
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.885,
+        "minus_reset": -0.016,
+        "interval": [
+          -0.03900000000000001,
+          0.006
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.89,
+        "minus_reset": -0.011,
+        "interval": [
+          -0.031000000000000003,
+          0.006999999999999999
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.897,
+        "minus_reset": -0.004,
+        "interval": [
+          -0.017,
+          0.008
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.891,
+        "minus_reset": -0.01,
+        "interval": [
+          -0.03,
+          0.006
+        ]
+      },
+      "reset": {
+        "accuracy": 0.901,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.899,
+        "minus_reset": -0.002,
+        "interval": [
+          -0.013000000000000001,
+          0.009000000000000001
+        ]
+      }
+    },
+    "iid_ABBA_other": {
+      "decay": {
+        "accuracy": 0.883,
+        "minus_reset": -0.013,
+        "interval": [
+          -0.036000000000000004,
+          0.01
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.030999999999999996,
+          0.014
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.866,
+        "minus_reset": -0.03,
+        "interval": [
+          -0.064,
+          0.0019999999999999957
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.885,
+        "minus_reset": -0.011,
+        "interval": [
+          -0.034,
+          0.009
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.03,
+          0.013999999999999999
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.832,
+        "minus_reset": -0.064,
+        "interval": [
+          -0.10400000000000001,
+          -0.028000000000000004
+        ]
+      },
+      "reset": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.021,
+          0.018000000000000002
+        ]
+      }
+    },
+    "iid_ABAB_current": {
+      "decay": {
+        "accuracy": 0.881,
+        "minus_reset": -0.015,
+        "interval": [
+          -0.03799999999999999,
+          0.008
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.029,
+          0.014
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.866,
+        "minus_reset": -0.03,
+        "interval": [
+          -0.067025,
+          0.005999999999999998
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.885,
+        "minus_reset": -0.011,
+        "interval": [
+          -0.036000000000000004,
+          0.013000000000000001
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.028,
+          0.014
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.832,
+        "minus_reset": -0.064,
+        "interval": [
+          -0.10700000000000001,
+          -0.024000000000000007
+        ]
+      },
+      "reset": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.021,
+          0.02
+        ]
+      }
+    },
+    "iid_ABAB_other": {
+      "decay": {
+        "accuracy": 0.89,
+        "minus_reset": -0.009,
+        "interval": [
+          -0.026,
+          0.006999999999999999
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.889,
+        "minus_reset": -0.01,
+        "interval": [
+          -0.029,
+          0.006000000000000001
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.035,
+          0.006
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.89,
+        "minus_reset": -0.009,
+        "interval": [
+          -0.028000000000000004,
+          0.009
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.897,
+        "minus_reset": -0.002,
+        "interval": [
+          -0.016,
+          0.012
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.891,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.028,
+          0.011
+        ]
+      },
+      "reset": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.014,
+          0.014000000000000002
+        ]
+      }
+    },
+    "class_runs_AAAA_current": {
+      "decay": {
+        "accuracy": 0.885,
+        "minus_reset": -0.013,
+        "interval": [
+          -0.03900000000000001,
+          0.008
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.89,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.031999999999999994,
+          0.013
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.9,
+        "minus_reset": 0.002,
+        "interval": [
+          -0.016,
+          0.020999999999999998
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.89,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.03,
+          0.012024999999999638
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.9,
+        "minus_reset": 0.002,
+        "interval": [
+          -0.015000000000000001,
+          0.019000000000000003
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.9,
+        "minus_reset": 0.002,
+        "interval": [
+          -0.016,
+          0.020999999999999998
+        ]
+      },
+      "reset": {
+        "accuracy": 0.898,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.9,
+        "minus_reset": 0.002,
+        "interval": [
+          -0.016,
+          0.020999999999999998
+        ]
+      }
+    },
+    "class_runs_AAAA_other": {
+      "decay": {
+        "accuracy": 0.875,
+        "minus_reset": -0.024,
+        "interval": [
+          -0.051000000000000004,
+          0.0009999999999999974
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.04100000000000001,
+          0.011
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.043000000000000003,
+          0.012000000000000002
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.043000000000000003,
+          0.012000000000000002
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.04100000000000001,
+          0.011
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.043000000000000003,
+          0.012000000000000002
+        ]
+      },
+      "reset": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.895,
+        "minus_reset": -0.004,
+        "interval": [
+          -0.028000000000000004,
+          0.017024999999999638
+        ]
+      }
+    },
+    "class_runs_AABB_current": {
+      "decay": {
+        "accuracy": 0.878,
+        "minus_reset": -0.018,
+        "interval": [
+          -0.041999999999999996,
+          0.0019999999999999987
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.029,
+          0.014
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.866,
+        "minus_reset": -0.03,
+        "interval": [
+          -0.067025,
+          0.005999999999999998
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.885,
+        "minus_reset": -0.011,
+        "interval": [
+          -0.036000000000000004,
+          0.013000000000000001
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.028,
+          0.014
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.832,
+        "minus_reset": -0.064,
+        "interval": [
+          -0.10700000000000001,
+          -0.024000000000000007
+        ]
+      },
+      "reset": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.021,
+          0.02
+        ]
+      }
+    },
+    "class_runs_AABB_other": {
+      "decay": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.036000000000000004,
+          0.006999999999999998
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.889,
+        "minus_reset": -0.01,
+        "interval": [
+          -0.029,
+          0.006000000000000001
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.035,
+          0.006
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.89,
+        "minus_reset": -0.009,
+        "interval": [
+          -0.028000000000000004,
+          0.009
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.897,
+        "minus_reset": -0.002,
+        "interval": [
+          -0.016,
+          0.012
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.891,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.028,
+          0.011
+        ]
+      },
+      "reset": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.014,
+          0.014000000000000002
+        ]
+      }
+    },
+    "class_runs_ABBA_current": {
+      "decay": {
+        "accuracy": 0.889,
+        "minus_reset": -0.012,
+        "interval": [
+          -0.03,
+          0.003
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.889,
+        "minus_reset": -0.012,
+        "interval": [
+          -0.030000000000000006,
+          0.004
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.885,
+        "minus_reset": -0.016,
+        "interval": [
+          -0.03900000000000001,
+          0.006
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.89,
+        "minus_reset": -0.011,
+        "interval": [
+          -0.031000000000000003,
+          0.006999999999999999
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.897,
+        "minus_reset": -0.004,
+        "interval": [
+          -0.017,
+          0.008
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.891,
+        "minus_reset": -0.01,
+        "interval": [
+          -0.03,
+          0.006
+        ]
+      },
+      "reset": {
+        "accuracy": 0.901,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.899,
+        "minus_reset": -0.002,
+        "interval": [
+          -0.013000000000000001,
+          0.009000000000000001
+        ]
+      }
+    },
+    "class_runs_ABBA_other": {
+      "decay": {
+        "accuracy": 0.881,
+        "minus_reset": -0.015,
+        "interval": [
+          -0.042,
+          0.008999999999999998
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.030999999999999996,
+          0.014
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.866,
+        "minus_reset": -0.03,
+        "interval": [
+          -0.064,
+          0.0019999999999999957
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.885,
+        "minus_reset": -0.011,
+        "interval": [
+          -0.034,
+          0.009
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.03,
+          0.013999999999999999
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.832,
+        "minus_reset": -0.064,
+        "interval": [
+          -0.10400000000000001,
+          -0.028000000000000004
+        ]
+      },
+      "reset": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.021,
+          0.018000000000000002
+        ]
+      }
+    },
+    "class_runs_ABAB_current": {
+      "decay": {
+        "accuracy": 0.881,
+        "minus_reset": -0.015,
+        "interval": [
+          -0.035,
+          0.003
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.029,
+          0.014
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.866,
+        "minus_reset": -0.03,
+        "interval": [
+          -0.067025,
+          0.005999999999999998
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.885,
+        "minus_reset": -0.011,
+        "interval": [
+          -0.036000000000000004,
+          0.013000000000000001
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.89,
+        "minus_reset": -0.006,
+        "interval": [
+          -0.028,
+          0.014
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.832,
+        "minus_reset": -0.064,
+        "interval": [
+          -0.10700000000000001,
+          -0.024000000000000007
+        ]
+      },
+      "reset": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.896,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.021,
+          0.02
+        ]
+      }
+    },
+    "class_runs_ABAB_other": {
+      "decay": {
+        "accuracy": 0.891,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.028000000000000004,
+          0.011000000000000001
+        ]
+      },
+      "fixed_history_filter_cluster": {
+        "accuracy": 0.889,
+        "minus_reset": -0.01,
+        "interval": [
+          -0.029,
+          0.006000000000000001
+        ]
+      },
+      "fixed_history_filter_domain": {
+        "accuracy": 0.885,
+        "minus_reset": -0.014,
+        "interval": [
+          -0.035,
+          0.006
+        ]
+      },
+      "frozen": {
+        "accuracy": 0.89,
+        "minus_reset": -0.009,
+        "interval": [
+          -0.028000000000000004,
+          0.009
+        ]
+      },
+      "observed_route": {
+        "accuracy": 0.897,
+        "minus_reset": -0.002,
+        "interval": [
+          -0.016,
+          0.012
+        ]
+      },
+      "oracle_route": {
+        "accuracy": 0.891,
+        "minus_reset": -0.008,
+        "interval": [
+          -0.028,
+          0.011
+        ]
+      },
+      "reset": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      },
+      "retain": {
+        "accuracy": 0.899,
+        "minus_reset": 0.0,
+        "interval": [
+          -0.014,
+          0.014000000000000002
+        ]
+      }
+    }
+  },
+  "resampling": "5000 paired crossed resamples of stream-order seeds and probe identities, conditional on the two collections and fixed class set"
+}

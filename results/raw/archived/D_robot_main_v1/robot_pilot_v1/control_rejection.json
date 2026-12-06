@@ -1,0 +1,5 @@
+{
+  "status": "superseded_engineering_control",
+  "time": 1796284802.6823397,
+  "reason": "Official module_jit freezes model state. A mutable Boolean was not sufficient to guarantee read-control delivery. No final test episodes started. Replace it with an explicit dynamic JIT input and verify real memory-token and mask outputs."
+}

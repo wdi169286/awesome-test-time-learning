@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "source_hashes": {
+    "vision.py": "5baacff26581abda7b912375526f954fb631073f0a6cd1aa6279777e3a6df6c4",
+    "language.py": "4caf4fbb093814233963fa34bac00017f82280dc69420c5b2998a28a4bdb2031",
+    "native.py": "8b849c03735c0559823b6dc02078a1ab1c56e678a846b8c713e144f7f80c7576",
+    "common.py": "7514a3378f206458105a25dc3519d4dd7450a5429ff6b483301cd186df5f9b9b",
+    "PROTOCOL.json": "163603adbce7147cc4d98f9b143accdc9c80fb806832c6a8763af845dfd6ad4f"
+  },
+  "checks": [
+    "cached_uncached_logit_parity",
+    "official_prompt_update_parity",
+    "exact_reset",
+    "renderer_semantics",
+    "counterfactual_label_flip",
+    "all_views_preserve_both_object_positions",
+    "same_crop_and_brightness_seeds"
+  ],
+  "checkpoint_sha256": "40d365715913c9da98579312b702a82c18be219cc2a73407c4526f58eba950af"
+}

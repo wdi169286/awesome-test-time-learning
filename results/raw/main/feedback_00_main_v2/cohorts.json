@@ -1,0 +1,2312 @@
+{
+  "adapt": [
+    {
+      "identity": 3000000,
+      "prompt": "Compute (81 * 72 + 63) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "81,72,63"
+    },
+    {
+      "identity": 3000001,
+      "prompt": "Compute (75 * 69 + 51) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "75,69,51"
+    },
+    {
+      "identity": 3000002,
+      "prompt": "Compute (11 * 95 + 37) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "11,95,37"
+    },
+    {
+      "identity": 3000003,
+      "prompt": "Compute (79 * 93 + 74) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "79,93,74"
+    },
+    {
+      "identity": 3000004,
+      "prompt": "Compute (70 * 81 + 58) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "70,81,58"
+    },
+    {
+      "identity": 3000005,
+      "prompt": "Compute (91 * 88 + 19) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "91,88,19"
+    },
+    {
+      "identity": 3000006,
+      "prompt": "Compute (65 * 52 + 70) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "65,52,70"
+    },
+    {
+      "identity": 3000007,
+      "prompt": "Compute (8 * 78 + 4) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "8,78,4"
+    },
+    {
+      "identity": 3000008,
+      "prompt": "Compute (27 * 39 + 81) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "27,39,81"
+    },
+    {
+      "identity": 3000009,
+      "prompt": "Compute (48 * 30 + 66) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "48,30,66"
+    },
+    {
+      "identity": 3000010,
+      "prompt": "Compute (72 * 44 + 24) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "72,44,24"
+    },
+    {
+      "identity": 3000011,
+      "prompt": "Compute (57 * 71 + 96) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "57,71,96"
+    },
+    {
+      "identity": 3000012,
+      "prompt": "Compute (41 * 42 + 24) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "41,42,24"
+    },
+    {
+      "identity": 3000013,
+      "prompt": "Compute (9 * 58 + 39) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "9,58,39"
+    },
+    {
+      "identity": 3000014,
+      "prompt": "Compute (86 * 9 + 51) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "86,9,51"
+    },
+    {
+      "identity": 3000015,
+      "prompt": "Compute (53 * 14 + 7) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "53,14,7"
+    },
+    {
+      "identity": 3000016,
+      "prompt": "Compute (21 * 60 + 94) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "21,60,94"
+    },
+    {
+      "identity": 3000017,
+      "prompt": "Compute (34 * 96 + 55) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "34,96,55"
+    },
+    {
+      "identity": 3000018,
+      "prompt": "Compute (53 * 57 + 36) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "53,57,36"
+    },
+    {
+      "identity": 3000019,
+      "prompt": "Compute (23 * 86 + 88) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "23,86,88"
+    },
+    {
+      "identity": 3000020,
+      "prompt": "Compute (24 * 78 + 10) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "24,78,10"
+    },
+    {
+      "identity": 3000021,
+      "prompt": "Compute (39 * 95 + 57) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "39,95,57"
+    },
+    {
+      "identity": 3000022,
+      "prompt": "Compute (95 * 87 + 56) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "95,87,56"
+    },
+    {
+      "identity": 3000023,
+      "prompt": "Compute (50 * 12 + 76) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "50,12,76"
+    },
+    {
+      "identity": 3000024,
+      "prompt": "Compute (61 * 85 + 45) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "61,85,45"
+    },
+    {
+      "identity": 3000025,
+      "prompt": "Compute (88 * 41 + 20) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "88,41,20"
+    },
+    {
+      "identity": 3000026,
+      "prompt": "Compute (60 * 9 + 67) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "60,9,67"
+    },
+    {
+      "identity": 3000027,
+      "prompt": "Compute (27 * 65 + 99) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "27,65,99"
+    },
+    {
+      "identity": 3000028,
+      "prompt": "Compute (93 * 53 + 13) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "93,53,13"
+    },
+    {
+      "identity": 3000029,
+      "prompt": "Compute (40 * 81 + 67) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "40,81,67"
+    },
+    {
+      "identity": 3000030,
+      "prompt": "Compute (16 * 81 + 8) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "16,81,8"
+    },
+    {
+      "identity": 3000031,
+      "prompt": "Compute (93 * 18 + 51) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "93,18,51"
+    },
+    {
+      "identity": 3000032,
+      "prompt": "Compute (88 * 3 + 41) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "88,3,41"
+    },
+    {
+      "identity": 3000033,
+      "prompt": "Compute (54 * 49 + 98) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "54,49,98"
+    },
+    {
+      "identity": 3000034,
+      "prompt": "Compute (39 * 96 + 14) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "39,96,14"
+    },
+    {
+      "identity": 3000035,
+      "prompt": "Compute (27 * 77 + 97) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "27,77,97"
+    },
+    {
+      "identity": 3000036,
+      "prompt": "Compute (23 * 57 + 79) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "23,57,79"
+    },
+    {
+      "identity": 3000037,
+      "prompt": "Compute (19 * 19 + 77) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "19,19,77"
+    },
+    {
+      "identity": 3000038,
+      "prompt": "Compute (9 * 8 + 46) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "9,8,46"
+    },
+    {
+      "identity": 3000039,
+      "prompt": "Compute (34 * 35 + 8) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "34,35,8"
+    },
+    {
+      "identity": 3000040,
+      "prompt": "Compute (44 * 2 + 64) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "44,2,64"
+    },
+    {
+      "identity": 3000041,
+      "prompt": "Compute (77 * 16 + 5) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "77,16,5"
+    },
+    {
+      "identity": 3000042,
+      "prompt": "Compute (25 * 39 + 73) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "25,39,73"
+    },
+    {
+      "identity": 3000043,
+      "prompt": "Compute (91 * 54 + 15) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "91,54,15"
+    },
+    {
+      "identity": 3000044,
+      "prompt": "Compute (3 * 50 + 97) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "3,50,97"
+    },
+    {
+      "identity": 3000045,
+      "prompt": "Compute (90 * 59 + 11) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "90,59,11"
+    },
+    {
+      "identity": 3000046,
+      "prompt": "Compute (21 * 83 + 18) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "21,83,18"
+    },
+    {
+      "identity": 3000047,
+      "prompt": "Compute (8 * 28 + 57) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "8,28,57"
+    },
+    {
+      "identity": 3000048,
+      "prompt": "Compute (76 * 21 + 85) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "76,21,85"
+    },
+    {
+      "identity": 3000049,
+      "prompt": "Compute (88 * 43 + 96) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "88,43,96"
+    },
+    {
+      "identity": 3000050,
+      "prompt": "Compute (13 * 1 + 63) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "13,1,63"
+    },
+    {
+      "identity": 3000051,
+      "prompt": "Compute (46 * 55 + 36) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "46,55,36"
+    },
+    {
+      "identity": 3000052,
+      "prompt": "Compute (74 * 26 + 20) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "74,26,20"
+    },
+    {
+      "identity": 3000053,
+      "prompt": "Compute (93 * 7 + 6) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "93,7,6"
+    },
+    {
+      "identity": 3000054,
+      "prompt": "Compute (24 * 77 + 28) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "24,77,28"
+    },
+    {
+      "identity": 3000055,
+      "prompt": "Compute (66 * 47 + 41) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "66,47,41"
+    },
+    {
+      "identity": 3000056,
+      "prompt": "Compute (62 * 64 + 50) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "62,64,50"
+    },
+    {
+      "identity": 3000057,
+      "prompt": "Compute (25 * 27 + 37) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "25,27,37"
+    },
+    {
+      "identity": 3000058,
+      "prompt": "Compute (92 * 53 + 45) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "92,53,45"
+    },
+    {
+      "identity": 3000059,
+      "prompt": "Compute (4 * 32 + 62) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "4,32,62"
+    },
+    {
+      "identity": 3000060,
+      "prompt": "Compute (48 * 40 + 60) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "48,40,60"
+    },
+    {
+      "identity": 3000061,
+      "prompt": "Compute (3 * 81 + 36) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "3,81,36"
+    },
+    {
+      "identity": 3000062,
+      "prompt": "Compute (74 * 27 + 58) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "74,27,58"
+    },
+    {
+      "identity": 3000063,
+      "prompt": "Compute (32 * 46 + 18) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "32,46,18"
+    },
+    {
+      "identity": 3000064,
+      "prompt": "Compute (18 * 36 + 63) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "18,36,63"
+    },
+    {
+      "identity": 3000065,
+      "prompt": "Compute (34 * 81 + 4) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "34,81,4"
+    },
+    {
+      "identity": 3000066,
+      "prompt": "Compute (2 * 96 + 6) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "2,96,6"
+    },
+    {
+      "identity": 3000067,
+      "prompt": "Compute (25 * 98 + 49) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "25,98,49"
+    },
+    {
+      "identity": 3000068,
+      "prompt": "Compute (24 * 59 + 39) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "24,59,39"
+    },
+    {
+      "identity": 3000069,
+      "prompt": "Compute (38 * 24 + 80) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "38,24,80"
+    },
+    {
+      "identity": 3000070,
+      "prompt": "Compute (81 * 84 + 30) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "81,84,30"
+    },
+    {
+      "identity": 3000071,
+      "prompt": "Compute (59 * 81 + 18) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "59,81,18"
+    },
+    {
+      "identity": 3000072,
+      "prompt": "Compute (6 * 73 + 76) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "6,73,76"
+    },
+    {
+      "identity": 3000073,
+      "prompt": "Compute (96 * 92 + 53) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "96,92,53"
+    },
+    {
+      "identity": 3000074,
+      "prompt": "Compute (42 * 44 + 34) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "42,44,34"
+    },
+    {
+      "identity": 3000075,
+      "prompt": "Compute (30 * 53 + 32) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "30,53,32"
+    },
+    {
+      "identity": 3000076,
+      "prompt": "Compute (48 * 14 + 86) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "48,14,86"
+    },
+    {
+      "identity": 3000077,
+      "prompt": "Compute (75 * 9 + 35) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "75,9,35"
+    },
+    {
+      "identity": 3000078,
+      "prompt": "Compute (28 * 32 + 63) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "28,32,63"
+    },
+    {
+      "identity": 3000079,
+      "prompt": "Compute (3 * 37 + 67) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "3,37,67"
+    },
+    {
+      "identity": 3000080,
+      "prompt": "Compute (47 * 24 + 31) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "47,24,31"
+    },
+    {
+      "identity": 3000081,
+      "prompt": "Compute (87 * 8 + 36) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "87,8,36"
+    },
+    {
+      "identity": 3000082,
+      "prompt": "Compute (18 * 74 + 14) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "18,74,14"
+    },
+    {
+      "identity": 3000083,
+      "prompt": "Compute (69 * 16 + 52) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "69,16,52"
+    },
+    {
+      "identity": 3000084,
+      "prompt": "Compute (14 * 63 + 28) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "14,63,28"
+    },
+    {
+      "identity": 3000085,
+      "prompt": "Compute (74 * 23 + 39) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "74,23,39"
+    },
+    {
+      "identity": 3000086,
+      "prompt": "Compute (42 * 72 + 68) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "42,72,68"
+    },
+    {
+      "identity": 3000087,
+      "prompt": "Compute (68 * 17 + 20) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "68,17,20"
+    },
+    {
+      "identity": 3000088,
+      "prompt": "Compute (47 * 55 + 72) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "47,55,72"
+    },
+    {
+      "identity": 3000089,
+      "prompt": "Compute (69 * 15 + 37) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "69,15,37"
+    },
+    {
+      "identity": 3000090,
+      "prompt": "Compute (68 * 45 + 97) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "68,45,97"
+    },
+    {
+      "identity": 3000091,
+      "prompt": "Compute (77 * 37 + 38) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "77,37,38"
+    },
+    {
+      "identity": 3000092,
+      "prompt": "Compute (15 * 66 + 58) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "15,66,58"
+    },
+    {
+      "identity": 3000093,
+      "prompt": "Compute (8 * 30 + 76) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "8,30,76"
+    },
+    {
+      "identity": 3000094,
+      "prompt": "Compute (98 * 34 + 26) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "98,34,26"
+    },
+    {
+      "identity": 3000095,
+      "prompt": "Compute (36 * 97 + 51) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "36,97,51"
+    },
+    {
+      "identity": 3000096,
+      "prompt": "Compute (8 * 77 + 5) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "8,77,5"
+    },
+    {
+      "identity": 3000097,
+      "prompt": "Compute (63 * 19 + 15) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "63,19,15"
+    },
+    {
+      "identity": 3000098,
+      "prompt": "Compute (5 * 10 + 67) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "5,10,67"
+    },
+    {
+      "identity": 3000099,
+      "prompt": "Compute (98 * 66 + 10) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "98,66,10"
+    },
+    {
+      "identity": 3000100,
+      "prompt": "Compute (85 * 76 + 56) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "85,76,56"
+    },
+    {
+      "identity": 3000101,
+      "prompt": "Compute (82 * 63 + 57) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "82,63,57"
+    },
+    {
+      "identity": 3000102,
+      "prompt": "Compute (34 * 4 + 72) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "34,4,72"
+    },
+    {
+      "identity": 3000103,
+      "prompt": "Compute (6 * 78 + 90) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "6,78,90"
+    },
+    {
+      "identity": 3000104,
+      "prompt": "Compute (58 * 70 + 33) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "58,70,33"
+    },
+    {
+      "identity": 3000105,
+      "prompt": "Compute (18 * 69 + 2) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "18,69,2"
+    },
+    {
+      "identity": 3000106,
+      "prompt": "Compute (46 * 28 + 67) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "46,28,67"
+    },
+    {
+      "identity": 3000107,
+      "prompt": "Compute (77 * 1 + 17) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "77,1,17"
+    },
+    {
+      "identity": 3000108,
+      "prompt": "Compute (15 * 18 + 71) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "15,18,71"
+    },
+    {
+      "identity": 3000109,
+      "prompt": "Compute (54 * 80 + 59) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "54,80,59"
+    },
+    {
+      "identity": 3000110,
+      "prompt": "Compute (32 * 43 + 71) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "32,43,71"
+    },
+    {
+      "identity": 3000111,
+      "prompt": "Compute (65 * 18 + 79) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "65,18,79"
+    },
+    {
+      "identity": 3000112,
+      "prompt": "Compute (69 * 32 + 16) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "69,32,16"
+    },
+    {
+      "identity": 3000113,
+      "prompt": "Compute (62 * 35 + 18) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "62,35,18"
+    },
+    {
+      "identity": 3000114,
+      "prompt": "Compute (7 * 68 + 68) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "7,68,68"
+    },
+    {
+      "identity": 3000115,
+      "prompt": "Compute (38 * 9 + 39) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "38,9,39"
+    },
+    {
+      "identity": 3000116,
+      "prompt": "Compute (26 * 37 + 29) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "26,37,29"
+    },
+    {
+      "identity": 3000117,
+      "prompt": "Compute (23 * 5 + 49) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "23,5,49"
+    },
+    {
+      "identity": 3000118,
+      "prompt": "Compute (11 * 98 + 98) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "11,98,98"
+    },
+    {
+      "identity": 3000119,
+      "prompt": "Compute (72 * 5 + 4) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "72,5,4"
+    },
+    {
+      "identity": 3000120,
+      "prompt": "Compute (21 * 60 + 22) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "21,60,22"
+    },
+    {
+      "identity": 3000121,
+      "prompt": "Compute (63 * 1 + 39) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "63,1,39"
+    },
+    {
+      "identity": 3000122,
+      "prompt": "Compute (7 * 83 + 8) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "7,83,8"
+    },
+    {
+      "identity": 3000123,
+      "prompt": "Compute (18 * 15 + 95) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "18,15,95"
+    },
+    {
+      "identity": 3000124,
+      "prompt": "Compute (28 * 31 + 66) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "28,31,66"
+    },
+    {
+      "identity": 3000125,
+      "prompt": "Compute (91 * 35 + 31) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "91,35,31"
+    },
+    {
+      "identity": 3000126,
+      "prompt": "Compute (33 * 7 + 94) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "33,7,94"
+    },
+    {
+      "identity": 3000127,
+      "prompt": "Compute (62 * 5 + 80) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "62,5,80"
+    }
+  ],
+  "fresh": [
+    {
+      "identity": 3100000,
+      "prompt": "Compute (80 * 3 + 21) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "80,3,21"
+    },
+    {
+      "identity": 3100001,
+      "prompt": "Compute (73 * 20 + 38) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "73,20,38"
+    },
+    {
+      "identity": 3100002,
+      "prompt": "Compute (47 * 30 + 28) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "47,30,28"
+    },
+    {
+      "identity": 3100003,
+      "prompt": "Compute (22 * 72 + 82) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "22,72,82"
+    },
+    {
+      "identity": 3100004,
+      "prompt": "Compute (24 * 59 + 94) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "24,59,94"
+    },
+    {
+      "identity": 3100005,
+      "prompt": "Compute (49 * 82 + 58) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "49,82,58"
+    },
+    {
+      "identity": 3100006,
+      "prompt": "Compute (78 * 59 + 19) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "78,59,19"
+    },
+    {
+      "identity": 3100007,
+      "prompt": "Compute (84 * 17 + 83) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "84,17,83"
+    },
+    {
+      "identity": 3100008,
+      "prompt": "Compute (52 * 64 + 36) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "52,64,36"
+    },
+    {
+      "identity": 3100009,
+      "prompt": "Compute (13 * 88 + 31) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "13,88,31"
+    },
+    {
+      "identity": 3100010,
+      "prompt": "Compute (80 * 71 + 92) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "80,71,92"
+    },
+    {
+      "identity": 3100011,
+      "prompt": "Compute (69 * 28 + 18) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "69,28,18"
+    },
+    {
+      "identity": 3100012,
+      "prompt": "Compute (65 * 22 + 63) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "65,22,63"
+    },
+    {
+      "identity": 3100013,
+      "prompt": "Compute (81 * 69 + 79) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "81,69,79"
+    },
+    {
+      "identity": 3100014,
+      "prompt": "Compute (8 * 48 + 40) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "8,48,40"
+    },
+    {
+      "identity": 3100015,
+      "prompt": "Compute (12 * 65 + 68) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "12,65,68"
+    },
+    {
+      "identity": 3100016,
+      "prompt": "Compute (21 * 3 + 23) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "21,3,23"
+    },
+    {
+      "identity": 3100017,
+      "prompt": "Compute (34 * 62 + 25) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "34,62,25"
+    },
+    {
+      "identity": 3100018,
+      "prompt": "Compute (98 * 84 + 37) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "98,84,37"
+    },
+    {
+      "identity": 3100019,
+      "prompt": "Compute (34 * 19 + 11) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "34,19,11"
+    },
+    {
+      "identity": 3100020,
+      "prompt": "Compute (76 * 82 + 80) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "76,82,80"
+    },
+    {
+      "identity": 3100021,
+      "prompt": "Compute (99 * 88 + 38) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "99,88,38"
+    },
+    {
+      "identity": 3100022,
+      "prompt": "Compute (47 * 8 + 26) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "47,8,26"
+    },
+    {
+      "identity": 3100023,
+      "prompt": "Compute (28 * 96 + 63) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "28,96,63"
+    },
+    {
+      "identity": 3100024,
+      "prompt": "Compute (90 * 50 + 1) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "90,50,1"
+    },
+    {
+      "identity": 3100025,
+      "prompt": "Compute (27 * 63 + 89) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "27,63,89"
+    },
+    {
+      "identity": 3100026,
+      "prompt": "Compute (99 * 32 + 43) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "99,32,43"
+    },
+    {
+      "identity": 3100027,
+      "prompt": "Compute (63 * 1 + 80) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "63,1,80"
+    },
+    {
+      "identity": 3100028,
+      "prompt": "Compute (99 * 16 + 59) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "99,16,59"
+    },
+    {
+      "identity": 3100029,
+      "prompt": "Compute (96 * 85 + 17) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "96,85,17"
+    },
+    {
+      "identity": 3100030,
+      "prompt": "Compute (20 * 93 + 76) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "20,93,76"
+    },
+    {
+      "identity": 3100031,
+      "prompt": "Compute (26 * 90 + 99) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "26,90,99"
+    },
+    {
+      "identity": 3100032,
+      "prompt": "Compute (96 * 56 + 90) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "96,56,90"
+    },
+    {
+      "identity": 3100033,
+      "prompt": "Compute (98 * 61 + 55) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "98,61,55"
+    },
+    {
+      "identity": 3100034,
+      "prompt": "Compute (47 * 81 + 79) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "47,81,79"
+    },
+    {
+      "identity": 3100035,
+      "prompt": "Compute (85 * 16 + 33) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "85,16,33"
+    },
+    {
+      "identity": 3100036,
+      "prompt": "Compute (60 * 73 + 61) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "60,73,61"
+    },
+    {
+      "identity": 3100037,
+      "prompt": "Compute (43 * 38 + 40) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "43,38,40"
+    },
+    {
+      "identity": 3100038,
+      "prompt": "Compute (66 * 62 + 75) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "66,62,75"
+    },
+    {
+      "identity": 3100039,
+      "prompt": "Compute (46 * 23 + 44) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "46,23,44"
+    },
+    {
+      "identity": 3100040,
+      "prompt": "Compute (6 * 43 + 8) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "6,43,8"
+    },
+    {
+      "identity": 3100041,
+      "prompt": "Compute (22 * 98 + 17) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "22,98,17"
+    },
+    {
+      "identity": 3100042,
+      "prompt": "Compute (30 * 75 + 64) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "30,75,64"
+    },
+    {
+      "identity": 3100043,
+      "prompt": "Compute (53 * 7 + 87) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "53,7,87"
+    },
+    {
+      "identity": 3100044,
+      "prompt": "Compute (7 * 41 + 18) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "7,41,18"
+    },
+    {
+      "identity": 3100045,
+      "prompt": "Compute (62 * 77 + 32) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "62,77,32"
+    },
+    {
+      "identity": 3100046,
+      "prompt": "Compute (40 * 57 + 72) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "40,57,72"
+    },
+    {
+      "identity": 3100047,
+      "prompt": "Compute (36 * 42 + 76) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "36,42,76"
+    },
+    {
+      "identity": 3100048,
+      "prompt": "Compute (1 * 12 + 81) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "1,12,81"
+    },
+    {
+      "identity": 3100049,
+      "prompt": "Compute (74 * 55 + 33) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "74,55,33"
+    },
+    {
+      "identity": 3100050,
+      "prompt": "Compute (11 * 40 + 28) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "11,40,28"
+    },
+    {
+      "identity": 3100051,
+      "prompt": "Compute (23 * 73 + 84) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "23,73,84"
+    },
+    {
+      "identity": 3100052,
+      "prompt": "Compute (8 * 59 + 76) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "8,59,76"
+    },
+    {
+      "identity": 3100053,
+      "prompt": "Compute (51 * 90 + 69) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "51,90,69"
+    },
+    {
+      "identity": 3100054,
+      "prompt": "Compute (81 * 62 + 53) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "81,62,53"
+    },
+    {
+      "identity": 3100055,
+      "prompt": "Compute (33 * 2 + 66) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "33,2,66"
+    },
+    {
+      "identity": 3100056,
+      "prompt": "Compute (97 * 86 + 43) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "97,86,43"
+    },
+    {
+      "identity": 3100057,
+      "prompt": "Compute (92 * 51 + 26) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "92,51,26"
+    },
+    {
+      "identity": 3100058,
+      "prompt": "Compute (7 * 24 + 23) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "7,24,23"
+    },
+    {
+      "identity": 3100059,
+      "prompt": "Compute (83 * 28 + 24) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "83,28,24"
+    },
+    {
+      "identity": 3100060,
+      "prompt": "Compute (92 * 2 + 62) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "92,2,62"
+    },
+    {
+      "identity": 3100061,
+      "prompt": "Compute (50 * 86 + 87) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "50,86,87"
+    },
+    {
+      "identity": 3100062,
+      "prompt": "Compute (52 * 8 + 67) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "52,8,67"
+    },
+    {
+      "identity": 3100063,
+      "prompt": "Compute (47 * 12 + 42) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "47,12,42"
+    },
+    {
+      "identity": 3100064,
+      "prompt": "Compute (22 * 29 + 25) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "22,29,25"
+    },
+    {
+      "identity": 3100065,
+      "prompt": "Compute (67 * 64 + 67) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "67,64,67"
+    },
+    {
+      "identity": 3100066,
+      "prompt": "Compute (47 * 20 + 6) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "47,20,6"
+    },
+    {
+      "identity": 3100067,
+      "prompt": "Compute (38 * 92 + 65) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "38,92,65"
+    },
+    {
+      "identity": 3100068,
+      "prompt": "Compute (85 * 28 + 20) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "85,28,20"
+    },
+    {
+      "identity": 3100069,
+      "prompt": "Compute (58 * 56 + 37) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "58,56,37"
+    },
+    {
+      "identity": 3100070,
+      "prompt": "Compute (98 * 58 + 19) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "98,58,19"
+    },
+    {
+      "identity": 3100071,
+      "prompt": "Compute (81 * 27 + 78) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "81,27,78"
+    },
+    {
+      "identity": 3100072,
+      "prompt": "Compute (86 * 60 + 5) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "86,60,5"
+    },
+    {
+      "identity": 3100073,
+      "prompt": "Compute (88 * 99 + 60) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "88,99,60"
+    },
+    {
+      "identity": 3100074,
+      "prompt": "Compute (71 * 66 + 19) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "71,66,19"
+    },
+    {
+      "identity": 3100075,
+      "prompt": "Compute (61 * 90 + 6) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "61,90,6"
+    },
+    {
+      "identity": 3100076,
+      "prompt": "Compute (62 * 54 + 90) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "62,54,90"
+    },
+    {
+      "identity": 3100077,
+      "prompt": "Compute (99 * 32 + 45) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "99,32,45"
+    },
+    {
+      "identity": 3100078,
+      "prompt": "Compute (41 * 53 + 61) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "41,53,61"
+    },
+    {
+      "identity": 3100079,
+      "prompt": "Compute (24 * 6 + 81) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "24,6,81"
+    },
+    {
+      "identity": 3100080,
+      "prompt": "Compute (64 * 31 + 95) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "64,31,95"
+    },
+    {
+      "identity": 3100081,
+      "prompt": "Compute (19 * 92 + 52) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "19,92,52"
+    },
+    {
+      "identity": 3100082,
+      "prompt": "Compute (44 * 40 + 26) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "44,40,26"
+    },
+    {
+      "identity": 3100083,
+      "prompt": "Compute (67 * 10 + 1) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "67,10,1"
+    },
+    {
+      "identity": 3100084,
+      "prompt": "Compute (84 * 26 + 69) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "84,26,69"
+    },
+    {
+      "identity": 3100085,
+      "prompt": "Compute (68 * 70 + 73) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "68,70,73"
+    },
+    {
+      "identity": 3100086,
+      "prompt": "Compute (19 * 85 + 48) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "19,85,48"
+    },
+    {
+      "identity": 3100087,
+      "prompt": "Compute (90 * 58 + 74) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "90,58,74"
+    },
+    {
+      "identity": 3100088,
+      "prompt": "Compute (10 * 15 + 97) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "10,15,97"
+    },
+    {
+      "identity": 3100089,
+      "prompt": "Compute (50 * 83 + 82) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "50,83,82"
+    },
+    {
+      "identity": 3100090,
+      "prompt": "Compute (64 * 66 + 16) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "64,66,16"
+    },
+    {
+      "identity": 3100091,
+      "prompt": "Compute (21 * 3 + 89) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "21,3,89"
+    },
+    {
+      "identity": 3100092,
+      "prompt": "Compute (19 * 9 + 48) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "19,9,48"
+    },
+    {
+      "identity": 3100093,
+      "prompt": "Compute (18 * 41 + 99) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "18,41,99"
+    },
+    {
+      "identity": 3100094,
+      "prompt": "Compute (12 * 27 + 32) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "12,27,32"
+    },
+    {
+      "identity": 3100095,
+      "prompt": "Compute (83 * 66 + 36) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "83,66,36"
+    },
+    {
+      "identity": 3100096,
+      "prompt": "Compute (49 * 30 + 1) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "49,30,1"
+    },
+    {
+      "identity": 3100097,
+      "prompt": "Compute (63 * 81 + 68) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "63,81,68"
+    },
+    {
+      "identity": 3100098,
+      "prompt": "Compute (42 * 43 + 83) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "42,43,83"
+    },
+    {
+      "identity": 3100099,
+      "prompt": "Compute (27 * 42 + 86) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "27,42,86"
+    },
+    {
+      "identity": 3100100,
+      "prompt": "Compute (92 * 5 + 91) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "92,5,91"
+    },
+    {
+      "identity": 3100101,
+      "prompt": "Compute (54 * 24 + 12) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "54,24,12"
+    },
+    {
+      "identity": 3100102,
+      "prompt": "Compute (85 * 3 + 39) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "85,3,39"
+    },
+    {
+      "identity": 3100103,
+      "prompt": "Compute (33 * 80 + 9) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "33,80,9"
+    },
+    {
+      "identity": 3100104,
+      "prompt": "Compute (35 * 59 + 74) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "35,59,74"
+    },
+    {
+      "identity": 3100105,
+      "prompt": "Compute (23 * 57 + 45) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "23,57,45"
+    },
+    {
+      "identity": 3100106,
+      "prompt": "Compute (28 * 40 + 86) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "28,40,86"
+    },
+    {
+      "identity": 3100107,
+      "prompt": "Compute (22 * 23 + 95) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "22,23,95"
+    },
+    {
+      "identity": 3100108,
+      "prompt": "Compute (46 * 35 + 80) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "46,35,80"
+    },
+    {
+      "identity": 3100109,
+      "prompt": "Compute (98 * 49 + 11) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "98,49,11"
+    },
+    {
+      "identity": 3100110,
+      "prompt": "Compute (2 * 72 + 83) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "2,72,83"
+    },
+    {
+      "identity": 3100111,
+      "prompt": "Compute (97 * 70 + 57) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "97,70,57"
+    },
+    {
+      "identity": 3100112,
+      "prompt": "Compute (31 * 89 + 4) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "31,89,4"
+    },
+    {
+      "identity": 3100113,
+      "prompt": "Compute (56 * 64 + 56) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "56,64,56"
+    },
+    {
+      "identity": 3100114,
+      "prompt": "Compute (61 * 67 + 66) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "61,67,66"
+    },
+    {
+      "identity": 3100115,
+      "prompt": "Compute (79 * 29 + 65) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "79,29,65"
+    },
+    {
+      "identity": 3100116,
+      "prompt": "Compute (70 * 47 + 42) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "70,47,42"
+    },
+    {
+      "identity": 3100117,
+      "prompt": "Compute (24 * 22 + 65) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "24,22,65"
+    },
+    {
+      "identity": 3100118,
+      "prompt": "Compute (90 * 84 + 96) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "90,84,96"
+    },
+    {
+      "identity": 3100119,
+      "prompt": "Compute (76 * 93 + 18) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "76,93,18"
+    },
+    {
+      "identity": 3100120,
+      "prompt": "Compute (1 * 83 + 41) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "1,83,41"
+    },
+    {
+      "identity": 3100121,
+      "prompt": "Compute (13 * 43 + 18) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "13,43,18"
+    },
+    {
+      "identity": 3100122,
+      "prompt": "Compute (28 * 33 + 16) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "28,33,16"
+    },
+    {
+      "identity": 3100123,
+      "prompt": "Compute (72 * 66 + 7) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "72,66,7"
+    },
+    {
+      "identity": 3100124,
+      "prompt": "Compute (8 * 7 + 10) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "8,7,10"
+    },
+    {
+      "identity": 3100125,
+      "prompt": "Compute (75 * 95 + 17) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "75,95,17"
+    },
+    {
+      "identity": 3100126,
+      "prompt": "Compute (40 * 97 + 90) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "40,97,90"
+    },
+    {
+      "identity": 3100127,
+      "prompt": "Compute (42 * 76 + 49) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "42,76,49"
+    }
+  ],
+  "shift": [
+    {
+      "identity": 3200000,
+      "prompt": "Compute (463 * 100 + 4) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "463,100,4"
+    },
+    {
+      "identity": 3200001,
+      "prompt": "Compute (756 * 80 + 381) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "756,80,381"
+    },
+    {
+      "identity": 3200002,
+      "prompt": "Compute (709 * 991 + 454) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "709,991,454"
+    },
+    {
+      "identity": 3200003,
+      "prompt": "Compute (809 * 31 + 313) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "809,31,313"
+    },
+    {
+      "identity": 3200004,
+      "prompt": "Compute (385 * 57 + 400) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "385,57,400"
+    },
+    {
+      "identity": 3200005,
+      "prompt": "Compute (324 * 128 + 458) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "324,128,458"
+    },
+    {
+      "identity": 3200006,
+      "prompt": "Compute (607 * 247 + 401) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "607,247,401"
+    },
+    {
+      "identity": 3200007,
+      "prompt": "Compute (362 * 777 + 774) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "362,777,774"
+    },
+    {
+      "identity": 3200008,
+      "prompt": "Compute (986 * 113 + 956) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "986,113,956"
+    },
+    {
+      "identity": 3200009,
+      "prompt": "Compute (949 * 399 + 193) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "949,399,193"
+    },
+    {
+      "identity": 3200010,
+      "prompt": "Compute (34 * 532 + 1) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "34,532,1"
+    },
+    {
+      "identity": 3200011,
+      "prompt": "Compute (350 * 799 + 22) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "350,799,22"
+    },
+    {
+      "identity": 3200012,
+      "prompt": "Compute (955 * 627 + 191) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "955,627,191"
+    },
+    {
+      "identity": 3200013,
+      "prompt": "Compute (873 * 219 + 314) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "873,219,314"
+    },
+    {
+      "identity": 3200014,
+      "prompt": "Compute (187 * 544 + 212) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "187,544,212"
+    },
+    {
+      "identity": 3200015,
+      "prompt": "Compute (948 * 412 + 239) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "948,412,239"
+    },
+    {
+      "identity": 3200016,
+      "prompt": "Compute (648 * 298 + 471) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "648,298,471"
+    },
+    {
+      "identity": 3200017,
+      "prompt": "Compute (830 * 145 + 76) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "830,145,76"
+    },
+    {
+      "identity": 3200018,
+      "prompt": "Compute (77 * 819 + 959) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "77,819,959"
+    },
+    {
+      "identity": 3200019,
+      "prompt": "Compute (91 * 864 + 104) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "91,864,104"
+    },
+    {
+      "identity": 3200020,
+      "prompt": "Compute (155 * 691 + 71) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "155,691,71"
+    },
+    {
+      "identity": 3200021,
+      "prompt": "Compute (367 * 360 + 222) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "367,360,222"
+    },
+    {
+      "identity": 3200022,
+      "prompt": "Compute (211 * 954 + 999) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "211,954,999"
+    },
+    {
+      "identity": 3200023,
+      "prompt": "Compute (908 * 871 + 66) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "908,871,66"
+    },
+    {
+      "identity": 3200024,
+      "prompt": "Compute (636 * 315 + 264) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "636,315,264"
+    },
+    {
+      "identity": 3200025,
+      "prompt": "Compute (549 * 106 + 490) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "549,106,490"
+    },
+    {
+      "identity": 3200026,
+      "prompt": "Compute (350 * 916 + 553) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "350,916,553"
+    },
+    {
+      "identity": 3200027,
+      "prompt": "Compute (664 * 58 + 892) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "664,58,892"
+    },
+    {
+      "identity": 3200028,
+      "prompt": "Compute (646 * 575 + 119) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "646,575,119"
+    },
+    {
+      "identity": 3200029,
+      "prompt": "Compute (824 * 877 + 672) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "824,877,672"
+    },
+    {
+      "identity": 3200030,
+      "prompt": "Compute (370 * 906 + 94) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "370,906,94"
+    },
+    {
+      "identity": 3200031,
+      "prompt": "Compute (879 * 468 + 623) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "879,468,623"
+    },
+    {
+      "identity": 3200032,
+      "prompt": "Compute (172 * 323 + 797) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "172,323,797"
+    },
+    {
+      "identity": 3200033,
+      "prompt": "Compute (659 * 997 + 813) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "659,997,813"
+    },
+    {
+      "identity": 3200034,
+      "prompt": "Compute (739 * 734 + 617) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "739,734,617"
+    },
+    {
+      "identity": 3200035,
+      "prompt": "Compute (496 * 150 + 492) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "496,150,492"
+    },
+    {
+      "identity": 3200036,
+      "prompt": "Compute (401 * 289 + 756) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "401,289,756"
+    },
+    {
+      "identity": 3200037,
+      "prompt": "Compute (250 * 107 + 531) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "250,107,531"
+    },
+    {
+      "identity": 3200038,
+      "prompt": "Compute (976 * 310 + 462) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "976,310,462"
+    },
+    {
+      "identity": 3200039,
+      "prompt": "Compute (961 * 128 + 510) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "961,128,510"
+    },
+    {
+      "identity": 3200040,
+      "prompt": "Compute (909 * 974 + 542) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "909,974,542"
+    },
+    {
+      "identity": 3200041,
+      "prompt": "Compute (252 * 939 + 726) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "252,939,726"
+    },
+    {
+      "identity": 3200042,
+      "prompt": "Compute (931 * 641 + 771) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "931,641,771"
+    },
+    {
+      "identity": 3200043,
+      "prompt": "Compute (831 * 536 + 388) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "831,536,388"
+    },
+    {
+      "identity": 3200044,
+      "prompt": "Compute (462 * 481 + 139) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "462,481,139"
+    },
+    {
+      "identity": 3200045,
+      "prompt": "Compute (16 * 636 + 230) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "16,636,230"
+    },
+    {
+      "identity": 3200046,
+      "prompt": "Compute (606 * 906 + 660) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "606,906,660"
+    },
+    {
+      "identity": 3200047,
+      "prompt": "Compute (422 * 231 + 52) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "422,231,52"
+    },
+    {
+      "identity": 3200048,
+      "prompt": "Compute (168 * 289 + 191) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "168,289,191"
+    },
+    {
+      "identity": 3200049,
+      "prompt": "Compute (390 * 245 + 598) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "390,245,598"
+    },
+    {
+      "identity": 3200050,
+      "prompt": "Compute (145 * 44 + 173) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "145,44,173"
+    },
+    {
+      "identity": 3200051,
+      "prompt": "Compute (232 * 392 + 734) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "232,392,734"
+    },
+    {
+      "identity": 3200052,
+      "prompt": "Compute (54 * 72 + 600) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "54,72,600"
+    },
+    {
+      "identity": 3200053,
+      "prompt": "Compute (144 * 331 + 541) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "144,331,541"
+    },
+    {
+      "identity": 3200054,
+      "prompt": "Compute (312 * 978 + 635) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "312,978,635"
+    },
+    {
+      "identity": 3200055,
+      "prompt": "Compute (979 * 439 + 297) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "979,439,297"
+    },
+    {
+      "identity": 3200056,
+      "prompt": "Compute (531 * 863 + 483) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "531,863,483"
+    },
+    {
+      "identity": 3200057,
+      "prompt": "Compute (254 * 394 + 740) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "254,394,740"
+    },
+    {
+      "identity": 3200058,
+      "prompt": "Compute (544 * 239 + 864) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "544,239,864"
+    },
+    {
+      "identity": 3200059,
+      "prompt": "Compute (953 * 375 + 754) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "953,375,754"
+    },
+    {
+      "identity": 3200060,
+      "prompt": "Compute (144 * 712 + 630) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "144,712,630"
+    },
+    {
+      "identity": 3200061,
+      "prompt": "Compute (911 * 462 + 967) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "911,462,967"
+    },
+    {
+      "identity": 3200062,
+      "prompt": "Compute (200 * 501 + 172) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "200,501,172"
+    },
+    {
+      "identity": 3200063,
+      "prompt": "Compute (800 * 266 + 92) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "800,266,92"
+    },
+    {
+      "identity": 3200064,
+      "prompt": "Compute (610 * 413 + 728) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "610,413,728"
+    },
+    {
+      "identity": 3200065,
+      "prompt": "Compute (729 * 720 + 851) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "729,720,851"
+    },
+    {
+      "identity": 3200066,
+      "prompt": "Compute (657 * 960 + 215) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "657,960,215"
+    },
+    {
+      "identity": 3200067,
+      "prompt": "Compute (799 * 545 + 866) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "799,545,866"
+    },
+    {
+      "identity": 3200068,
+      "prompt": "Compute (799 * 925 + 48) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "799,925,48"
+    },
+    {
+      "identity": 3200069,
+      "prompt": "Compute (261 * 235 + 233) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "261,235,233"
+    },
+    {
+      "identity": 3200070,
+      "prompt": "Compute (680 * 280 + 587) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "680,280,587"
+    },
+    {
+      "identity": 3200071,
+      "prompt": "Compute (961 * 951 + 313) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "961,951,313"
+    },
+    {
+      "identity": 3200072,
+      "prompt": "Compute (356 * 198 + 375) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "356,198,375"
+    },
+    {
+      "identity": 3200073,
+      "prompt": "Compute (604 * 434 + 754) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "604,434,754"
+    },
+    {
+      "identity": 3200074,
+      "prompt": "Compute (943 * 662 + 844) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "943,662,844"
+    },
+    {
+      "identity": 3200075,
+      "prompt": "Compute (904 * 843 + 673) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "904,843,673"
+    },
+    {
+      "identity": 3200076,
+      "prompt": "Compute (379 * 333 + 389) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "379,333,389"
+    },
+    {
+      "identity": 3200077,
+      "prompt": "Compute (94 * 864 + 321) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "94,864,321"
+    },
+    {
+      "identity": 3200078,
+      "prompt": "Compute (987 * 840 + 210) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "987,840,210"
+    },
+    {
+      "identity": 3200079,
+      "prompt": "Compute (755 * 260 + 337) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "755,260,337"
+    },
+    {
+      "identity": 3200080,
+      "prompt": "Compute (438 * 562 + 332) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "438,562,332"
+    },
+    {
+      "identity": 3200081,
+      "prompt": "Compute (738 * 691 + 940) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "738,691,940"
+    },
+    {
+      "identity": 3200082,
+      "prompt": "Compute (517 * 76 + 991) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "517,76,991"
+    },
+    {
+      "identity": 3200083,
+      "prompt": "Compute (419 * 898 + 770) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "419,898,770"
+    },
+    {
+      "identity": 3200084,
+      "prompt": "Compute (813 * 859 + 272) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "813,859,272"
+    },
+    {
+      "identity": 3200085,
+      "prompt": "Compute (679 * 583 + 196) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "679,583,196"
+    },
+    {
+      "identity": 3200086,
+      "prompt": "Compute (170 * 959 + 425) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "170,959,425"
+    },
+    {
+      "identity": 3200087,
+      "prompt": "Compute (909 * 158 + 842) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "909,158,842"
+    },
+    {
+      "identity": 3200088,
+      "prompt": "Compute (476 * 351 + 606) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "476,351,606"
+    },
+    {
+      "identity": 3200089,
+      "prompt": "Compute (550 * 150 + 733) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "550,150,733"
+    },
+    {
+      "identity": 3200090,
+      "prompt": "Compute (435 * 322 + 230) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "435,322,230"
+    },
+    {
+      "identity": 3200091,
+      "prompt": "Compute (801 * 317 + 127) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "801,317,127"
+    },
+    {
+      "identity": 3200092,
+      "prompt": "Compute (382 * 319 + 20) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "382,319,20"
+    },
+    {
+      "identity": 3200093,
+      "prompt": "Compute (976 * 459 + 566) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "976,459,566"
+    },
+    {
+      "identity": 3200094,
+      "prompt": "Compute (61 * 911 + 921) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "61,911,921"
+    },
+    {
+      "identity": 3200095,
+      "prompt": "Compute (227 * 992 + 414) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "227,992,414"
+    },
+    {
+      "identity": 3200096,
+      "prompt": "Compute (47 * 414 + 426) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "47,414,426"
+    },
+    {
+      "identity": 3200097,
+      "prompt": "Compute (21 * 756 + 84) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "21,756,84"
+    },
+    {
+      "identity": 3200098,
+      "prompt": "Compute (34 * 439 + 927) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "34,439,927"
+    },
+    {
+      "identity": 3200099,
+      "prompt": "Compute (125 * 278 + 530) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "125,278,530"
+    },
+    {
+      "identity": 3200100,
+      "prompt": "Compute (720 * 152 + 262) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "720,152,262"
+    },
+    {
+      "identity": 3200101,
+      "prompt": "Compute (146 * 863 + 360) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "146,863,360"
+    },
+    {
+      "identity": 3200102,
+      "prompt": "Compute (922 * 267 + 983) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "922,267,983"
+    },
+    {
+      "identity": 3200103,
+      "prompt": "Compute (251 * 811 + 121) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "251,811,121"
+    },
+    {
+      "identity": 3200104,
+      "prompt": "Compute (716 * 14 + 654) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "716,14,654"
+    },
+    {
+      "identity": 3200105,
+      "prompt": "Compute (425 * 581 + 333) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "425,581,333"
+    },
+    {
+      "identity": 3200106,
+      "prompt": "Compute (523 * 98 + 751) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "523,98,751"
+    },
+    {
+      "identity": 3200107,
+      "prompt": "Compute (305 * 706 + 618) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "305,706,618"
+    },
+    {
+      "identity": 3200108,
+      "prompt": "Compute (237 * 207 + 124) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "237,207,124"
+    },
+    {
+      "identity": 3200109,
+      "prompt": "Compute (730 * 185 + 73) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "730,185,73"
+    },
+    {
+      "identity": 3200110,
+      "prompt": "Compute (75 * 283 + 323) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "75,283,323"
+    },
+    {
+      "identity": 3200111,
+      "prompt": "Compute (573 * 189 + 632) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "573,189,632"
+    },
+    {
+      "identity": 3200112,
+      "prompt": "Compute (576 * 63 + 866) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "576,63,866"
+    },
+    {
+      "identity": 3200113,
+      "prompt": "Compute (599 * 449 + 794) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "599,449,794"
+    },
+    {
+      "identity": 3200114,
+      "prompt": "Compute (78 * 74 + 22) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "78,74,22"
+    },
+    {
+      "identity": 3200115,
+      "prompt": "Compute (998 * 107 + 714) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "998,107,714"
+    },
+    {
+      "identity": 3200116,
+      "prompt": "Compute (167 * 623 + 349) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "167,623,349"
+    },
+    {
+      "identity": 3200117,
+      "prompt": "Compute (615 * 910 + 330) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "615,910,330"
+    },
+    {
+      "identity": 3200118,
+      "prompt": "Compute (204 * 742 + 497) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "204,742,497"
+    },
+    {
+      "identity": 3200119,
+      "prompt": "Compute (212 * 420 + 10) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "212,420,10"
+    },
+    {
+      "identity": 3200120,
+      "prompt": "Compute (798 * 849 + 178) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "798,849,178"
+    },
+    {
+      "identity": 3200121,
+      "prompt": "Compute (144 * 143 + 932) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "144,143,932"
+    },
+    {
+      "identity": 3200122,
+      "prompt": "Compute (619 * 813 + 971) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "619,813,971"
+    },
+    {
+      "identity": 3200123,
+      "prompt": "Compute (339 * 589 + 663) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "339,589,663"
+    },
+    {
+      "identity": 3200124,
+      "prompt": "Compute (51 * 545 + 225) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 0,
+      "key": "51,545,225"
+    },
+    {
+      "identity": 3200125,
+      "prompt": "Compute (944 * 264 + 510) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 2,
+      "key": "944,264,510"
+    },
+    {
+      "identity": 3200126,
+      "prompt": "Compute (39 * 3 + 202) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 3,
+      "key": "39,3,202"
+    },
+    {
+      "identity": 3200127,
+      "prompt": "Compute (914 * 151 + 503) modulo 4. A means 0, B means 1, C means 2, D means 3. Output exactly one letter.\nAnswer:",
+      "target": 1,
+      "key": "914,151,503"
+    }
+  ]
+}
