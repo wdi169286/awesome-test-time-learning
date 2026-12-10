@@ -45,6 +45,12 @@ records retain the version, inspected range and available document hash.
 Support supervision, persistence and prediction access distinguish variants
 within a paper. Each variant has its own evidence record.
 
+Learning goals are assigned to each learned component using its training
+evidence and evaluated task. A component can receive multiple goals when its
+task tests address several learning needs. Multistage methods retain a separate
+assignment for each stage. Source-feedback evolution of a generator
+and adaptation of the recipient learner receive separate stage assignments.
+
 ## Records
 
 | Record | Contents |
