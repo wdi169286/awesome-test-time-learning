@@ -12,7 +12,7 @@ are formed within each replicate before computing SD.
 | Literature catalog | 108 references | [Catalog](../data/papers.csv) |
 | E5A evolution seeds | 3, with IDs 8201, 8202 and 8203 | [Seed and replay summary](e5a/summary.json) |
 | Complete E5A lineages | 24 | [Lineage inventory](../provenance/e5a_completed_lineages.json) |
-| E5A reset-learner fits | 1,152 | [Replayed fit count](e5a/summary.json) |
+| E5A reset-learner fits | 1,152 trajectories of 32 steps each | [Replayed fit count](e5a/summary.json) |
 
 The E5A inventory crosses two model families, two reference sources, two feedback
 conditions and three evolution seeds. Its 1,368 result units contain 1,152 learner
@@ -70,6 +70,8 @@ select A on all 128 fresh queries under each of the three seeds, giving
 answer probabilities reach the same discrete endpoint. The
 [feedback diagnostic](feedback/diagnostic.json) records answer distributions,
 gold-label counts, probability losses and training-trace fingerprints.
+The visual gains and language constant-answer endpoint connect useful feedback
+learning to reliable evaluation and updates that maintain task-discriminating predictions.
 
 ## Support reliability
 
@@ -92,8 +94,9 @@ The models are Qwen3-4B and Qwen2.5-VL-3B. Seeds 8201–8203 cross current/initi
 reference generation with verified/corrupted source feedback. Each lineage
 uses 512 source examples, 128 generator updates and four transfer episodes per
 query group. Every reset learner has 16 labeled supports, 32 held-out queries
-and checkpoints at 0, 8 and 32 updates. The 1,152 independent learner fits retain
-all three checkpoints. The table reports the 32-step, cleared-history endpoint.
+and one 32-step training trajectory. Each of the 1,152 fits is evaluated at
+initialization and after 8 and 32 updates, giving 3,456 learner-checkpoint
+evaluations. The table reports the 32-step, cleared-history endpoint.
 
 | Model | Reference | Feedback | Queries | Initial-label learner | Evolved-label learner | Generator effect |
 | --- | --- | --- | --- | ---: | ---: | ---: |

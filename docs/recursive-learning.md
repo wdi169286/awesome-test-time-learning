@@ -32,8 +32,15 @@ under a fixed learner update. Qwen3-4B uses AG News and four-class TREC;
 Qwen2.5-VL-3B uses a custom VSR relation-family partition. Seeds 8201–8203 cross
 current/initial proposal sources and verified/corrupted feedback.
 
+The upstream generator evolves from evaluated source outcomes (G4). Downstream
+learners adapt specified classification or image–caption decisions (G3), with
+new-family queries testing transfer. Target prompts declare the class meanings
+or true/false rule. G2 task induction concerns supports that define the decision
+relation to be applied to later queries.
+
 [Released results](../results/README.md#e5a-evidence-generator-transfer) contain
-24 complete lineages and 1,152 reset-learner fits. Generator exchange measures
+24 complete lineages and 1,152 reset-learner fits, each trained for 32 steps and
+evaluated at steps 0, 8 and 32. Generator exchange measures
 the utility of evolved supervision. The current-minus-initial reference
 contrast tests the contribution of changing proposals during evolution.
 Cleared/shared-history comparisons evaluate source-evidence reuse. All three

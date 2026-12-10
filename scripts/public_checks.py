@@ -192,6 +192,14 @@ def check_e5a_inventory():
             'E5A released cohort scope differs')
     require(release['e5a_evolution_seed_ids'] == result['seeds'] == [8201, 8202, 8203],
             'E5A released seed identities differ')
+    require(result['learner_optimizer_steps'] == 32 * result['transfer_fits'] == 36864
+            and result['learner_evaluation_checkpoints'] == [0, 8, 32]
+            and result['learner_curve_evaluations'] == 3 * result['transfer_fits'] == 3456,
+            'E5A training trajectories and evaluation checkpoints differ')
+    require(release['e5a_learner_steps'] == 32
+            and release['e5a_learner_checkpoints'] == result['learner_evaluation_checkpoints']
+            and release['e5a_learner_curve_evaluations'] == result['learner_curve_evaluations'],
+            'E5A release training/evaluation units differ')
     return 24, 1368, len(result['estimates'])
 
 

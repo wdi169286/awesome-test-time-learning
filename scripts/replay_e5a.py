@@ -83,6 +83,7 @@ def analyze():
     cells = defaultdict(list)
     reset_hashes, corruption_ids = {}, {}
     jobs, source_events, query_records, fits = [], 0, 0, 0
+    learner_optimizer_steps, learner_curve_evaluations = 0, 0
     reliability = defaultdict(lambda: defaultdict(list))
     for name in sorted(expected):
         folder = DATA / "runs" / name
@@ -170,6 +171,8 @@ def analyze():
             assert all(r["correct"]==0 and abs(r["nll"])<1e-6
                        for r in paired(payload["curve"][0]["records"],payload["frozen"]))
             fits+=1
+            learner_optimizer_steps += len(payload["updates"])
+            learner_curve_evaluations += len(payload["curve"])
         assert len(used_source)==len(set(used_source))==512 and set(used_source)==set(source_ids)
         jobs.append(dict(name=name,units=len(units),binding_sha256=digest(bound)))
     estimates=[]
@@ -205,6 +208,9 @@ def analyze():
     result=dict(status="verified",protocol_sha256=digest(cfg),seeds=cfg["seeds"],jobs=jobs,
                 transfer_fits=fits,query_records_checked=query_records,source_candidate_records_replayed=source_events,
                 aggregate_cells_replayed=len(estimates),support_quality_cells_replayed=len(reliability),estimates=estimates)
+    result.update(learner_optimizer_steps=learner_optimizer_steps,
+                  learner_evaluation_checkpoints=cfg["B"]["student_steps"],
+                  learner_curve_evaluations=learner_curve_evaluations)
     return result
 
 

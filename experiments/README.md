@@ -13,6 +13,11 @@ update production across language, vision–language and action interfaces.
 
 ## Protocols and assets
 
+Learning goals follow each stage's evidence and evaluated task. The E2 support
+reliability crossing diagnoses G3 adaptation within fixed AG News and VSR tasks.
+E5A connects feedback-driven generator evolution (G4) to adaptation and
+task-family transfer in reset learners (G3).
+
 - [E1–E4 settings](protocols/e1_e4.json) specify cohorts, seeds, update budgets and endpoints.
 - [Reliability and generator-transfer settings](protocols/evidence_reliability_and_generator_transfer.json) specify the three-seed AG News/TREC/VSR study.
 - [Additional VSR cohort](protocols/e5a_vision_selected.json) specifies the seed-7201 observations.

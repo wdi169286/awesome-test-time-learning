@@ -76166,5 +76166,12 @@
       "seeds": 3,
       "episodes_per_seed": 4
     }
-  ]
+  ],
+  "learner_optimizer_steps": 36864,
+  "learner_evaluation_checkpoints": [
+    0,
+    8,
+    32
+  ],
+  "learner_curve_evaluations": 3456
 }
