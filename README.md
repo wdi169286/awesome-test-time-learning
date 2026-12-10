@@ -7,10 +7,10 @@ learning during deployment. The collection follows how models acquire task
 information, use an updated state and carry useful changes into later queries
 or interactions.
 
-**108 references** · **E1–E5A code and observations** · **Three-seed generator transfer**
+**108 references** · **E1–E5 code and observations** · **Three-seed generator transfer**
 
 [Snapshot v0.3.1](https://github.com/wdi169286/awesome-test-time-learning/tree/v0.3.1)
-contains 24 complete E5A lineages and 1,152 reset-learner fits of 32 steps each.
+contains 24 complete E5 lineages and 1,152 reset-learner fits of 32 steps each.
 [Released coverage](results/README.md#released-coverage) links these counts to
 the catalog, seed inventory and replayed observations.
 
@@ -21,7 +21,7 @@ the catalog, seed inventory and replayed observations.
 | [Paper catalog](docs/catalog.md) | Literature organized by model interface, with primary sources and official code |
 | [Review methods](review/README.md) | Search vocabulary, selection rules, source versions and evidence records |
 | [Benchmarks](docs/benchmarks.md) | Tasks, adaptation access and evaluation units |
-| [Experiments](experiments/README.md) | E1–E5A designs, code, frozen settings and external assets |
+| [Experiments](experiments/README.md) | E1–E5 designs, code, frozen settings and external assets |
 | [Results](results/README.md) | Quantitative summaries linked to complete observations and CPU replay |
 | [Evaluation guide](docs/evaluation.md) | Information access, references, state boundaries and uncertainty |
 | [Recursive learning](docs/recursive-learning.md) | Recursive evidence generation, learning mechanisms and transfer tests |
@@ -130,7 +130,7 @@ also includes editable optimizers and research agents.
 | E2 · Evidence validity | How does adaptation depend on identifying support and preserved visual evidence? | Three-seed AG News/VSR reliability crossing, relation tasks and 500 visual identities per dataset/backbone |
 | E3 · State applicability | When should a learner retain, reset or route its state? | Five stream orders, collection/codebook crossings and memory-read controls |
 | E4 · Feedback use | What does updating add to selection and experience reuse? | Static language/vision queries, 768 contextual predictions and 1,668 robot rollouts |
-| E5A · Evidence-generator transfer | Do evolved supervision generators improve reset learners? | Two model families, three seeds, 24 lineages and 1,152 learner fits |
+| E5 · Evidence-generator transfer | Do evolved supervision generators improve reset learners? | Two model families, three seeds, 24 lineages and 1,152 learner fits |
 
 [Result tables](results/README.md) preserve negative and null outcomes alongside
 positive effects. [Published measurements](results/source_reported.csv) retain
@@ -147,7 +147,7 @@ python scripts/replay_e5a.py
 ```
 
 CPU replay verifies 20 E1–E4 paired contrasts, 768 frozen-context predictions,
-240 support-reliability units and all 1,368 E5A result units. The [run guide](experiments/RUN.md)
+240 support-reliability units and all 1,368 E5 result units. The [run guide](experiments/RUN.md)
 covers model inference, adaptation and live robot execution. External source
 commits and model identities are pinned in the
 [implementation](experiments/official_sources.lock.json) and

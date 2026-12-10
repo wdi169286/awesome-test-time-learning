@@ -17,7 +17,7 @@ at prediction time. The catalog links the original benchmark references.
 
 The visual intervention uses 500 eligible Oxford-IIIT Pet test identities
 after a disjoint development cohort. Trimaps define foreground interventions.
-E5A uses a custom predicate-family split inside VSR's pinned random split.
+E5 uses a custom predicate-family split inside VSR's pinned random split.
 The robot study evaluates two RoboMME tasks.
 
 [Browse benchmark references](catalog.md#benchmarks) or consult the frozen

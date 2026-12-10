@@ -9,13 +9,13 @@ update production across language, vision–language and action interfaces.
 | E2 · Evidence validity | Vary support identifiability and adaptation/query visual evidence | [Language](../code/ch8_study/e2_language.py) · [Vision](../code/ch8_study/e2_vision.py) | [Result index](../results/README.md#e1e4-paired-effects) |
 | E3 · State applicability | Cross collection and output-codebook changes, with reset, retention, routing and returning probes | [Streams](../code/ch8_study/e3.py) | [Result index](../results/README.md#e1e4-paired-effects) |
 | E4 · Feedback and action | Compare selection, experience reuse and updating on fresh instances, shifts and live robot trials | [Feedback](../code/ch8_study/e4.py) · [Robot](../code/ch8_study/e4_robot.py) | [Result index](../results/README.md#e1e4-paired-effects) |
-| E5A · Evidence-generator transfer | Exchange initial/evolved supervision on reset learners, crossing reference source and feedback | [Generator study](../code/registered_studies/supplement_v3/study.py) | [E5A records](../results/README.md#e5a-evidence-generator-transfer) |
+| E5 · Evidence-generator transfer | Exchange initial/evolved supervision on reset learners, crossing reference source and feedback | [Generator study](../code/registered_studies/supplement_v3/study.py) | [E5 records](../results/README.md#e5-evidence-generator-transfer) |
 
 ## Protocols and assets
 
 Learning goals follow each stage's evidence and evaluated task. The E2 support
 reliability crossing diagnoses G3 adaptation within fixed AG News and VSR tasks.
-E5A connects feedback-driven generator evolution (G4) to adaptation and
+E5 connects feedback-driven generator evolution (G4) to adaptation and
 task-family transfer in reset learners (G3).
 
 - [E1–E4 settings](protocols/e1_e4.json) specify cohorts, seeds, update budgets and endpoints.
@@ -51,5 +51,5 @@ python scripts/replay_e5a.py
 records. [Released cohorts](STATUS.md) lists the observations included here.
 
 The [reliability implementation](../code/registered_studies/supplement_v3/study.py)
-uses the same frozen code and cohort bindings as the E5A records. Each released
+uses the same frozen code and cohort bindings as the E5 records. Each released
 unit retains its probabilities, targets, update ledger and payload fingerprint.

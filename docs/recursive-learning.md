@@ -25,9 +25,9 @@ the mechanism shaping later updates. The tested object determines the comparison
 [editor comparisons](../review/recursive_editor_controls.csv) retain the
 artifact, phase, feedback source, inspected passages and measured comparison.
 
-## E5A evidence-generator transfer
+## E5 evidence-generator transfer
 
-E5A exchanges the support labels supplied by initial and evolved generators
+E5 exchanges the support labels supplied by initial and evolved generators
 under a fixed learner update. Qwen3-4B uses AG News and four-class TREC;
 Qwen2.5-VL-3B uses a custom VSR relation-family partition. Seeds 8201–8203 cross
 current/initial proposal sources and verified/corrupted feedback.
@@ -38,7 +38,7 @@ new-family queries testing transfer. Target prompts declare the class meanings
 or true/false rule. G2 task induction concerns supports that define the decision
 relation to be applied to later queries.
 
-[Released results](../results/README.md#e5a-evidence-generator-transfer) contain
+[Released results](../results/README.md#e5-evidence-generator-transfer) contain
 24 complete lineages and 1,152 reset-learner fits, each trained for 32 steps and
 evaluated at steps 0, 8 and 32. Generator exchange measures
 the utility of evolved supervision. The current-minus-initial reference

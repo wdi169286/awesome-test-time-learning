@@ -62,7 +62,7 @@ and adaptation of the recipient learner receive separate stage assignments.
 | [Strategy comparisons](recursive_strategy_controls.csv) | Published interventions on evidence and update production |
 | [Editor comparisons](recursive_editor_controls.csv) | Initial and evolved editors, target learners and matched controls |
 | [Published measurements](../results/source_reported.csv) | 50 source-local score extractions with metrics, comparators and locators |
-| [Controlled experiments](../experiments/README.md) | E1–E5A protocols, implementations and released observations |
+| [Controlled experiments](../experiments/README.md) | E1–E5 protocols, implementations and released observations |
 
 Inspection depth distinguishes complete scientific main texts, selected
 sections, benchmark metadata and background records. Paper identifiers join

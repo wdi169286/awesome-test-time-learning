@@ -10,11 +10,11 @@ are formed within each replicate before computing SD.
 | Resource | Public coverage | Record |
 | --- | --- | --- |
 | Literature catalog | 108 references | [Catalog](../data/papers.csv) |
-| E5A evolution seeds | 3, with IDs 8201, 8202 and 8203 | [Seed and replay summary](e5a/summary.json) |
-| Complete E5A lineages | 24 | [Lineage inventory](../provenance/e5a_completed_lineages.json) |
-| E5A reset-learner fits | 1,152 trajectories of 32 steps each | [Replayed fit count](e5a/summary.json) |
+| E5 evolution seeds | 3, with IDs 8201, 8202 and 8203 | [Seed and replay summary](e5a/summary.json) |
+| Complete E5 lineages | 24 | [Lineage inventory](../provenance/e5a_completed_lineages.json) |
+| E5 reset-learner fits | 1,152 trajectories of 32 steps each | [Replayed fit count](e5a/summary.json) |
 
-The E5A inventory crosses two model families, two reference sources, two feedback
+The E5 inventory crosses two model families, two reference sources, two feedback
 conditions and three evolution seeds. Its 1,368 result units contain 1,152 learner
 fits and the associated generator and context evaluations. The
 [additional VSR cohort](e5a/cohort7201/) contains two seed-7201 lineages and 448
@@ -29,8 +29,8 @@ experiment reported here.
 | [E4 contextual reference](raw/e4_context/) | 768 predictions using stored multimodal examples |
 | [Robot records](raw/main/robot_00_main_v3/) | 768 adaptation and 900 evaluation episodes across two tasks |
 | [Support reliability](reliability/) | AG News and VSR, three seeds, eight episodes per model |
-| [E5A generator transfer](e5a/) | 24 lineages across two models, two reference sources and two feedback conditions |
-| [Shared raw records](raw/registered/) | 240 reliability units and 1,368 E5A units, with gold-query probabilities |
+| [E5 generator transfer](e5a/) | 24 lineages across two models, two reference sources and two feedback conditions |
+| [Shared raw records](raw/registered/) | 240 reliability units and 1,368 E5 units, with gold-query probabilities |
 | [Published measurements](source_reported.csv) | 50 score pairs from 13 directly consulted source papers |
 | [Displayed source comparisons](../review/source_result_selection.csv) | 30 comparisons mapped to original methods and direct extraction sources |
 
@@ -88,7 +88,7 @@ remain wrong and account for -1.522 of the -1.396 total mean NLL change. Across
 768 paired predictions, 121 correct answers become errors and 26 errors are
 corrected. Probability loss and class decisions capture different effects of the update.
 
-## E5A evidence-generator transfer
+## E5 evidence-generator transfer
 
 The models are Qwen3-4B and Qwen2.5-VL-3B. Seeds 8201–8203 cross current/initial
 reference generation with verified/corrupted source feedback. Each lineage
