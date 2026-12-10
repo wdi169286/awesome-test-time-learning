@@ -21,6 +21,13 @@ update production across language, vision–language and action interfaces.
 - [Cohorts and parameter settings](amendments.md) describe the settings attached to released observations.
 - [Evaluation units](diagnostics.md) define uncertainty and endpoint scope.
 
+The robot feedback study evaluates eight candidates per generation in each of
+the ES and frozen-centered search arms. Four antithetic perturbation pairs form
+those eight candidates, each evaluated on two training starts. Four generations,
+three seeds and two tasks produce 384 ES and 384 search adaptation rollouts.
+Evaluating the three final policy arms on 50 held-out starts per task and seed
+produces 900 further rollouts, for 1,668 in total.
+
 ## Reproduce
 
 [Run the models](RUN.md) for inference and adaptation. To recompute published
