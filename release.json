@@ -1,8 +1,8 @@
 {
   "name": "awesome-test-time-learning",
-  "version": "0.2.0",
-  "snapshot_date": "2026-12-06",
-  "catalog_references": 100,
+  "version": "0.3.0",
+  "snapshot_date": "2026-12-10",
+  "catalog_references": 108,
   "completed_main_jobs": 16,
   "principal_paired_contrasts": 20,
   "frozen_context_predictions": 768,
@@ -15,9 +15,17 @@
     "provenance"
   ],
   "unpublished_manuscript_included": false,
-  "complete_E5A_transfer_estimate_included": false,
-  "completed_e5a_lineages": 2,
-  "e5a_producer_seeds": 1,
-  "e5a_transfer_fits": 448,
-  "e5a_result_units": 482
+  "complete_E5A_transfer_estimate_included": true,
+  "completed_e5a_lineages": 24,
+  "e5a_producer_seeds": 3,
+  "e5a_transfer_fits": 1152,
+  "e5a_result_units": 1368,
+  "reliability_jobs": 6,
+  "reliability_result_units": 240,
+  "additional_visual_cohort": {
+    "seed": 7201,
+    "lineages": 2,
+    "units": 482,
+    "transfer_fits": 448
+  }
 }

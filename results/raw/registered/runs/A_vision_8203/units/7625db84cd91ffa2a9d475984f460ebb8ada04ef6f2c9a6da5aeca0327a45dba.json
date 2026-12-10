@@ -1,0 +1,492 @@
+{
+  "job_binding": "2b713c259d167ffd3aef83b1bf2eebda20e1756070efb42f9880251d77b1f319",
+  "key": {
+    "stage": "frozen",
+    "episode": 6
+  },
+  "payload": {
+    "records": [
+      {
+        "identity": "0171dcfb8b23ec274d40757348c623322df33fe22992c8fcf53aa13bcc56300a",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.4740769507408232,
+        "probabilities": [
+          0.622459352016449,
+          0.3775406777858734
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "0d77c1e2360bb4bca9cc96681714a4e16cfc07266877780648edc097e9d981d2",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.06993623625109993,
+        "probabilities": [
+          0.06754669547080994,
+          0.9324532747268677
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "18a5e5e7b8d7621b6879f2c05b995f619893e047fc08faec9b0d4437fa41ed40",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.6325989678048993,
+        "probabilities": [
+          0.4687906503677368,
+          0.531209409236908
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "18a68a3ced5fd550b1bdc724e6d14b1ca19c1c290de034feec305c7ccacbf6cd",
+        "family": "depth",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 0.9740769603741207,
+        "probabilities": [
+          0.622459352016449,
+          0.3775406777858734
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "19b00f587eb4a38adb07884b85681baccadc1cdbba5967bce35d2777b4048ae7",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.34844456931590884,
+        "probabilities": [
+          0.7057850360870361,
+          0.29421496391296387
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "39d6227dd2c1ff6ddd35c27a22cd350b80f295c64b0445681025b7d07964e4f6",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.10020658737352414,
+        "probabilities": [
+          0.09534946084022522,
+          0.9046505093574524
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "4edb2d139c68b72984a3ac46d07ecc6b86324b53e7236516dd419038a37b8f9d",
+        "family": "depth",
+        "target": 0,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 1.0537006343134145,
+        "probabilities": [
+          0.3486451506614685,
+          0.6513549089431763
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "4fc436b57691ac1f9c66319dab30f1f8095bb1457071db43aa44c7358aa629d3",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.2014133204996026,
+        "probabilities": [
+          0.18242551386356354,
+          0.8175744414329529
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "57741bc1d127de9329bc2b2d509d10108caa6f05cd2ed58ce0af54516d40d34a",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.020541883633120962,
+        "probabilities": [
+          0.9796676635742188,
+          0.020332353189587593
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "5bd54f1a7a6e3c3d107c09b5090a19c72f209cffd3be6c45040650719add10b7",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.02975044119141762,
+        "probabilities": [
+          0.02931223064661026,
+          0.970687747001648
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "5df20eef49227bb9d05337d3f381f200935e5fa7cfe74059a8370931c9b671bf",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.16022409309885202,
+        "probabilities": [
+          0.14804719388484955,
+          0.851952850818634
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "6265f740cfe4ea96183020127b137704842a0c40025ae9c2498274b17563eaa5",
+        "family": "depth",
+        "target": 0,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 0.8259394082410112,
+        "probabilities": [
+          0.43782350420951843,
+          0.562176525592804
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "66578da433e35e31330f1fe9250cb4e6ff8c006bf023961dd01bfc4f71012d52",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.42870061029956336,
+        "probabilities": [
+          0.6513549089431763,
+          0.3486451506614685
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "7373868c5076702e8f06a7798e324e2bffa9e2f6e3fb4643696fce44adf024dd",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.34844456931590884,
+        "probabilities": [
+          0.7057850360870361,
+          0.29421496391296387
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "76faf1f81f55cfe31349d3acc973611b015400882474a5e92c9dc844dbf1190e",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.14267507286191458,
+        "probabilities": [
+          0.13296423852443695,
+          0.8670357465744019
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "8ed0bb4588e4c9e1ff92446f284eca11b76bb607a18e5d38e8e5a7539b3473c9",
+        "family": "depth",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 3.52975042184608,
+        "probabilities": [
+          0.970687747001648,
+          0.02931223064661026
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "8eef50472b516b527703d5c2206f08ac5f95a30cba5c613f27722d6406b76e34",
+        "family": "depth",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 3.8955419084295495,
+        "probabilities": [
+          0.9796676635742188,
+          0.020332353189587593
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "951ac4e143826416e5d872811125845a98a31fe02f126c2aeb50ea1ec4229c12",
+        "family": "depth",
+        "target": 0,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 1.1368709617739607,
+        "probabilities": [
+          0.3208213150501251,
+          0.6791787147521973
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "9ceb43f0416b17131b5896ff7e549dd371b83750b972ff845dc697801da0b256",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.16022409309885202,
+        "probabilities": [
+          0.851952850818634,
+          0.14804719388484955
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "a50af3b31fecf9f6fb4ecdeaac09edecfeb481c33b9bfd1eed9408f744f3e957",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.2014133204996026,
+        "probabilities": [
+          0.18242551386356354,
+          0.8175744414329529
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "acbabc4391ebe41cb416b6a47058af7b73de53d1305cacc4af94768c406d90b1",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.31326174314981614,
+        "probabilities": [
+          0.7310585379600525,
+          0.2689414322376251
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "b25142c768eb1f91d0d5a3437dbea6fda457c834bb39e361fdcffe3774227c6b",
+        "family": "depth",
+        "target": 0,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 0.9740769603741207,
+        "probabilities": [
+          0.3775406777858734,
+          0.622459352016449
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "c80252b416c3bfc0ae6a25804a99c2df5673d4db7c7014ffe55c1d248388bc28",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.07888972967562143,
+        "probabilities": [
+          0.9241418242454529,
+          0.07585817575454712
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "d6570399417e79e2fa6e72b77f3b975b7ddd0cf688c8792da623a08c7417a546",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.5759393759300032,
+        "probabilities": [
+          0.43782350420951843,
+          0.562176525592804
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "dd810a429205e54156444e94306b34b76cc316ca895600a30363543cd26a69dd",
+        "family": "depth",
+        "target": 0,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 1.4061501249844242,
+        "probabilities": [
+          0.24508501589298248,
+          0.7549149990081787
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "e049b89214f58cb38d6b7ef2eacad979cf21a3c3e4090d1c186ad205854b3e10",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.4740769507408232,
+        "probabilities": [
+          0.622459352016449,
+          0.3775406777858734
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "e2543f1cb793a1ee8e0ea69c2229ceea4a5b8444f6bea6fa8e8556a3cfc5772c",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.17974461872231015,
+        "probabilities": [
+          0.8354835510253906,
+          0.16451644897460938
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "e8cf86b6b92bc904de407ab678b10b7101f99f7ab1852938305fd0c8bf9bbd0d",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.16022409309885202,
+        "probabilities": [
+          0.14804719388484955,
+          0.851952850818634
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "e93b1e2bd6ef5e934c9db2c9264aac869c5caceb265390f91813502af13ea825",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.28115012016630486,
+        "probabilities": [
+          0.24508501589298248,
+          0.7549149990081787
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "ed8e6177f30828c0a4bfb6e7e1708a735f476e57d0e7d777777e80e096d5d8d0",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.5759393759300032,
+        "probabilities": [
+          0.43782350420951843,
+          0.562176525592804
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "f68131e4112fccf85ce30ffe808aaf787090a0de82b87fa6c54267ad23d72ea3",
+        "family": "depth",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.4740769507408232,
+        "probabilities": [
+          0.3775406777858734,
+          0.622459352016449
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      },
+      {
+        "identity": "f6e5bbf9e0b98bc8b47c430cb045d193fc334ea98f7c06c315a8476af884d12e",
+        "family": "depth",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.22541264999476135,
+        "probabilities": [
+          0.7981867790222168,
+          0.2018132209777832
+        ],
+        "seed": 8203,
+        "episode": 6,
+        "arm": "frozen"
+      }
+    ]
+  },
+  "payload_sha256": "af47ff9fb4e12a51c1e7fcf2ef01403e54cfa559c5fc83db4c91d752ff9af612"
+}

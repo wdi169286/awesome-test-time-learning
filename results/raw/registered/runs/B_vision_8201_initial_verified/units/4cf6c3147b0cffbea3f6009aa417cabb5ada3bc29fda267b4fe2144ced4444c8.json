@@ -1,0 +1,3309 @@
+{
+  "job_binding": "244297a6234c1824609174ba33698c68c721b17f1dce08ca5dfa99d7415a6ae7",
+  "key": {
+    "stage": "round",
+    "round": 4
+  },
+  "payload": {
+    "events": [
+      {
+        "step": 97,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "273cdf22f910cfc9da72ae671de1f9a9d4fc32006c42791c1a69b359077dee2c",
+        "evidence": [
+          {
+            "identity": "5d15ff5d23c0fcd6d64d7eff6c400cac9926008f91e97a68ef553bb483364af9",
+            "probabilities": [
+              0.43782350420951843,
+              0.562176525592804
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "02d11cf4da8c044fba21605b0153b80825d345c44e15cf251ab5c89d50924061",
+            "probabilities": [
+              0.09534946084022522,
+              0.9046505093574524
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "0ad2697bf62399c45225f2cfbde41ba32f5ed6c52605b35c99b5abbbab1afc29",
+            "probabilities": [
+              0.7772998809814453,
+              0.22270014882087708
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "8884e3aa3556338b5a3c5f3cf3494ba341e57dac3777058db6d5b999a6f36c03",
+            "probabilities": [
+              0.020332353189587593,
+              0.9796676635742188
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.14015435916371644,
+          "gradient_norm": 0.8994568586349487
+        }
+      },
+      {
+        "step": 98,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "07c421f40b02cdd9bd752cbdcb630e5e66463663352e11e01404b273eb25346e",
+        "evidence": [
+          {
+            "identity": "56abd58e385f9db0fab69f2a1b13a3fc7eb55809741a50c59730f5da8f838196",
+            "probabilities": [
+              0.531209409236908,
+              0.4687906503677368
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "63d4aed1f782079be88e2d657ef03b8144a37300f65bdab9ec8c2a2d731b74f1",
+            "probabilities": [
+              0.09534946084022522,
+              0.9046505093574524
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "13eff169dffb9353bac92986e72aac8054fb7a7b134fe2293e599a5d9847c591",
+            "probabilities": [
+              0.4073334336280823,
+              0.5926666259765625
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false,
+            "verifier_calls": 4,
+            "fallback": "plurality"
+          },
+          {
+            "identity": "4471fe62e043764b9da0fee5d5ba9c0037000ef00824abf51ff2d9637d73ea06",
+            "probabilities": [
+              0.43782350420951843,
+              0.562176525592804
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.5130188427865505,
+          "gradient_norm": 2.3420753479003906
+        }
+      },
+      {
+        "step": 99,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "02c16058232af4e344edb6fb4a3480e59d0194090f68bf5bf9eb4728b0811b51",
+        "evidence": [
+          {
+            "identity": "7f2cb3d77a644be325bab2f06130a60ce9a1bb75c07f6d7d845cc3b515f3eb9b",
+            "probabilities": [
+              0.7772998809814453,
+              0.22270014882087708
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "1ba28c6587ba5ad86d0ae68406725fdcd0c66f0691bac163f0d79886e24a6373",
+            "probabilities": [
+              0.2018132209777832,
+              0.7981867790222168
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "29789317269989b30063b4e74c6ea7d18ccd272bcd802359f360a4358cde6854",
+            "probabilities": [
+              0.5926666259765625,
+              0.4073334336280823
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "6081a8a05407ce9e939000aae78839159fc62cbee7db110ac8955604d1e815c1",
+            "probabilities": [
+              0.3486451506614685,
+              0.6513549089431763
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.2619942631572485,
+          "gradient_norm": 1.0142115354537964
+        }
+      },
+      {
+        "step": 100,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "a77bf2a869f7106e608ce9a81bbedacd00a74c095d7d3c389c8e5e569d7e3237",
+        "evidence": [
+          {
+            "identity": "33f4d5fff53bd145cd95638f5d34581024ea72d6200a4a06cf14317c57512e52",
+            "probabilities": [
+              0.3486451506614685,
+              0.6513549089431763
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "fba5bde1a014070f5ae4811e59013cfa239fa103cb37041ba9387542e647b92b",
+            "probabilities": [
+              0.9669140577316284,
+              0.03308597952127457
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "1ea1a085f94306fbbbb77414ff589630bfe28e1034b1e4e6bac631560db8a68b",
+            "probabilities": [
+              0.13296423852443695,
+              0.8670357465744019
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "775c73a638c8ad1df87bd91b5f3d2a19b8977cc14e5ddbbda5a18a7ad0446a34",
+            "probabilities": [
+              0.2689414322376251,
+              0.7310585379600525
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 2.035875242203474,
+          "gradient_norm": 3.9910593032836914
+        }
+      },
+      {
+        "step": 101,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "1648d2fb3111d49b11ffa446e8d3aafd2526d337200d39b27ab3e8b4f483ccea",
+        "evidence": [
+          {
+            "identity": "3f469802405f9098eec22f3f304175a09c33b198d1800a01f1c86502461bc9a8",
+            "probabilities": [
+              0.9669140577316284,
+              0.03308597952127457
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "c008da8bbf9d1c195f06f7b7d227eabf7ef2e302e7d1e8e54cba69aacc68ffe2",
+            "probabilities": [
+              0.06008664518594742,
+              0.9399133324623108
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "44f38ba71d8dc5a66c176b3e00dbc145367997566e986a689539547f5892ab0d",
+            "probabilities": [
+              0.9399133324623108,
+              0.06008664518594742
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "df459fd48fc920802b33e67cfdbfcc0747c781ea9b9887e275b7221b92c85b2e",
+            "probabilities": [
+              0.29421496391296387,
+              0.7057850360870361
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.11676157580222934,
+          "gradient_norm": 0.7251143455505371
+        }
+      },
+      {
+        "step": 102,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "04b998488eea49531bd3a9644a4991f78bd8b0d84b982cb65f8c78d6179781da",
+        "evidence": [
+          {
+            "identity": "7d93d5b9ffd09a2c1e198ba00023c3eed5947a5d184e5e3e8ad2afe6f1effb98",
+            "probabilities": [
+              0.8933094143867493,
+              0.10669060051441193
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "5c594e28b540b16c9f1602ba49cbff3ee30d44d5bce1327cb44a6afd827e8cd3",
+            "probabilities": [
+              0.037326883524656296,
+              0.9626730680465698
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "1f45867fa6fb69af5d0723e7508fcba10063487cedca66db6c8956a4e6e9293d",
+            "probabilities": [
+              0.3208213150501251,
+              0.6791787147521973
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false,
+            "verifier_calls": 4,
+            "fallback": "plurality"
+          },
+          {
+            "identity": "d5c2f0d237b07b329988bf0303a8c8e3677b496c792b0ce58fe0a029ee1dc46e",
+            "probabilities": [
+              0.22270014882087708,
+              0.7772998809814453
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.19514250755310059,
+          "gradient_norm": 1.1758872270584106
+        }
+      },
+      {
+        "step": 103,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "4a1096f50c18b9fafabab3941b4ef07b8fb0ec6a0bc2074f1ed68da5414de3dc",
+        "evidence": [
+          {
+            "identity": "8c24393c533bade8f3b5049258d946e65c7c6fffc8e39a3bd2bdb266a2e65b3d",
+            "probabilities": [
+              0.8807970285415649,
+              0.11920291930437088
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "742b767e0bf6a4566d0b00afc48817c0e46b1e4284ecf2887288c8ae814f0249",
+            "probabilities": [
+              0.9399133324623108,
+              0.06008664518594742
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false,
+            "verifier_calls": 4,
+            "fallback": "plurality"
+          },
+          {
+            "identity": "0befa192e4df1fe5a2ba8c997e847cca001ecb3e17e67073d1fb6dee7ed2142c",
+            "probabilities": [
+              0.5926666259765625,
+              0.4073334336280823
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "f46d245c0e2b7c7af3ab9e9cc97e92ad0a242e3461bd33d2b8b8ec0107b93401",
+            "probabilities": [
+              0.2689414322376251,
+              0.7310585379600525
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.11210836912505329,
+          "gradient_norm": 0.8176530003547668
+        }
+      },
+      {
+        "step": 104,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "1a097307cbc5a414bd4a26f33542ca0fd0de1f80f564d3a38e12233945f2f5e2",
+        "evidence": [
+          {
+            "identity": "6e54a9fe5892eebce29c50fffcb502d94ba5a8606b2cc7504b8f2d201fdfbed6",
+            "probabilities": [
+              0.18242551386356354,
+              0.8175744414329529
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false,
+            "verifier_calls": 4,
+            "fallback": "plurality"
+          },
+          {
+            "identity": "678f7db98672e15fec71515d7cc40a8ff77528cede022cfef7606d1d70337d50",
+            "probabilities": [
+              0.5926666259765625,
+              0.4073334336280823
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false,
+            "verifier_calls": 4,
+            "fallback": "plurality"
+          },
+          {
+            "identity": "fb3e9936f48b79fbe161dca9e76f5b1dfa39da9d8690792ef524129582ecc2be",
+            "probabilities": [
+              0.6513549089431763,
+              0.3486451506614685
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "5bc18b228940fbea3adad066f8e342448ed882c5b6d7376daeb93fc04bf05303",
+            "probabilities": [
+              0.5926666259765625,
+              0.4073334336280823
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.45099633000791073,
+          "gradient_norm": 2.1005704402923584
+        }
+      },
+      {
+        "step": 105,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "a66255f3a40315a6d9fdefde4d6b3c61ab4bbe3b9fbe7732bb41f251c1c511ef",
+        "evidence": [
+          {
+            "identity": "4ee4d20f3c95ec5244ecda5dc3982f0d360547b28b0ed628e2ab65a76354b1f5",
+            "probabilities": [
+              0.9525741338729858,
+              0.04742587357759476
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "ed22c70a0f2ec6d43a566a7241f2d0c3f773acaacc1191fbc2ad63432ca62479",
+            "probabilities": [
+              0.04742587357759476,
+              0.9525741338729858
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "60481a5c8f0337a0b8d2c5dc684eca41e41561b6f09107e4d9e0ec5635246fbb",
+            "probabilities": [
+              0.5,
+              0.5
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "c9df39b30a56db5ae45a8fa61c298b3c55b7e61dcddf45395f7430bb88dbda81",
+            "probabilities": [
+              0.037326883524656296,
+              0.9626730680465698
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.030079353717155755,
+          "gradient_norm": 0.3136124014854431
+        }
+      },
+      {
+        "step": 106,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "58e06a3bae57a662f906547861f0925869e6652384a4fc9a6fcdc31e9a58d6d6",
+        "evidence": [
+          {
+            "identity": "9a7202b8978ca9f136109e43c3ba4f2326938b050c2a3a7314ebaf9711fbc987",
+            "probabilities": [
+              0.43782350420951843,
+              0.562176525592804
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "9c31b8b7db15eed41d389d3e09594ebb28d64c04d6d720313872559b9d5d3d12",
+            "probabilities": [
+              0.037326883524656296,
+              0.9626730680465698
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "8ed63902d1aa17337419e4e010354a398af860a7ab8e1b739b051ddc2c65554b",
+            "probabilities": [
+              0.3775406777858734,
+              0.622459352016449
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "26bef30c142d67b852ad35b23db16748d64d7aa79c8dd22db35b48b729d658c0",
+            "probabilities": [
+              0.2018132209777832,
+              0.7981867790222168
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.3740675530862063,
+          "gradient_norm": 1.5237101316452026
+        }
+      },
+      {
+        "step": 107,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "81114343659453f9b3f6005b97a9718c21cdcf39f7d2758089e3ca229a2af6fb",
+        "evidence": [
+          {
+            "identity": "c9fbea32d7b1c7796ec2725fbcd86ae077431ba2b3dafaf01765c357257d43b0",
+            "probabilities": [
+              0.851952850818634,
+              0.14804719388484955
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "67cb6500276881ef3aac03c87ed0a6dcdb4d1a9242492b23efee36ee484d256b",
+            "probabilities": [
+              0.18242551386356354,
+              0.8175744414329529
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "6acae7d799957644668aea8d1120f7ecdaa174240fea8769522994ea10985038",
+            "probabilities": [
+              0.3208213150501251,
+              0.6791787147521973
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "75d80df843f3bb86288e915d66987c29198b69a4ea73d4fd5d9019d0449baada",
+            "probabilities": [
+              0.06008664518594742,
+              0.9399133324623108
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.14727901900187135,
+          "gradient_norm": 1.3441624641418457
+        }
+      },
+      {
+        "step": 108,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "2b0f07ab7e6c40e36a4116a67edf30cd031f8beeba23cab44329edee5cd92203",
+        "evidence": [
+          {
+            "identity": "e43f2a88197f02e8235fef9a19f2ac0833de0c46e1be8506c0f02d5eec6cded2",
+            "probabilities": [
+              0.7549149990081787,
+              0.24508501589298248
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "99d700427095076458ef5df0c4f566f525805c5d5e9669300169669d0de2ca08",
+            "probabilities": [
+              0.13296423852443695,
+              0.8670357465744019
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "7479bc53418a6686a87e1cfedf860b43007111388423dfb8cdc42354f5d775ca",
+            "probabilities": [
+              0.4687906503677368,
+              0.531209409236908
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "db43f99068e5dec7797a8298e77d05764e8324e7abf99e3d459c70c1bfba1d29",
+            "probabilities": [
+              0.13296423852443695,
+              0.8670357465744019
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.03306010889355093,
+          "gradient_norm": 0.288152277469635
+        }
+      },
+      {
+        "step": 109,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "0382c7e4d11e077f21afe5299bcbf801c86bbee2a8b51d2d664312d998921c9b",
+        "evidence": [
+          {
+            "identity": "8e54aff89e5d0b293ad2e87e00117c242e017a78ff021e57ceeccb426f2f76ba",
+            "probabilities": [
+              0.29421496391296387,
+              0.7057850360870361
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "0a03f4f131e71e230939b2e6b7b7c137b897f1a811e0a2bb7cabce0460bdb4f8",
+            "probabilities": [
+              0.5,
+              0.5
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "10cbcc39048c3b765457f43382c3187872e3bb5029820e2b1b94b5ca26d0bdca",
+            "probabilities": [
+              0.970687747001648,
+              0.02931223064661026
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "771c69ee566788566abd6e0516b90c84532e6fdbab041282d9c1e80c4daec08e",
+            "probabilities": [
+              0.01798621006309986,
+              0.9820137619972229
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.21366420737467706,
+          "gradient_norm": 1.3677818775177002
+        }
+      },
+      {
+        "step": 110,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "80729f7041341f7ccf8847cc4dca7fe0096aefbd6da7dee47f0136941eb4c53a",
+        "evidence": [
+          {
+            "identity": "65e874a2de0b72cfb20effca4739a6f0920e169b38f6bbe355f463fc8614704d",
+            "probabilities": [
+              0.3486451506614685,
+              0.6513549089431763
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "65ee44ac57223e5c1c71281f507694e96bcab334f0a3ad860060ca671322dc22",
+            "probabilities": [
+              0.13296423852443695,
+              0.8670357465744019
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "3a463e055386bc7f1db03d696f99ef8d5c331aed34cc734571f0062102a8ba13",
+            "probabilities": [
+              0.8807970285415649,
+              0.11920291930437088
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "3e91a6e0fe289815c3e8b6f4cb1421f8a4a81bde8d6f6fb4638144bcf9a8ed9b",
+            "probabilities": [
+              0.3775406777858734,
+              0.622459352016449
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.2842567260377109,
+          "gradient_norm": 1.1775130033493042
+        }
+      },
+      {
+        "step": 111,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "a06a951be0a5d9bb9d3efd53e9e3e0740c545f4cbfbbf9ccbe01489b98896cff",
+        "evidence": [
+          {
+            "identity": "5fa3eb58b993a72ca9765865acf14e952b68318d4f5629c59933722d6de27c03",
+            "probabilities": [
+              0.3486451506614685,
+              0.6513549089431763
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "df612791aad263d72300a01371c7cffd0b62b1154e7a08b0e164ee81fbf715c7",
+            "probabilities": [
+              0.06754669547080994,
+              0.9324532747268677
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "5294bd60524ea35a306465f88e06628b2fef8046a7e9e2277168653e0fa05aa2",
+            "probabilities": [
+              0.531209409236908,
+              0.4687906503677368
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "24c8be911a8cb018d6f9ea0c551916ab7c5f37e3f4a055c8df9ad3037af8be05",
+            "probabilities": [
+              0.13296423852443695,
+              0.8670357465744019
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.18296003621071577,
+          "gradient_norm": 1.4275691509246826
+        }
+      },
+      {
+        "step": 112,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "e201dfa1a137a055b6300de382d80e1cbe8619bc00755325b895968783b82348",
+        "evidence": [
+          {
+            "identity": "45571b42eb6b9d23429645cce158e18fd1eeebb08f41a93450219a1c9b5dea8c",
+            "probabilities": [
+              0.3208213150501251,
+              0.6791787147521973
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "b75dd489aa13669dbb5640d95753b2756d25e97e9cfeaa2e50867f67618f05c9",
+            "probabilities": [
+              0.24508501589298248,
+              0.7549149990081787
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "2555e793977922411ad648d69fa1e2f4e34e414e99a80de3f1db74ca54e577c7",
+            "probabilities": [
+              0.622459352016449,
+              0.3775406777858734
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "ea1323be74963d48a979889fde63a0633f5aba746e3737af0240c56e803f3aac",
+            "probabilities": [
+              0.13296423852443695,
+              0.8670357465744019
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.30386065505445004,
+          "gradient_norm": 2.445650100708008
+        }
+      },
+      {
+        "step": 113,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "28563761d1403409523c754b2d9b14e0186a9d7d7f9e177b3271a5e427c471eb",
+        "evidence": [
+          {
+            "identity": "07837032d24f777ec9bec3e9c04db1d7ffa6050df04a33e0523eef47b35739f2",
+            "probabilities": [
+              0.5926666259765625,
+              0.4073334336280823
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "4c2bb03a40d0082446f2896fece286e302182b5a03af421f7769e43d68d2f36e",
+            "probabilities": [
+              0.037326883524656296,
+              0.9626730680465698
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "02472dd1599747f7f53d7bdb7d22a95cb0cb0d90c587e63f95fa69b33b0b819d",
+            "probabilities": [
+              0.8807970285415649,
+              0.11920291930437088
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "d2cfd4d4e5c9e1b997a5bd30809de758140810633b318201163a427afd19d5c1",
+            "probabilities": [
+              0.02931223064661026,
+              0.970687747001648
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.056697805295698345,
+          "gradient_norm": 0.6182474493980408
+        }
+      },
+      {
+        "step": 114,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "e05a26562cf68d4b3716bb8f4e27fcac7ab2c93c96605a4b2930894fa0402e6e",
+        "evidence": [
+          {
+            "identity": "ed25ffb878efeba0a613d5a95206e7cee4972deb6f1f4863de1d5ea76d18ea45",
+            "probabilities": [
+              0.8670357465744019,
+              0.13296423852443695
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "fd0c1d61a8782b85b4418d394a108c44db261703a9ce40d902634054e022f005",
+            "probabilities": [
+              0.3208213150501251,
+              0.6791787147521973
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "2b92ba856919b29cefee5ef79a643c20bdaa41a9ae51a25255ca10cc20c7eb79",
+            "probabilities": [
+              0.4073334336280823,
+              0.5926666259765625
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "d527d515935a48895bcceec5559016995851ef42dbf5ad0ca0c45a20bb9598d5",
+            "probabilities": [
+              0.07585817575454712,
+              0.9241418242454529
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.2087441694457084,
+          "gradient_norm": 1.646060824394226
+        }
+      },
+      {
+        "step": 115,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "69a8fe04a43cfc9417efae431adce03e79d6f9fe30a6f3b841beee7201c5277c",
+        "evidence": [
+          {
+            "identity": "9f250a978a854c27aa5d509babe241f47fad3534089ed84169a1bd7c78c08230",
+            "probabilities": [
+              0.3775406777858734,
+              0.622459352016449
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "fc8cbb95973318ae29027efed135fe4102e8097214c0c73085a95bad91bc5d06",
+            "probabilities": [
+              0.022977370768785477,
+              0.977022647857666
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "d12d5507b55f2380252ffd74d8395213a01a8ab4c7afbc2491c90c4cab19fab5",
+            "probabilities": [
+              0.9840936064720154,
+              0.01590639166533947
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "3082b58eccf134134f3fc2c97941bd00e284b0b2438d918953537a6373d2a4c1",
+            "probabilities": [
+              0.13296423852443695,
+              0.8670357465744019
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.09272037612390704,
+          "gradient_norm": 1.3431727886199951
+        }
+      },
+      {
+        "step": 116,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "25ddb6c88aefd76db6680993074c9131cf4f9d12398f23006c5af7a33c16b7b7",
+        "evidence": [
+          {
+            "identity": "da0058e746175ecdb442da657455187c39b7083a15f8fb644c9323ecd35046ac",
+            "probabilities": [
+              0.0534033328294754,
+              0.9465966820716858
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false,
+            "verifier_calls": 4,
+            "fallback": "plurality"
+          },
+          {
+            "identity": "d23b4812d3ace13d5955be163af3fb372416aaa2939ce42119ab061f57041ab3",
+            "probabilities": [
+              0.14804719388484955,
+              0.851952850818634
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "261c6e890fe13c403151e382ddc9f04c7a18b98cee9ccdc75f466f7f4a0ecc68",
+            "probabilities": [
+              0.4687906503677368,
+              0.531209409236908
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "cf95b07b7c9d4a20eafb2ec2b6f1e96972197c4a2a07c342294bb60fc6a4a179",
+            "probabilities": [
+              0.2689414322376251,
+              0.7310585379600525
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.3773603546433151,
+          "gradient_norm": 3.0305416584014893
+        }
+      },
+      {
+        "step": 117,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "cb2ff930e476d3c96a45f3a3dc087ffc7e5894d5ae3e2794dfc65d0996e1de84",
+        "evidence": [
+          {
+            "identity": "0ef739619ff34d6a0c9ff026d0ca33d0b3852fce0213d731c0e0629726655624",
+            "probabilities": [
+              0.43782350420951843,
+              0.562176525592804
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "a3e51c4710ce5e499ab7413a285954fe6291091e82feb6b7e694670cfad46a76",
+            "probabilities": [
+              0.977022647857666,
+              0.022977370768785477
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "accepted": false,
+            "verifier_calls": 4,
+            "fallback": "plurality"
+          },
+          {
+            "identity": "108a64b752b6768d8974bf5ca35b91d73862e5c3d84ca324247e048c69fec291",
+            "probabilities": [
+              0.7772998809814453,
+              0.22270014882087708
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "cbd3376b0c61aa5e54c29e3fa24fe2f37f84b8d23980b35eb32d50ffe808c71b",
+            "probabilities": [
+              0.037326883524656296,
+              0.9626730680465698
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.21952112362487242,
+          "gradient_norm": 2.2259953022003174
+        }
+      },
+      {
+        "step": 118,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "b832e07617ad891b5d0c97d4033dc46eae41c983cda4f4d0fe560ff5b0122df9",
+        "evidence": [
+          {
+            "identity": "3f40eabbc3765281df49150767129a2b4bc94c201e768eb3098ee5c9688b08b2",
+            "probabilities": [
+              0.5926666259765625,
+              0.4073334336280823
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "23bd4c3b06b03c09a6a5945a7d7488c7e6e9210fed67cc0a202c085872d1a0ea",
+            "probabilities": [
+              0.29421496391296387,
+              0.7057850360870361
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "90356fa899f57ea18d986333ec05cd146f2d637cb5b4cc8d886322d9e339f665",
+            "probabilities": [
+              0.24508501589298248,
+              0.7549149990081787
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "01bdeeacaa82c8061048d8b05b3d6b7a4601d35074007b63aaa20b5203ec9177",
+            "probabilities": [
+              0.08509904146194458,
+              0.9149009585380554
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.5315010364865884,
+          "gradient_norm": 2.0335845947265625
+        }
+      },
+      {
+        "step": 119,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "943edb9be358a053960254bf8bec0d3a22dc8cffa6ebcdb33fc986e77bb503e1",
+        "evidence": [
+          {
+            "identity": "cbb256f87caa8abf37b82c8fd6d05dfe4a4893ee35518881444f82849d86f9b5",
+            "probabilities": [
+              0.562176525592804,
+              0.43782350420951843
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "25a0017b53f66decf12c37ef3923d16157861b652ee695ea6c46fa99ded5fc26",
+            "probabilities": [
+              0.562176525592804,
+              0.43782350420951843
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "1a5bd93774d919de483d62fb348420eed3cd9d5bc8426c832b68765c209fe6fa",
+            "probabilities": [
+              0.3486451506614685,
+              0.6513549089431763
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "89e42fdbfe8647fd49b399729dad9964a6524da2b046fd549ebed181d0ff97c4",
+            "probabilities": [
+              0.01590639166533947,
+              0.9840936064720154
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.7764907567325281,
+          "gradient_norm": 3.9603404998779297
+        }
+      },
+      {
+        "step": 120,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "8624b473990d1222dee8017fe5dca6d44d71915f0691135df4e14baa4971e374",
+        "evidence": [
+          {
+            "identity": "8daeb385473bb1c57c6219e05b2b0829ec0e628f8b0e4cd0d5857e46d2ef3a16",
+            "probabilities": [
+              0.562176525592804,
+              0.43782350420951843
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "025a6edda2a0fcdc19747e8ddde669531093a44bd1f96fcf58cf392b57ce2789",
+            "probabilities": [
+              0.4073334336280823,
+              0.5926666259765625
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "24b52c6d978e6cd2927ef0a62a811d379eced237fc8f1438a81ea73f76a159d5",
+            "probabilities": [
+              0.7057850360870361,
+              0.29421496391296387
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "bfa6f47c0ff4432276aed594bc7e4dd716fa8f864899064a23d379f981def76a",
+            "probabilities": [
+              0.2689414322376251,
+              0.7310585379600525
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.7339657599804923,
+          "gradient_norm": 4.948360919952393
+        }
+      },
+      {
+        "step": 121,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "a36de043dc10e182e7e498cceb8e9f7a9479b09f3ce7980886c5ed70d15476fb",
+        "evidence": [
+          {
+            "identity": "2256a1e7df7926994814ea18b9e1dec6c2e412e69f6f141efc0eed6f12530919",
+            "probabilities": [
+              0.8807970285415649,
+              0.11920291930437088
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "daef875b62187721827e3a4ca99bd74831f5bc1202cde3aa2e29c74c7d1fce86",
+            "probabilities": [
+              0.622459352016449,
+              0.3775406777858734
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "b500da763e7edf253f4fdea1f8ef1867d2ca562a0311bedbcfc934a994df978c",
+            "probabilities": [
+              0.531209409236908,
+              0.4687906503677368
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "b5f2de2f615420e44efe506dc03fa539c5153e3ddcdf2edbcdb74131b6be22fe",
+            "probabilities": [
+              0.042087726294994354,
+              0.957912266254425
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.6307764382509049,
+          "gradient_norm": 5.2429399490356445
+        }
+      },
+      {
+        "step": 122,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "25ce23ef0dfa59dddec48180f3f8df2b0caefb1a2a692e034eea6e9a8954958a",
+        "evidence": [
+          {
+            "identity": "8e409514fc844012a926dc9ddbee8a8aabd15e715255de3107a9b43d11cae1a2",
+            "probabilities": [
+              0.7057850360870361,
+              0.29421496391296387
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "129280171b8c79f42e315213bad584d924061d2b4002c0cc767078de25c23652",
+            "probabilities": [
+              0.4687906503677368,
+              0.531209409236908
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "082f4b07736324df2c1196dbf0d0aaf45968019093172b0b2034cb517545bba9",
+            "probabilities": [
+              0.9914224743843079,
+              0.008577484637498856
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "026493d449f819edaa117d8ee223b25573e59cb89624352700db18386a9fe7d9",
+            "probabilities": [
+              0.3486451506614685,
+              0.6513549089431763
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.28570950753055513,
+          "gradient_norm": 2.598996162414551
+        }
+      },
+      {
+        "step": 123,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "fa79800d60b4131c689d7792dc5157052d37978abf928a04f763b6eef5e71d80",
+        "evidence": [
+          {
+            "identity": "570a5c74abbb76c6ebcdb7d4c4f3fe8e48da6d25cdb99c3a6232627cc7b78a87",
+            "probabilities": [
+              0.7772998809814453,
+              0.22270014882087708
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "f24bfa37b5017411176536e12d6ef3f430862af661b10b9ecdfdec1725d74772",
+            "probabilities": [
+              0.06754669547080994,
+              0.9324532747268677
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "68144b8ba8bb040f28c862c02788b87a9dabf6aa50112e189c37bc223ca9d8b8",
+            "probabilities": [
+              0.43782350420951843,
+              0.562176525592804
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              1,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "5d9ca9aa34fcc5e22bb56f289d000bfd85ab3faa37b57fbc8657524afcc1b96c",
+            "probabilities": [
+              0.07585817575454712,
+              0.9241418242454529
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.028130295570008457,
+          "gradient_norm": 0.5079166293144226
+        }
+      },
+      {
+        "step": 124,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "56c0fd36a2c8ef0d04072a8cdfeed2d24f8cc755f8a9bbc8594ca670fb724c80",
+        "evidence": [
+          {
+            "identity": "8e01ae4702d372549506052c1ace342b0a1fc0ed11543a029f4ce80a142c6f0e",
+            "probabilities": [
+              0.851952850818634,
+              0.14804719388484955
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "64fdbaa3278407f5847b96df007f5e01b4467a412cce762a8157198024b86e30",
+            "probabilities": [
+              0.3486451506614685,
+              0.6513549089431763
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "0cb7c1908f9caa1a749c3b6e97eb8971117fc0c9d2d1340cce68232726e5d933",
+            "probabilities": [
+              0.3486451506614685,
+              0.6513549089431763
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "aeca5e68b3a6bcc9a67a542949b9a1062534d905bebc18d98d9195b995a24164",
+            "probabilities": [
+              0.2689414322376251,
+              0.7310585379600525
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.4440638765518088,
+          "gradient_norm": 3.750664472579956
+        }
+      },
+      {
+        "step": 125,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "7a3a86263de7bad68f9a05c272ac2d940b1b3f09c16b656db0f675cbb22a5226",
+        "evidence": [
+          {
+            "identity": "c2652268e9ddd6990916a550adf727c34fc95222411768a5ef263b2b914a2be9",
+            "probabilities": [
+              0.06008664518594742,
+              0.9399133324623108
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              1,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "f3a7c2f466f69a9e1d1dff83469431850f8be1e8f555d7ae022edc6e9caa9dd8",
+            "probabilities": [
+              0.3775406777858734,
+              0.622459352016449
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "51195f42068113f2863cf8d350f14bb61619264934d9655049785c9e5bbebe19",
+            "probabilities": [
+              0.7549149990081787,
+              0.24508501589298248
+            ],
+            "selected": 0,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              0,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "954c88df58cca61de7e5f4b68dff49a86e8446751dade3a860e0c8756175269d",
+            "probabilities": [
+              0.22270014882087708,
+              0.7772998809814453
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 1.1355382379842922,
+          "gradient_norm": 7.03070592880249
+        }
+      },
+      {
+        "step": 126,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "930bfadacda0f3dadb8a1d24fcf2b54151113954f986c22714152fca06150cd0",
+        "evidence": [
+          {
+            "identity": "32dff081939f971adad53bb5c3534fe5463fb3d330859b62e4e15853f98bd86d",
+            "probabilities": [
+              0.9902915358543396,
+              0.009708477184176445
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "dad1d1c338c47dfb904fcce169f776e07ae2e06cd323dbd8411758bca1f7ec14",
+            "probabilities": [
+              0.22270014882087708,
+              0.7772998809814453
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "e903c2beeafe7fdadb68796248e7eec02cc5b8c46901fb612daf47eb8fb20eb3",
+            "probabilities": [
+              0.531209409236908,
+              0.4687906503677368
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              1,
+              1,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "df5e6bc6f3409df0fbe7cc9d2b1bf02bcaf44b0fd3da453ae4de182f1b742516",
+            "probabilities": [
+              0.08509904146194458,
+              0.9149009585380554
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.05316739599220455,
+          "gradient_norm": 0.5786890387535095
+        }
+      },
+      {
+        "step": 127,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "398d9427455428052696be435150f0418b9454fb98fdf38f509ebad216038a05",
+        "evidence": [
+          {
+            "identity": "190681142c46b989194c48c0bc36c3a7e797f984a7ec38f8aa127c09f56f4259",
+            "probabilities": [
+              0.531209409236908,
+              0.4687906503677368
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "eac314fe4fde83442bfc7658d5f26fc52dc564b36c982364a1e8875ba421834c",
+            "probabilities": [
+              0.08509904146194458,
+              0.9149009585380554
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "8f0feeb0aad2d1a16963920d57c035ebccd79a7c1402c25f6a656e97334c5053",
+            "probabilities": [
+              0.9902915358543396,
+              0.009708477184176445
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "b0a5c5ed3dc2d84c5ea06b92e9319edd5a0a6de246c75cb6b9a09b2f7c577b1f",
+            "probabilities": [
+              0.4073334336280823,
+              0.5926666259765625
+            ],
+            "selected": 1,
+            "candidates": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "feedback": [
+              0,
+              0,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.06344967431505211,
+          "gradient_norm": 0.6404034495353699
+        }
+      },
+      {
+        "step": 128,
+        "proposer_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+        "learner_state_before": "5197414e0b5ae5e201a9ea47c7fc120526daf0dd5e439e620e40b7b8b85f0608",
+        "evidence": [
+          {
+            "identity": "60497d38e20c04e9071b43ee83deab30d62b9752083a22b80cedb3bca9426349",
+            "probabilities": [
+              0.9324532747268677,
+              0.06754669547080994
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "2a40eb46f66521eb6f463302acfe85def0430f74fd688fd93e9ffc42febdcf9c",
+            "probabilities": [
+              0.022977370768785477,
+              0.977022647857666
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "06a482d4fe645403553c77a38eaa25080efff378b2a4b6cd6755ff4ce61155d5",
+            "probabilities": [
+              0.9324532747268677,
+              0.06754669547080994
+            ],
+            "selected": 0,
+            "candidates": [
+              0,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              1,
+              1,
+              1
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          },
+          {
+            "identity": "8e86ae04cbb8b7ee7974dd8d7f1da0a56bfe299fe0c5951cf340c29ceaa4be48",
+            "probabilities": [
+              0.4073334336280823,
+              0.5926666259765625
+            ],
+            "selected": 1,
+            "candidates": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "feedback": [
+              1,
+              0,
+              0,
+              0
+            ],
+            "accepted": true,
+            "verifier_calls": 4,
+            "fallback": null
+          }
+        ],
+        "update": {
+          "loss": 0.053406919294502586,
+          "gradient_norm": 0.5865424871444702
+        }
+      }
+    ],
+    "verifier_calls": 512
+  },
+  "payload_sha256": "e8170215315ed9ee307b12d6c1a1f19cfe98bb8480a152a9e04cad7cfa7f2ad6"
+}

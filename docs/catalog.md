@@ -1,6 +1,6 @@
 # Research catalog
 
-The 100 references are organized by primary research role. Each entry links
+The 108 references are organized by primary research role. Each entry links
 its primary source and available official implementation. Variant-level
 learning goals appear in [the coding records](../review/task_goals.csv).
 [The source ledger](../review/sources.csv) records inspected versions and coverage.
@@ -29,6 +29,10 @@ learning goals appear in [the coding records](../review/task_goals.csv).
 | **deltanet** · Parallelizing Linear Transformers with the Delta Rule over Sequence Length | 2024 | Delta-rule memory and sequence-parallel computation. | [Primary source](https://arxiv.org/abs/2406.06484) |
 | **tttnn** · Test-Time Training on Nearest Neighbors for Large Language Models | 2024 | Adaptation using text selected by nearest-neighbor retrieval. | [Primary source](https://arxiv.org/abs/2305.18466) |
 | **fewshotttt** · The Surprising Effectiveness of Test-Time Training for Few-Shot Learning | 2024 | Contextual support-sequence fitting; preserve support construction and answer access. | [Primary source](https://proceedings.mlr.press/v267/akyurek25a.html) · [Official code](https://github.com/adamzweiger/Fewshot-TTT) |
+| **doctolora** · Doc-to-LoRA: Learning to Instantly Internalize Contexts | 2026 | Document-conditioned adapter generation through meta-learned context distillation. | [Primary source](https://proceedings.mlr.press/v306/charakorn26a.html) · [Official code](https://github.com/SakanaAI/doc-to-lora) |
+| **texttolora** · Text-to-LoRA: Instant Transformer Adaption | 2025 | Task-description-conditioned LoRA generation with reconstruction and supervised training variants. | [Primary source](https://proceedings.mlr.press/v267/charakorn25a.html) · [Official code](https://github.com/SakanaAI/text-to-lora) |
+| **fgttl** · Future-Gain Guided Test-Time Learning for Large Language Models | 2026 | Generated-token entropy adaptation with future-gain selection and uncertainty-dependent update strength. | [Primary source](https://proceedings.mlr.press/v306/bian26b.html) · [Official code](https://github.com/BianLangyu/FG-TTL) |
+
 
 ## Vision–language models
 
@@ -46,6 +50,11 @@ learning goals appear in [the coding records](../review/task_goals.csv).
 | **tda** · Efficient Test-Time Adaptation of Vision-Language Models | 2024 | Confidence-filtered positive and negative feature caches for contrastive predictions. | [Primary source](https://arxiv.org/abs/2403.18293) · [Official code](https://github.com/kdiAAA/TDA) |
 | **zero** · Frustratingly Easy Test-Time Adaptation of Vision-Language Models | 2024 | Frozen view selection and voting as references for test-time prompt adaptation. | [Primary source](https://papers.nips.cc/paper_files/paper/2024/hash/e92cb6f981a2cacb2a710ecaa0d7b141-Abstract-Conference.html) |
 | **tpt** · Test-Time Prompt Tuning for Zero-Shot Generalization in Vision-Language Models | 2022 | Separate unlabeled-view classification from support-defined Bongard-HOI concept induction. | [Primary source](https://arxiv.org/abs/2209.07511) · [Official code](https://github.com/azshue/TPT) |
+| **difftpt** · Diverse Data Augmentation with Diffusions for Effective Test-time Prompt Tuning | 2023 | Diffusion-generated adaptation views with similarity filtering and entropy-based prompt fitting. | [Primary source](https://openaccess.thecvf.com/content/ICCV2023/html/Feng_Diverse_Data_Augmentation_with_Diffusions_for_Effective_Test-time_Prompt_Tuning_ICCV_2023_paper.html) · [Official code](https://github.com/chunmeifeng/DiffTPT) |
+| **promptalign** · Align Your Prompts: Test-Time Prompting with Distribution Alignment for Zero-Shot Generalization | 2023 | Multimodal prompt updates constrained by layerwise proxy-source token statistics. | [Primary source](https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe8debfd5a36ada52e038c8b2078b2ce-Abstract-Conference.html) · [Official code](https://jameelhassan.github.io/promptalign/) |
+| **dmn** · Dual Memory Networks: A Versatile Adaptation Approach for Vision-Language Models | 2024 | Static labeled support and dynamic test history with distinct adaptation variants. | [Primary source](https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Dual_Memory_Networks_A_Versatile_Adaptation_Approach_for_Vision-Language_Models_CVPR_2024_paper.html) |
+| **dpe** · Dual Prototype Evolving for Test-Time Generalization of Vision-Language Models | 2024 | Persistent visual/text prototypes with sample-specific entropy and alignment residuals. | [Primary source](https://arxiv.org/abs/2410.12790v1) · [Official code](https://github.com/zhangce01/DPE-CLIP) |
+
 
 ## Vision–language–action and robot foundation models
 
@@ -99,6 +108,8 @@ learning goals appear in [the coding records](../review/task_goals.csv).
 | **sun2020** · Test-Time Training with Self-Supervision for Generalization under Distribution Shifts | 2020 | Joint source auxiliary preparation and deployment self-supervision. | [Primary source](https://proceedings.mlr.press/v119/sun20b.html) |
 | **salimans2017es** · Evolution strategies as a scalable alternative to reinforcement learning | 2017 | Evolution-strategy reference for the bounded residual action study. | [Primary source](https://arxiv.org/abs/1703.03864) |
 | **maml** · Model-Agnostic Meta-Learning for Fast Adaptation of Deep Networks | 2017 | Outer training prepares an initialization for subsequent learning. | [Primary source](https://proceedings.mlr.press/v70/finn17a.html) |
+| **dynamic_eval** · Dynamic Evaluation of Neural Sequence Models | 2018 | Prediction-before-update adaptation to local sequence structure. | [Primary source](https://proceedings.mlr.press/v80/krause18a.html) |
+
 
 ## Benchmarks
 

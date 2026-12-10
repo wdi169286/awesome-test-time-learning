@@ -162,23 +162,59 @@ def check_git_history():
 
 def check_e5a_inventory():
     from replay_e5a import analyze
-    summary, curves = analyze()
-    expected = json.loads((ROOT / 'results/e5a/lineage_summary.json').read_text(encoding='utf-8'))
-    require(summary == expected['lineages'], 'E5A endpoint summary mismatch')
-    with (ROOT / 'results/e5a/lineage_summary.csv').open(encoding='utf-8', newline='') as stream:
+    result = analyze()
+    expected = json.loads((ROOT / 'results/e5a/summary.json').read_text(encoding='utf-8'))
+    require(result == expected, 'E5A observation replay differs')
+    with (ROOT / 'results/e5a/estimates.csv').open(encoding='utf-8', newline='') as stream:
         saved = list(csv.DictReader(stream))
-    require(len(saved) == len(summary), 'E5A endpoint row count differs')
-    for actual, row in zip(summary, saved, strict=True):
-        require(all(str(value) == row[key] for key, value in actual.items()), 'E5A CSV endpoint differs')
-    with (ROOT / 'results/e5a/learning_curves.csv').open(encoding='utf-8', newline='') as stream:
-        saved = list(csv.DictReader(stream))
-    require(len(saved) == len(curves), 'E5A curve count differs')
-    for actual, row in zip(curves, saved, strict=True):
-        require(all(str(value) == row[key] for key, value in actual.items()), 'E5A learning curve differs')
+    require(len(saved) == len(result['estimates']), 'E5A estimate count differs')
+    for actual, row in zip(result['estimates'], saved, strict=True):
+        require(actual['key'] == json.loads(row['key']) and actual['contrast'] == row['contrast']
+                and actual['metric'] == row['metric'], 'E5A CSV comparison differs')
+        require(abs(actual['mean'] - float(row['mean'])) < 1e-12
+                and abs(actual['sd'] - float(row['sd'])) < 1e-12, 'E5A CSV estimate differs')
+    lookup = {(r['contrast'], tuple(r['key']), r['metric']): r for r in result['estimates']}
+    cells = json.loads((ROOT / 'results/e5a/table_cells.json').read_text(encoding='utf-8'))
+    require(len(cells) == 112, 'E5A displayed cell count differs')
+    for cell in cells:
+        estimate = lookup[cell['contrast'], tuple(cell['key']), cell['metric']]
+        scale, digits = (100, 2) if cell['metric'] == 'correct' else (1, 3)
+        mean = (f"{scale * estimate['mean']:+.{digits}f}" if cell['contrast'] != 'absolute'
+                else f"{scale * estimate['mean']:.{digits}f}")
+        require(mean == cell['mean'] and f"{scale * estimate['sd']:.{digits}f}" == cell['sd'],
+                'E5A displayed mean/SD differs')
     release = json.loads((ROOT / 'release.json').read_text(encoding='utf-8'))
-    require(release['completed_e5a_lineages'] == 2 and release['e5a_producer_seeds'] == 1,
+    lineages = json.loads((ROOT / 'provenance/e5a_completed_lineages.json').read_text(encoding='utf-8'))
+    require(len(lineages) == 24 and {r['job'] for r in lineages} == {r['name'] for r in result['jobs']},
+            'E5A lineage ledger differs from completed observations')
+    require(release['completed_e5a_lineages'] == 24 and release['e5a_producer_seeds'] == 3
+            and release['e5a_transfer_fits'] == result['transfer_fits'] == 1152,
             'E5A released cohort scope differs')
-    return 2, 482, len(curves)
+    return 24, 1368, len(result['estimates'])
+
+
+def check_reliability_inventory():
+    from diagnose_reliability import analyze
+    result = analyze()
+    expected = json.loads((ROOT / 'results/reliability/nll_diagnostic.json').read_text(encoding='utf-8'))
+    require(result == expected, 'Reliability scoring or NLL decomposition differs')
+    jobs = sorted((ROOT / 'results/raw/registered/runs').glob('A_*'))
+    require(len(jobs) == 6, 'Reliability job count differs')
+    for job in jobs:
+        status = json.loads((job / 'status.json').read_text(encoding='utf-8'))
+        require(status['state'] == 'complete' and len(list((job / 'units').glob('*.json'))) == 40,
+                'Reliability cohort incomplete')
+    with (ROOT / 'review/source_result_selection.csv').open(encoding='utf-8', newline='') as stream:
+        selected = list(csv.DictReader(stream))
+    with (ROOT / 'results/source_reported.csv').open(encoding='utf-8-sig', newline='') as stream:
+        extracted = list(csv.DictReader(stream))
+    require(len(selected) == 30 and len({r['direct_source'] for r in selected}) == 13,
+            'Direct source/result selection counts differ')
+    for row in selected:
+        source = extracted[int(row['extraction_record']) - 1]
+        require(source['citation'] == row['direct_source'] and source['reference'] == row['reference']
+                and source['value'] == row['adapted'], 'Displayed/source result mapping differs')
+    return len(jobs), 240, result['query_records_checked']
 
 
 def validate(check_manifest=True):
@@ -199,12 +235,15 @@ def validate(check_manifest=True):
     references = check_catalog()
     jobs, units, source_rows = check_experiment_inventory()
     e5a_lineages, e5a_units, e5a_curves = check_e5a_inventory()
+    reliability_jobs, reliability_units, reliability_records = check_reliability_inventory()
     local_links = check_markdown_links(files)
     history_paths = check_git_history()
     return {
         'status': 'passed', 'files': len(files), 'references': references,
         'completed_jobs': jobs, 'context_units': units, 'source_score_records': source_rows,
         'e5a_lineages': e5a_lineages, 'e5a_units': e5a_units, 'e5a_curve_cells': e5a_curves,
+        'reliability_jobs': reliability_jobs, 'reliability_units': reliability_units,
+        'reliability_query_records_checked': reliability_records,
         'python_files': syntax_files, 'local_links_checked': local_links,
         'scanned_uncompressed_bytes': scanned, 'git_history_paths_checked': history_paths,
         'unpublished_manuscript_included': False,

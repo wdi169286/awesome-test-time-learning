@@ -1,0 +1,85 @@
+{
+  "status": "passed",
+  "query_records_checked": 50688,
+  "scoring": "negative log of gold-query probability, normalized over identical declared answer tokens",
+  "paired_permuted_language_predictions": 768,
+  "nll_change": {
+    "mean": -1.3964549338963448,
+    "sd": 0.18972777495838422
+  },
+  "accuracy_change_pp": {
+    "mean": -12.369791666666666,
+    "sd": 0.4510548978043951
+  },
+  "transition_decomposition": {
+    "all": {
+      "count": 768,
+      "fraction": 1.0,
+      "nll_before": 2.1474924627168708,
+      "nll_after": 0.7510375288205259,
+      "mean_nll_change": -1.3964549338963448,
+      "contribution_to_overall_nll_change": -1.3964549338963448
+    },
+    "wrong_to_wrong": {
+      "count": 95,
+      "fraction": 0.12369791666666667,
+      "nll_before": 14.668180692592657,
+      "nll_after": 2.3674302158029406,
+      "mean_nll_change": -12.300750476789716,
+      "contribution_to_overall_nll_change": -1.5215772074153946
+    },
+    "wrong_to_correct": {
+      "count": 26,
+      "fraction": 0.033854166666666664,
+      "nll_before": 9.565101157626671,
+      "nll_after": 0.49551552085594647,
+      "mean_nll_change": -9.069585636770723,
+      "contribution_to_overall_nll_change": -0.3070432637448422
+    },
+    "correct_to_wrong": {
+      "count": 121,
+      "fraction": 0.15755208333333334,
+      "nll_before": 0.02669856739449494,
+      "nll_after": 1.4493978642348226,
+      "mean_nll_change": 1.4226992968403278,
+      "contribution_to_overall_nll_change": 0.22414923817406207
+    },
+    "correct_to_correct": {
+      "count": 526,
+      "fraction": 0.6848958333333334,
+      "nll_before": 0.007364807637313991,
+      "nll_after": 0.31108442303843425,
+      "mean_nll_change": 0.30371961540112025,
+      "contribution_to_overall_nll_change": 0.20801629908982977
+    }
+  },
+  "seed_statistics": [
+    {
+      "seed": 8201,
+      "before": 0.84375,
+      "after": 0.72265625,
+      "nll_before": 2.13691684395244,
+      "nll_after": 0.7422790085684979,
+      "delta_nll": -1.3946378353839424,
+      "delta_accuracy": -12.109375
+    },
+    {
+      "seed": 8202,
+      "before": 0.84375,
+      "after": 0.72265625,
+      "nll_before": 2.360919588284827,
+      "nll_after": 0.773834856439873,
+      "delta_nll": -1.5870847318449541,
+      "delta_accuracy": -12.109375
+    },
+    {
+      "seed": 8203,
+      "before": 0.83984375,
+      "after": 0.7109375,
+      "nll_before": 1.9446409559133453,
+      "nll_after": 0.7369987214532069,
+      "delta_nll": -1.2076422344601385,
+      "delta_accuracy": -12.890625
+    }
+  ]
+}

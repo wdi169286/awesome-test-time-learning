@@ -1,14 +1,14 @@
 # Recursive learning
 
 Recursive learning retains a change that affects later learning evidence or
-the producer of later updates. The tested object determines the comparison.
+the mechanism shaping later updates. The tested object determines the comparison.
 
 | Claim | Tested object | Identifying comparison |
 | --- | --- | --- |
 | Task improvement | Updated solver | Frozen/reference computation with matched evidence and budget |
 | Endogenous-evidence benefit | Evidence for the next update | Current and initial evidence sources under the same learning procedure |
 | Solver transfer | Learned task state | Fresh queries, relations or deployment units under declared state access |
-| Producer transfer | Updater, editor, evaluator or evidence producer | Initial and evolved producers applied to a common reset learner or shared targets |
+| Learning-mechanism transfer | Supervision generator, editor, evaluator or controller | Initial and evolved components applied to a common reset learner or shared targets |
 | Sustained recursion | Later-learning benefit over generations | Repeated producer tests with matched compute and history access |
 
 ## Reading paths
@@ -25,14 +25,19 @@ the producer of later updates. The tested object determines the comparison.
 [editor comparisons](../review/recursive_editor_controls.csv) retain the
 artifact, phase, feedback source, inspected passages and measured comparison.
 
-## E5A producer transfer
+## E5A evidence-generator transfer
 
-E5A applies initial and evolved producers to a common reset student. Source-only
-gates establish frozen competence, oracle-support learnability and visual
-grounding before transfer. The student receives the producer's support labels
-under a fixed update procedure. Frozen context reuse receives the same label bank.
+E5A exchanges the support labels supplied by initial and evolved generators
+under a fixed learner update. Qwen3-4B uses AG News and four-class TREC;
+Qwen2.5-VL-3B uses a custom VSR relation-family partition. Seeds 8201–8203 cross
+current/initial proposal sources and verified/corrupted feedback.
 
-[Released visual lineages](../results/README.md#e5a-producer-transfer) contain
-seed 7201 under verified and corrupted feedback. Each lineage includes same-
-and new-family transfer, cleared/shared source history, five producer
-checkpoints and five student checkpoints.
+[Released results](../results/README.md#e5a-evidence-generator-transfer) contain
+24 complete lineages and 1,152 reset-learner fits. Generator exchange measures
+the utility of evolved supervision. The current-minus-initial reference
+contrast tests the contribution of changing proposals during evolution.
+Cleared/shared-history comparisons evaluate source-evidence reuse. All three
+comparisons use paired seed, episode and query identities.
+
+The [additional seed-7201 VSR cohort](../results/e5a/cohort7201/) has its own
+[protocol](../experiments/protocols/e5a_vision_selected.json) and endpoint records.

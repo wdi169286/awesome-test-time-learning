@@ -1,0 +1,556 @@
+{
+  "job_binding": "295ddf16370ccc7abb06ea59b796bd4dc2f6d146e810ffe840b58dc989f5ee6a",
+  "key": {
+    "stage": "frozen",
+    "episode": 5
+  },
+  "payload": {
+    "records": [
+      {
+        "identity": "0101e1e6ec047bc8eb8ffb8ef51f3a08462146997d2009fc3cd6c9edc97eb4d3",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          7.835042293777295e-13,
+          1.7482341258239636e-13,
+          1.006039218945376e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "0204b852b2ac48ea17554900aca20cc499c4967240a5594bff71bc319f37be2e",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.5946095966178362e-11,
+          3.511422055901825e-12,
+          1.0,
+          3.511422055901825e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "0455637059d3805a3b1a6692f74cfcb1f5db2d61c54eff445ca4b77e8427c104",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.62611098224923e-14,
+          5.279209923760627e-15,
+          1.842625309061638e-14
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "0700df43da6cb4d7897843830b843ebfd07e5c8854e0d5b8b6daddbea37bd890",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.1297852804275097e-12,
+          1.0,
+          2.734698101650168e-12,
+          4.508755348242577e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "0d8f4d3311bbf414eb4fb0a0a8109e9d05759446e258bd7d679eb18e425080ac",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.334793164161545e-15,
+          1.0,
+          4.420228560345768e-14,
+          8.703945394560476e-15
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "1047ab072738debc6ad316afc6fea90ec9a6b706df5cd9a379dcc1ca728f7123",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.6810039512872516e-14,
+          1.1176086437054457e-14,
+          4.1937956471276017e-13,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "151880e4a79eaf7c67851cd2e39791b247cb32672e557adce83b99ffcafa1cac",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.365977659830095e-14,
+          2.0879678940140776e-14,
+          6.914400150527522e-13,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "165b2e54eeed62921f2d8516d242a849a7962ae9800e1d0c3cb118d667df66de",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.5428111533547645e-13,
+          2.882350662401084e-13,
+          1.0,
+          2.4133626954497833e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "19181ace44671b22f892f47c4bf77f4c8bd76474f2f99698348db1d660fcfda2",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.4424770840998584e-14,
+          9.357622912219837e-14,
+          1.0,
+          5.7893564074651405e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "23027569016fecc2397f16f8b6ab8500135f9ed65e406d78c0f0cbcb9485a1b0",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.573710259328287e-11,
+          7.835042293777295e-13,
+          9.545034901359273e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "230598ebb4ab138596830c272fafe25f77b1cc4c4383a8a85eb88390def8ce10",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.9008374438584403e-14,
+          1.2015425275829078e-13,
+          1.0,
+          2.646573848963385e-09
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "2b2e7a0605880af00f11ea735a676d92496b6b717290c4b90468c839179c112b",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 2,
+        "correct": 0,
+        "nll": 4.758614574256432,
+        "probabilities": [
+          5.445674119974875e-11,
+          2.1538057448644565e-10,
+          0.9914224743843079,
+          0.008577484637498856
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "30fc241135dc13185823cde6b2b50293c7a5bf53b793e56ffc47b85695aefcc4",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.2020024398469365e-15,
+          1.0,
+          3.0379751448858516e-14,
+          2.365977659830095e-14
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "3904d5a4679ca318116009cf029db6a2d5d8df6c1f7dbe3063d415b49d0a8fd8",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.842625309061638e-14,
+          1.62611098224923e-14,
+          9.545034901359273e-12,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "3d6d1b30ea23f6d6c7304ced114bb96cf9295686c3d2a8fad3a6fcffe63882af",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.7010116651046976e-13,
+          1.0,
+          1.4637784257268138e-12,
+          3.098819161342914e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "3e6345aabaf14e1767504cc66c44ce5da523c34bc275211e7283b6146ba00406",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.2015425275829078e-13,
+          3.7010116651046976e-13,
+          1.0,
+          6.914400150527522e-13
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "4b415d8a3c93a569bb89e080e911fd56b1449a356ce3047089a8dca1fdd1a901",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.200702134766289e-15,
+          3.6283439801114165e-15,
+          3.9008374438584403e-14,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "4be861a4cd45fb7af1d93e83c4c35c6cd3975b85b0290eacb372fe63d5f9e421",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.384939998250016e-13,
+          1.7482341258239636e-13,
+          1.0,
+          1.879528650772233e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "4e0a62137b98db2fa352b48f6057e797cf9f2babe742344f569437f0fd2b76a8",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.1176086437054457e-14,
+          8.703945394560476e-15,
+          5.008774495965547e-14,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "56741bea23393c81ef8d52fc6e6aca54d0ce81b68131b4236920d530316b6bed",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          9.23744991609965e-09,
+          5.384939998250016e-13,
+          1.0,
+          1.879528650772233e-12
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "5d07309d36aad3cee6682c15a089499a56d8a8560fae73011eb1a6a1aa9fb8ed",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.008774495965547e-14,
+          1.0,
+          2.2447771723041465e-13,
+          1.7482341258239636e-13
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "6beefbfee4f017df5488be81d9a23aa03e4d085509ca4590e66c69bcf22e252d",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          6.7786390819349774e-15,
+          1.0,
+          5.6756852093598625e-14,
+          5.008774495965547e-14
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "6f37726c8583bb62538e08b302a737f8fc185d304c1d6c0dd995fd94af055668",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.6283439801114165e-15,
+          1.0,
+          2.365977659830095e-14,
+          2.6810039512872516e-14
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "71727fb96381a6ac27d3e0d7ee1ec6cf50c7b773a565dc5a5fe2f29aaa500a02",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.62611098224923e-14,
+          4.111452609709696e-15,
+          1.266416662428502e-14
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "8990d8ffed4ed8a9616e4437d864e41e41fadd3b8d610cc47151a4b828fc1915",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          8.258073180356443e-14,
+          1.3615260449021532e-13,
+          1.0,
+          6.101936989542922e-13
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "9ae964849f9617f20835f43868db9e5538e578ccc7b316a34cd006f38dbf008e",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 33.12499999582589,
+        "probabilities": [
+          4.111452609709696e-15,
+          1.0,
+          9.86286180222444e-15,
+          1.266416662428502e-14
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "9b5ec3f4dd09d492a90421b278180168d13e5b8c690d13dc01000e9968f607d9",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.279209923760627e-15,
+          1.0,
+          3.9008374438584403e-14,
+          3.0379751448858516e-14
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "9c484ddb0f446caebc9652aeeb00ab103e101f23af7acb3a6516de503e190dea",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.4350379676339627e-14,
+          4.111452609709696e-15,
+          1.4350379676339627e-14
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "9dc341d338ceb650d45659c2e74423728811fba2728a4c0056f66f7cc7a703a1",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          5.279209923760627e-15,
+          2.200702134766289e-15,
+          5.982128261852607e-15
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "d8a23f69a22512e2073b0cbf5f455b10ebba3d82ec5344dee2ef72c451291bc8",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.842625309061638e-14,
+          1.266416662428502e-14,
+          1.9810088085995409e-13,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "d9ad8b4570afeff5b45e40dd0465495aeb4b8b10e4e640fde7a178f50203ff3f",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          3.9008374438584403e-14,
+          5.279209923760627e-15,
+          9.86286180222444e-15
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      },
+      {
+        "identity": "ee7955e35ef2e03fa7d42286d68647ed9ed5e5b798c97ff2dcaba96995e03324",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          4.420228560345768e-14,
+          1.62611098224923e-14,
+          3.098819161342914e-12,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 5,
+        "arm": "frozen"
+      }
+    ]
+  },
+  "payload_sha256": "3e1ad53cc7694eadf4e16444fb7023c5903bb330cfbfac08fa3a105acf287ac4"
+}

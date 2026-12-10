@@ -1,0 +1,3363 @@
+{
+  "job_binding": "1369aef469c8e53c9d43ea3c08ea6736b58cfdd1228c76837f03d7b464098a89",
+  "key": {
+    "stage": "transfer",
+    "episode": 2,
+    "group": "same",
+    "producer_step": 0,
+    "history": false
+  },
+  "payload": {
+    "key": {
+      "stage": "transfer",
+      "episode": 2,
+      "group": "same",
+      "producer_step": 0,
+      "history": false
+    },
+    "support_ids": [
+      "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+      "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f",
+      "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+      "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+      "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+      "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+      "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0",
+      "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+      "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+      "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+      "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+      "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+      "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647",
+      "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+      "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004",
+      "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc"
+    ],
+    "support_labels": [
+      3,
+      2,
+      0,
+      2,
+      2,
+      1,
+      0,
+      1,
+      3,
+      2,
+      1,
+      3,
+      2,
+      1,
+      1,
+      0
+    ],
+    "producer_proposals": [
+      {
+        "identity": "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+        "probabilities": [
+          6.431393774746635e-14,
+          3.4424770840998584e-14,
+          1.3887944613766301e-11,
+          1.0
+        ],
+        "prediction": 3
+      },
+      {
+        "identity": "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f",
+        "probabilities": [
+          4.75219310517444e-13,
+          3.266131668507727e-13,
+          1.0,
+          5.384939998250016e-13
+        ],
+        "prediction": 2
+      },
+      {
+        "identity": "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+        "probabilities": [
+          1.0,
+          2.6810039512872516e-14,
+          8.703945394560476e-15,
+          1.62611098224923e-14
+        ],
+        "prediction": 0
+      },
+      {
+        "identity": "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+        "probabilities": [
+          2.882350662401084e-13,
+          2.882350662401084e-13,
+          1.0,
+          2.4133626954497833e-12
+        ],
+        "prediction": 2
+      },
+      {
+        "identity": "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+        "probabilities": [
+          1.0603575851565739e-13,
+          3.7010116651046976e-13,
+          1.0,
+          1.6586784029604118e-12
+        ],
+        "prediction": 2
+      },
+      {
+        "identity": "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+        "probabilities": [
+          3.2020024398469365e-15,
+          1.0,
+          2.6810039512872516e-14,
+          6.431393774746635e-14
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0",
+        "probabilities": [
+          1.0,
+          4.1937956471276017e-13,
+          5.008774495965547e-14,
+          1.006039218945376e-12
+        ],
+        "prediction": 0
+      },
+      {
+        "identity": "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+        "probabilities": [
+          8.703945394560476e-15,
+          1.0,
+          3.9008374438584403e-14,
+          2.365977659830095e-14
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+        "probabilities": [
+          8.258073180356443e-14,
+          2.365977659830095e-14,
+          9.357622912219837e-14,
+          1.0
+        ],
+        "prediction": 3
+      },
+      {
+        "identity": "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+        "probabilities": [
+          1.012999018712435e-05,
+          3.098787719479912e-12,
+          0.9999898672103882,
+          1.7832292933950278e-11
+        ],
+        "prediction": 2
+      },
+      {
+        "identity": "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+        "probabilities": [
+          5.982128261852607e-15,
+          1.0,
+          4.420228560345768e-14,
+          3.9008374438584403e-14
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+        "probabilities": [
+          9.86286180222444e-15,
+          2.365977659830095e-14,
+          5.602796449011294e-09,
+          1.0
+        ],
+        "prediction": 3
+      },
+      {
+        "identity": "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647",
+        "probabilities": [
+          1.1399912047335703e-12,
+          8.878259997839588e-13,
+          0.9999994039535522,
+          6.475948453044111e-07
+        ],
+        "prediction": 2
+      },
+      {
+        "identity": "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+        "probabilities": [
+          1.9421125050902077e-15,
+          1.0,
+          1.62611098224923e-14,
+          1.266416662428502e-14
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004",
+        "probabilities": [
+          3.2020024398469365e-15,
+          1.0,
+          1.842625309061638e-14,
+          2.6810039512872516e-14
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+        "probabilities": [
+          1.0,
+          1.1176086437054457e-14,
+          5.279209923760627e-15,
+          6.7786390819349774e-15
+        ],
+        "prediction": 0
+      }
+    ],
+    "producer_state_sha256": "e44a103f2e300288c9dff47707e10db1bdc205729fc7821ff9c341ae90ed1907",
+    "initial_student_state_sha256": "f78be2deb79bb7044c8c92065ef933f97779e624a4479ed68087686cff75ebed",
+    "final_student_state_sha256": "47a85952837ac98c68c27737543226bacb5c47bcb0cb831de415849bf6034964",
+    "updates": [
+      {
+        "step": 1,
+        "support_ids": [
+          "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+          "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+          "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+          "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f"
+        ],
+        "targets": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "loss": 2.9802320611338473e-08,
+        "gradient_norm": 1.5089688076841412e-06
+      },
+      {
+        "step": 2,
+        "support_ids": [
+          "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+          "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+          "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+          "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647"
+        ],
+        "targets": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "loss": 3.4570470859307534e-06,
+        "gradient_norm": 0.0002989541389979422
+      },
+      {
+        "step": 3,
+        "support_ids": [
+          "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+          "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+          "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+          "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0"
+        ],
+        "targets": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "loss": 0.0,
+        "gradient_norm": 3.7917934037068335e-07
+      },
+      {
+        "step": 4,
+        "support_ids": [
+          "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+          "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+          "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+          "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004"
+        ],
+        "targets": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "loss": 0.0,
+        "gradient_norm": 3.292013275313366e-07
+      },
+      {
+        "step": 5,
+        "support_ids": [
+          "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+          "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+          "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+          "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f"
+        ],
+        "targets": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "loss": 2.9802320611338473e-08,
+        "gradient_norm": 1.014858867165458e-06
+      },
+      {
+        "step": 6,
+        "support_ids": [
+          "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+          "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+          "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+          "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647"
+        ],
+        "targets": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "loss": 3.27825418366956e-07,
+        "gradient_norm": 1.949922625499312e-05
+      },
+      {
+        "step": 7,
+        "support_ids": [
+          "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+          "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+          "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+          "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0"
+        ],
+        "targets": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "loss": 0.0,
+        "gradient_norm": 2.8725480660796165e-07
+      },
+      {
+        "step": 8,
+        "support_ids": [
+          "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+          "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+          "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+          "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004"
+        ],
+        "targets": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.1918590558934739e-07
+      },
+      {
+        "step": 9,
+        "support_ids": [
+          "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+          "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+          "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+          "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f"
+        ],
+        "targets": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "loss": 2.9802320611338473e-08,
+        "gradient_norm": 1.0251221738144523e-06
+      },
+      {
+        "step": 10,
+        "support_ids": [
+          "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+          "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+          "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+          "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647"
+        ],
+        "targets": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "loss": 5.960463766996327e-08,
+        "gradient_norm": 3.243487299187109e-06
+      },
+      {
+        "step": 11,
+        "support_ids": [
+          "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+          "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+          "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+          "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0"
+        ],
+        "targets": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.8412235647247144e-07
+      },
+      {
+        "step": 12,
+        "support_ids": [
+          "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+          "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+          "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+          "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004"
+        ],
+        "targets": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.5874528003223531e-07
+      },
+      {
+        "step": 13,
+        "support_ids": [
+          "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+          "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+          "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+          "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f"
+        ],
+        "targets": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "loss": 2.9802320611338473e-08,
+        "gradient_norm": 1.1722489716703421e-06
+      },
+      {
+        "step": 14,
+        "support_ids": [
+          "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+          "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+          "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+          "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647"
+        ],
+        "targets": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "loss": 1.1920926112907182e-07,
+        "gradient_norm": 6.84962378727505e-06
+      },
+      {
+        "step": 15,
+        "support_ids": [
+          "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+          "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+          "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+          "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0"
+        ],
+        "targets": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "loss": 0.0,
+        "gradient_norm": 2.458091898915882e-07
+      },
+      {
+        "step": 16,
+        "support_ids": [
+          "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+          "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+          "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+          "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004"
+        ],
+        "targets": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "loss": 0.0,
+        "gradient_norm": 2.120424085205741e-07
+      },
+      {
+        "step": 17,
+        "support_ids": [
+          "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+          "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+          "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+          "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f"
+        ],
+        "targets": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "loss": 0.0,
+        "gradient_norm": 3.5781360452347144e-07
+      },
+      {
+        "step": 18,
+        "support_ids": [
+          "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+          "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+          "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+          "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647"
+        ],
+        "targets": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "loss": 0.0,
+        "gradient_norm": 6.955110052331293e-07
+      },
+      {
+        "step": 19,
+        "support_ids": [
+          "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+          "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+          "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+          "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0"
+        ],
+        "targets": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.2814241756586853e-07
+      },
+      {
+        "step": 20,
+        "support_ids": [
+          "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+          "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+          "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+          "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004"
+        ],
+        "targets": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "loss": 0.0,
+        "gradient_norm": 2.7814854774987907e-07
+      },
+      {
+        "step": 21,
+        "support_ids": [
+          "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+          "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+          "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+          "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f"
+        ],
+        "targets": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "loss": 0.0,
+        "gradient_norm": 2.8709101229651424e-07
+      },
+      {
+        "step": 22,
+        "support_ids": [
+          "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+          "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+          "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+          "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647"
+        ],
+        "targets": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "loss": 8.940695295223122e-08,
+        "gradient_norm": 5.358494036045158e-06
+      },
+      {
+        "step": 23,
+        "support_ids": [
+          "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+          "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+          "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+          "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0"
+        ],
+        "targets": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.2577619656894967e-07
+      },
+      {
+        "step": 24,
+        "support_ids": [
+          "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+          "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+          "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+          "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004"
+        ],
+        "targets": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.6999698004838137e-07
+      },
+      {
+        "step": 25,
+        "support_ids": [
+          "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+          "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+          "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+          "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f"
+        ],
+        "targets": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.8127894918507081e-07
+      },
+      {
+        "step": 26,
+        "support_ids": [
+          "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+          "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+          "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+          "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647"
+        ],
+        "targets": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "loss": 2.9802320611338473e-08,
+        "gradient_norm": 1.5636604757673922e-06
+      },
+      {
+        "step": 27,
+        "support_ids": [
+          "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+          "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+          "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+          "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0"
+        ],
+        "targets": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.193735812421437e-07
+      },
+      {
+        "step": 28,
+        "support_ids": [
+          "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+          "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+          "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+          "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004"
+        ],
+        "targets": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "loss": 0.0,
+        "gradient_norm": 3.637539407463919e-07
+      },
+      {
+        "step": 29,
+        "support_ids": [
+          "670b535d395f3bb4d5ad333b7a95b7e2ffcce2662a7a5a59d1e4519583c66c08",
+          "3e82e0e5330d6422d4de11a5e7d9bb6ce8f3eea824abe30fb5eba3009b2b248b",
+          "90df7d3aa2e8e2f2f562c0b92e5b82e04e3e83c211731ff15c7ba21f4e76952f",
+          "39181f385d23e78f9cf72ce78ab7970df68cf50398c8636c318e06b5019dc40f"
+        ],
+        "targets": [
+          1,
+          0,
+          2,
+          2
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.8239666133013088e-07
+      },
+      {
+        "step": 30,
+        "support_ids": [
+          "c6866b545621217aa95ca5287c17d077c8fa29305ceeb6413465e6110ab6aea7",
+          "e47ef9999eb83ebcd575a95480fa396b40a4910a54a40ed65ead6b6897648db4",
+          "97ffffac395b54313033065992127b5da8bb523e6325e26bc057f4f2a93526b3",
+          "80dcf0f62d223d2b7eac6eeb0e0a7579ababf005b685b7499861135e3f67b647"
+        ],
+        "targets": [
+          1,
+          3,
+          2,
+          2
+        ],
+        "loss": 2.9802320611338473e-08,
+        "gradient_norm": 2.2913054635864682e-06
+      },
+      {
+        "step": 31,
+        "support_ids": [
+          "92c82a10b6251a2f3dcc1c262e006f1ae8b16fed5b458aa1dd9dfe76013b8577",
+          "9355ec41f95a5fe6a3b7ee63ae959c031f9700a9f3d16378dea4a2e2206146a3",
+          "ac8df27432d276a4038188d8e5e9d49b965dd63e7682a3739cf970262a48e0dc",
+          "21b028a3220a8336aadc8a046b71a9fa6b5dd2e2289b8f13779f8f0a689dd1f0"
+        ],
+        "targets": [
+          2,
+          3,
+          0,
+          0
+        ],
+        "loss": 0.0,
+        "gradient_norm": 1.1765065721647261e-07
+      },
+      {
+        "step": 32,
+        "support_ids": [
+          "a248f3eb96c9e0d70b3ecf7073de224c67aabc9472f371e20986fd9755c8f46a",
+          "a5aba79f9800f6544af91052ef9103d274a74a46c091c8ba284dce24ebd177e2",
+          "22c8cdc7c036474ae2c50c51886007aa118eb9ea39bd9d85f9f1822ceb0a87e5",
+          "06701517ac5fd77f057a9196a201540548a073298735442b67613e9d15453004"
+        ],
+        "targets": [
+          1,
+          3,
+          1,
+          1
+        ],
+        "loss": 0.0,
+        "gradient_norm": 9.986552385043979e-08
+      }
+    ],
+    "curve": [
+      {
+        "step": 0,
+        "records": [
+          {
+            "identity": "057715225287048335da1503435ad4f261647a987f035a725a1a143b3ee4ead1",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              6.101936989542922e-13,
+              1.0603575851565739e-13,
+              1.0,
+              5.384939998250016e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "085090438ceae26c9c8d8cc1f09a1c86bb31e2fa2f40cfa700e6f2f89f600681",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              3.9008374438584403e-14,
+              1.62611098224923e-14,
+              1.842625309061638e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "0e701ee783e337921a595374b8094ae19f6c43a58e7b77fa4ee1886cbfba2699",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              8.878265418850451e-13,
+              1.9810088085995409e-13,
+              1.0,
+              4.75219310517444e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1270eace9368bbfe6abdf1dd45389b6c8dee4445787ef6aef196724b0aceb105",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              9.86286180222444e-15,
+              1.0,
+              3.4424770840998584e-14,
+              2.0879678940140776e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "14eedd378aef079209b9ae02f642e61d3334ce6603e7b277e121a1413c555047",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.384939998250016e-13,
+              5.384939998250016e-13,
+              1.0,
+              5.384939998250016e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "171194abc81d21a38b3a7fbafae658485247a6f58742060ad57c4ba73a130b3b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.6283439801114165e-15,
+              1.0,
+              5.008774495965547e-14,
+              2.6810039512872516e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1873154a54a69ab024d667bb42b1b695f2a2fcf631f2061a4d5b76e19272e891",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.4424770840998584e-14,
+              1.0,
+              3.7010116651046976e-13,
+              1.3615260449021532e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1e8cffab6cef9e4aab3e3b9bd37e88c49ca9c759c5552f194c37ed128036c44d",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.279209923760627e-15,
+              1.842625309061638e-14,
+              1.0815941892117209e-11,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1f2d941cdf13614c4e9c613c87209194336be11add1a085c740d83607f5dbf15",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              4.111452609709696e-15,
+              1.0,
+              5.008774495965547e-14,
+              3.4424770840998584e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "269b085f680f9d24699612ab969dc6614239aa63bc19360a21ceb08a9ef0ad6e",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.365977659830095e-14,
+              1.0,
+              5.008774495965547e-14,
+              5.008774495965547e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "281aedb08b8cb6148bceac7a239ba3765fd17c8fb0917ef355a6fb43449ac2d6",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 25.749999913846896,
+            "probabilities": [
+              1.3615260449021532e-13,
+              4.75219310517444e-13,
+              1.0,
+              6.5602007333354084e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "2c3ab28042f2aec0435408b249e93c87f7ee1c2d0be826783468c7bf64b6d596",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              6.7786390819349774e-15,
+              7.68120477976069e-15,
+              5.6756852093598625e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "36657f88de96087d5f2f87350863cd9b309a4e19bd373c0712193558616499fc",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              2.6810039512872516e-14,
+              7.68120477976069e-15,
+              1.62611098224923e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "386c81e3192ebfb7b5d878947deb1011cedee4d864bfd8041cf76143554a2ee9",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.0879678940140776e-14,
+              1.1176086437054457e-14,
+              6.101936989542922e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "393e0da205f84f7d266fba9d80c1df85f5637f8c785a416a75220cc68c112a18",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 27.124999973445014,
+            "probabilities": [
+              3.0379751448858516e-14,
+              9.357622912219837e-14,
+              1.0,
+              1.6586784029604118e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "3d260c787bd226cb5f7d132015ab94a46ff1dc336aaee9db1f32368b61c99046",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              2.365977659830095e-14,
+              1.71390848833098e-15,
+              5.279209923760627e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4be779856ea59d9f03fa599c925c69a07bdd643557e56dc3fd44cd6d75ecc59c",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.9008374438584403e-14,
+              4.420228560345768e-14,
+              7.835042293777295e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4df32457ba83c5b572c611afac5bf4c7882e4f0c5999f392702412e830926580",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0603575851565739e-13,
+              1.3615260449021532e-13,
+              1.0,
+              3.266131668507727e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4fb03f469446c657033edecbc8f38eb31b3ecc0cefc1239020eae815373c5d76",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.62611098224923e-14,
+              3.6283439801114165e-15,
+              1.1176086437054457e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "5d560a8eff8f51be761056bda61123d925a1dbfd1660c6f4660ef539b5f7723b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.6756852093598625e-14,
+              1.0,
+              2.2447771723041465e-13,
+              1.5428111533547645e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "6efd6acf51a3804e47049c13a2dc70e8eb4e9194d24b14745d91fef339c3bf26",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": 0.00033539196910542914,
+            "probabilities": [
+              1.0057018152292985e-12,
+              2.1290710080362762e-12,
+              0.00033535013790242374,
+              0.9996646642684937
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "7f35b7d75e3df111f4fb8f98a0a31e2291db9cb3973c7705f62cfdb2cc1edd0d",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.62611098224923e-14,
+              4.111452609709696e-15,
+              1.266416662428502e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "89a69a583117aedd3529732b06f5927b85f56023e5ddc5714672dbd734d2e1c3",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              7.68120477976069e-15,
+              3.6283439801114165e-15,
+              1.1176086437054457e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "95e98a275920ad3efcab9a8c1c48eb437d2165b2d9fe57ea5023ffa635799a3f",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.7010116651046976e-13,
+              3.7010116651046976e-13,
+              1.0,
+              2.940077695190446e-11
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "9c42005a4093d488740f276bd5722af7066969e3baf6917abd5c676a282e8c71",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.9810088085995409e-13,
+              6.101936989542922e-13,
+              1.0,
+              1.0815941892117209e-11
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "b6763e33344e6d6228f8b7a8c8cfd5a53af52c03e9654838b4984f12d0a2be2b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              8.703945394560476e-15,
+              1.0,
+              6.431393774746635e-14,
+              5.6756852093598625e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "b7d5b22c7a603819bbeb384e0bc5ad245761c0b4a681304bf1c136dff4376a6a",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.842625309061638e-14,
+              9.86286180222444e-15,
+              1.62611098224923e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "c667f7fc9235db843c6c2310b09c11df78c7215f668a094796dc47496dab0030",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 0,
+            "correct": 0,
+            "nll": 10.750021451364026,
+            "probabilities": [
+              0.9999785423278809,
+              6.560059787052985e-12,
+              2.1444948288262822e-05,
+              7.991788480987694e-11
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "da3ebaa06214eb7549b6ddf18590a9357612a67f8278d3650902e882bf6b0997",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 3,
+            "correct": 0,
+            "nll": 30.125000012738987,
+            "probabilities": [
+              8.258073180356443e-14,
+              2.365977659830095e-14,
+              9.357622912219837e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "dc0b560d6476731ab695ca1ae09d4210b4bc46fd39df3097ca7e43ac3d7cb9e5",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 28.500000002683,
+            "probabilities": [
+              1.3615260449021532e-13,
+              1.2015425275829078e-13,
+              1.0,
+              4.1937956471276017e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "e89e28813dd4f5ecb902463218661559cf6108f7e075b823bfd124348d7aae1d",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.6283439801114165e-15,
+              1.0,
+              2.6810039512872516e-14,
+              3.4424770840998584e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "f00b8f5eee650e77604c8eee76416cc42e98ae60e8706f20ed8ae7b0bb200540",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              9.357622912219837e-14,
+              1.4637784257268138e-12,
+              1.0,
+              1.4637784257268138e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "records": [
+          {
+            "identity": "057715225287048335da1503435ad4f261647a987f035a725a1a143b3ee4ead1",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.266131668507727e-13,
+              9.357622912219837e-14,
+              1.0,
+              4.75219310517444e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "085090438ceae26c9c8d8cc1f09a1c86bb31e2fa2f40cfa700e6f2f89f600681",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              4.420228560345768e-14,
+              1.62611098224923e-14,
+              1.62611098224923e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "0e701ee783e337921a595374b8094ae19f6c43a58e7b77fa4ee1886cbfba2699",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.384939998250016e-13,
+              1.3615260449021532e-13,
+              1.0,
+              3.266131668507727e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1270eace9368bbfe6abdf1dd45389b6c8dee4445787ef6aef196724b0aceb105",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              6.7786390819349774e-15,
+              1.0,
+              2.6810039512872516e-14,
+              1.62611098224923e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "14eedd378aef079209b9ae02f642e61d3334ce6603e7b277e121a1413c555047",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.266131668507727e-13,
+              4.1937956471276017e-13,
+              1.0,
+              5.384939998250016e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "171194abc81d21a38b3a7fbafae658485247a6f58742060ad57c4ba73a130b3b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.825757392698391e-15,
+              1.0,
+              4.420228560345768e-14,
+              2.0879678940140776e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1873154a54a69ab024d667bb42b1b695f2a2fcf631f2061a4d5b76e19272e891",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.6810039512872516e-14,
+              1.0,
+              3.7010116651046976e-13,
+              1.3615260449021532e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1e8cffab6cef9e4aab3e3b9bd37e88c49ca9c759c5552f194c37ed128036c44d",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              4.111452609709696e-15,
+              1.4350379676339627e-14,
+              8.423464183116014e-12,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1f2d941cdf13614c4e9c613c87209194336be11add1a085c740d83607f5dbf15",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.6283439801114165e-15,
+              1.0,
+              4.420228560345768e-14,
+              3.4424770840998584e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "269b085f680f9d24699612ab969dc6614239aa63bc19360a21ceb08a9ef0ad6e",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.266416662428502e-14,
+              1.0,
+              3.9008374438584403e-14,
+              3.4424770840998584e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "281aedb08b8cb6148bceac7a239ba3765fd17c8fb0917ef355a6fb43449ac2d6",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 25.749999913846896,
+            "probabilities": [
+              1.0603575851565739e-13,
+              3.7010116651046976e-13,
+              1.0,
+              6.5602007333354084e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "2c3ab28042f2aec0435408b249e93c87f7ee1c2d0be826783468c7bf64b6d596",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.279209923760627e-15,
+              7.68120477976069e-15,
+              5.008774495965547e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "36657f88de96087d5f2f87350863cd9b309a4e19bd373c0712193558616499fc",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              2.6810039512872516e-14,
+              8.703945394560476e-15,
+              1.842625309061638e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "386c81e3192ebfb7b5d878947deb1011cedee4d864bfd8041cf76143554a2ee9",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.4350379676339627e-14,
+              9.86286180222444e-15,
+              5.384939998250016e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "393e0da205f84f7d266fba9d80c1df85f5637f8c785a416a75220cc68c112a18",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 26.87499994859964,
+            "probabilities": [
+              3.0379751448858516e-14,
+              1.3615260449021532e-13,
+              1.0,
+              2.1297852804275097e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "3d260c787bd226cb5f7d132015ab94a46ff1dc336aaee9db1f32368b61c99046",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              2.365977659830095e-14,
+              1.5125188877038631e-15,
+              5.279209923760627e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4be779856ea59d9f03fa599c925c69a07bdd643557e56dc3fd44cd6d75ecc59c",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.0879678940140776e-14,
+              3.0379751448858516e-14,
+              6.101936989542922e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4df32457ba83c5b572c611afac5bf4c7882e4f0c5999f392702412e830926580",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              8.258073180356443e-14,
+              1.2015425275829078e-13,
+              1.0,
+              2.882350662401084e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4fb03f469446c657033edecbc8f38eb31b3ecc0cefc1239020eae815373c5d76",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.4350379676339627e-14,
+              3.6283439801114165e-15,
+              1.1176086437054457e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "5d560a8eff8f51be761056bda61123d925a1dbfd1660c6f4660ef539b5f7723b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              4.420228560345768e-14,
+              1.0,
+              2.2447771723041465e-13,
+              1.3615260449021532e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "6efd6acf51a3804e47049c13a2dc70e8eb4e9194d24b14745d91fef339c3bf26",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": 0.00020345134744030892,
+            "probabilities": [
+              6.100695578055426e-13,
+              1.6583409992443343e-12,
+              0.00020342697098385543,
+              0.9997965693473816
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "7f35b7d75e3df111f4fb8f98a0a31e2291db9cb3973c7705f62cfdb2cc1edd0d",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.1176086437054457e-14,
+              3.2020024398469365e-15,
+              9.86286180222444e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "89a69a583117aedd3529732b06f5927b85f56023e5ddc5714672dbd734d2e1c3",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              6.7786390819349774e-15,
+              2.825757392698391e-15,
+              8.703945394560476e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "95e98a275920ad3efcab9a8c1c48eb437d2165b2d9fe57ea5023ffa635799a3f",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.2015425275829078e-13,
+              1.7482341258239636e-13,
+              1.0,
+              1.3887944613766301e-11
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "9c42005a4093d488740f276bd5722af7066969e3baf6917abd5c676a282e8c71",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.3615260449021532e-13,
+              4.1937956471276017e-13,
+              1.0,
+              7.433680407342713e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "b6763e33344e6d6228f8b7a8c8cfd5a53af52c03e9654838b4984f12d0a2be2b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.982128261852607e-15,
+              1.0,
+              5.008774495965547e-14,
+              5.008774495965547e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "b7d5b22c7a603819bbeb384e0bc5ad245761c0b4a681304bf1c136dff4376a6a",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              2.0879678940140776e-14,
+              1.1176086437054457e-14,
+              1.842625309061638e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "c667f7fc9235db843c6c2310b09c11df78c7215f668a094796dc47496dab0030",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 0,
+            "correct": 0,
+            "nll": 5.2552337595635645,
+            "probabilities": [
+              0.9947799444198608,
+              5.464115618303289e-11,
+              0.005220125894993544,
+              8.547315077933604e-10
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "da3ebaa06214eb7549b6ddf18590a9357612a67f8278d3650902e882bf6b0997",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 3,
+            "correct": 0,
+            "nll": 30.625000028325882,
+            "probabilities": [
+              5.008774495965547e-14,
+              2.0879678940140776e-14,
+              8.258073180356443e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "dc0b560d6476731ab695ca1ae09d4210b4bc46fd39df3097ca7e43ac3d7cb9e5",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 28.500000002683,
+            "probabilities": [
+              8.258073180356443e-14,
+              1.0603575851565739e-13,
+              1.0,
+              4.1937956471276017e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "e89e28813dd4f5ecb902463218661559cf6108f7e075b823bfd124348d7aae1d",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.493721959682363e-15,
+              1.0,
+              2.6810039512872516e-14,
+              3.0379751448858516e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "f00b8f5eee650e77604c8eee76416cc42e98ae60e8706f20ed8ae7b0bb200540",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.6756852093598625e-14,
+              1.006039218945376e-12,
+              1.0,
+              8.878265418850451e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          }
+        ]
+      },
+      {
+        "step": 32,
+        "records": [
+          {
+            "identity": "057715225287048335da1503435ad4f261647a987f035a725a1a143b3ee4ead1",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              9.357622912219837e-14,
+              5.6756852093598625e-14,
+              1.0,
+              2.882350662401084e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "085090438ceae26c9c8d8cc1f09a1c86bb31e2fa2f40cfa700e6f2f89f600681",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              3.9008374438584403e-14,
+              1.62611098224923e-14,
+              1.62611098224923e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "0e701ee783e337921a595374b8094ae19f6c43a58e7b77fa4ee1886cbfba2699",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.2447771723041465e-13,
+              1.0603575851565739e-13,
+              1.0,
+              2.2447771723041465e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1270eace9368bbfe6abdf1dd45389b6c8dee4445787ef6aef196724b0aceb105",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.2020024398469365e-15,
+              1.0,
+              1.842625309061638e-14,
+              9.86286180222444e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "14eedd378aef079209b9ae02f642e61d3334ce6603e7b277e121a1413c555047",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.3615260449021532e-13,
+              2.5436656904062604e-13,
+              1.0,
+              2.882350662401084e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "171194abc81d21a38b3a7fbafae658485247a6f58742060ad57c4ba73a130b3b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.71390848833098e-15,
+              1.0,
+              3.0379751448858516e-14,
+              1.62611098224923e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1873154a54a69ab024d667bb42b1b695f2a2fcf631f2061a4d5b76e19272e891",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.842625309061638e-14,
+              1.0,
+              2.882350662401084e-13,
+              1.0603575851565739e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1e8cffab6cef9e4aab3e3b9bd37e88c49ca9c759c5552f194c37ed128036c44d",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.493721959682363e-15,
+              1.266416662428502e-14,
+              8.423464183116014e-12,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "1f2d941cdf13614c4e9c613c87209194336be11add1a085c740d83607f5dbf15",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.200702134766289e-15,
+              1.0,
+              3.9008374438584403e-14,
+              2.6810039512872516e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "269b085f680f9d24699612ab969dc6614239aa63bc19360a21ceb08a9ef0ad6e",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              8.703945394560476e-15,
+              1.0,
+              3.4424770840998584e-14,
+              2.6810039512872516e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "281aedb08b8cb6148bceac7a239ba3765fd17c8fb0917ef355a6fb43449ac2d6",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 26.625000069456185,
+            "probabilities": [
+              5.008774495965547e-14,
+              2.5436656904062604e-13,
+              1.0,
+              2.734698101650168e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "2c3ab28042f2aec0435408b249e93c87f7ee1c2d0be826783468c7bf64b6d596",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.6283439801114165e-15,
+              5.982128261852607e-15,
+              5.008774495965547e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "36657f88de96087d5f2f87350863cd9b309a4e19bd373c0712193558616499fc",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.62611098224923e-14,
+              5.279209923760627e-15,
+              1.1176086437054457e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "386c81e3192ebfb7b5d878947deb1011cedee4d864bfd8041cf76143554a2ee9",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              9.86286180222444e-15,
+              8.703945394560476e-15,
+              6.101936989542922e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "393e0da205f84f7d266fba9d80c1df85f5637f8c785a416a75220cc68c112a18",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 27.124999973445014,
+            "probabilities": [
+              1.842625309061638e-14,
+              9.357622912219837e-14,
+              1.0,
+              1.6586784029604118e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "3d260c787bd226cb5f7d132015ab94a46ff1dc336aaee9db1f32368b61c99046",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.266416662428502e-14,
+              1.1779508261755447e-15,
+              3.2020024398469365e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4be779856ea59d9f03fa599c925c69a07bdd643557e56dc3fd44cd6d75ecc59c",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.4350379676339627e-14,
+              2.6810039512872516e-14,
+              6.914400150527522e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4df32457ba83c5b572c611afac5bf4c7882e4f0c5999f392702412e830926580",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.9008374438584403e-14,
+              7.287724433256357e-14,
+              1.0,
+              1.7482341258239636e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "4fb03f469446c657033edecbc8f38eb31b3ecc0cefc1239020eae815373c5d76",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              9.86286180222444e-15,
+              3.2020024398469365e-15,
+              9.86286180222444e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "5d560a8eff8f51be761056bda61123d925a1dbfd1660c6f4660ef539b5f7723b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.6810039512872516e-14,
+              1.0,
+              1.7482341258239636e-13,
+              9.357622912219837e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "6efd6acf51a3804e47049c13a2dc70e8eb4e9194d24b14745d91fef339c3bf26",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": 0.00247564135204867,
+            "probabilities": [
+              6.897303908570684e-13,
+              3.091157104589959e-12,
+              0.0024726232513785362,
+              0.9975274205207825
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "7f35b7d75e3df111f4fb8f98a0a31e2291db9cb3973c7705f62cfdb2cc1edd0d",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.1176086437054457e-14,
+              2.825757392698391e-15,
+              8.703945394560476e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "89a69a583117aedd3529732b06f5927b85f56023e5ddc5714672dbd734d2e1c3",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              5.279209923760627e-15,
+              2.493721959682363e-15,
+              6.7786390819349774e-15
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "95e98a275920ad3efcab9a8c1c48eb437d2165b2d9fe57ea5023ffa635799a3f",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              9.357622912219837e-14,
+              1.9810088085995409e-13,
+              1.0,
+              1.573710259328287e-11
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "9c42005a4093d488740f276bd5722af7066969e3baf6917abd5c676a282e8c71",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              8.258073180356443e-14,
+              3.266131668507727e-13,
+              1.0,
+              5.1090889331695255e-12
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "b6763e33344e6d6228f8b7a8c8cfd5a53af52c03e9654838b4984f12d0a2be2b",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.825757392698391e-15,
+              1.0,
+              3.0379751448858516e-14,
+              2.6810039512872516e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "b7d5b22c7a603819bbeb384e0bc5ad245761c0b4a681304bf1c136dff4376a6a",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.62611098224923e-14,
+              7.68120477976069e-15,
+              1.266416662428502e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "c667f7fc9235db843c6c2310b09c11df78c7215f668a094796dc47496dab0030",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 0.251929055863889,
+            "probabilities": [
+              0.22270014882087708,
+              3.1547897627604016e-10,
+              0.7772998809814453,
+              3.8433207727450736e-09
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "da3ebaa06214eb7549b6ddf18590a9357612a67f8278d3650902e882bf6b0997",
+            "family": "ag_news",
+            "target": 0,
+            "prediction": 3,
+            "correct": 0,
+            "nll": 31.24999996885292,
+            "probabilities": [
+              2.6810039512872516e-14,
+              1.4350379676339627e-14,
+              6.431393774746635e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "dc0b560d6476731ab695ca1ae09d4210b4bc46fd39df3097ca7e43ac3d7cb9e5",
+            "family": "ag_news",
+            "target": 3,
+            "prediction": 2,
+            "correct": 0,
+            "nll": 28.875000045464038,
+            "probabilities": [
+              5.008774495965547e-14,
+              8.258073180356443e-14,
+              1.0,
+              2.882350662401084e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "e89e28813dd4f5ecb902463218661559cf6108f7e075b823bfd124348d7aae1d",
+            "family": "ag_news",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.71390848833098e-15,
+              1.0,
+              1.842625309061638e-14,
+              1.842625309061638e-14
+            ],
+            "seed": 8201,
+            "episode": 2
+          },
+          {
+            "identity": "f00b8f5eee650e77604c8eee76416cc42e98ae60e8706f20ed8ae7b0bb200540",
+            "family": "ag_news",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.9008374438584403e-14,
+              8.878265418850451e-13,
+              1.0,
+              7.835042293777295e-13
+            ],
+            "seed": 8201,
+            "episode": 2
+          }
+        ]
+      }
+    ],
+    "frozen": [
+      {
+        "identity": "057715225287048335da1503435ad4f261647a987f035a725a1a143b3ee4ead1",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          6.101936989542922e-13,
+          1.0603575851565739e-13,
+          1.0,
+          5.384939998250016e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "085090438ceae26c9c8d8cc1f09a1c86bb31e2fa2f40cfa700e6f2f89f600681",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          3.9008374438584403e-14,
+          1.62611098224923e-14,
+          1.842625309061638e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "0e701ee783e337921a595374b8094ae19f6c43a58e7b77fa4ee1886cbfba2699",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          8.878265418850451e-13,
+          1.9810088085995409e-13,
+          1.0,
+          4.75219310517444e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "1270eace9368bbfe6abdf1dd45389b6c8dee4445787ef6aef196724b0aceb105",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          9.86286180222444e-15,
+          1.0,
+          3.4424770840998584e-14,
+          2.0879678940140776e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "14eedd378aef079209b9ae02f642e61d3334ce6603e7b277e121a1413c555047",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.384939998250016e-13,
+          5.384939998250016e-13,
+          1.0,
+          5.384939998250016e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "171194abc81d21a38b3a7fbafae658485247a6f58742060ad57c4ba73a130b3b",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.6283439801114165e-15,
+          1.0,
+          5.008774495965547e-14,
+          2.6810039512872516e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "1873154a54a69ab024d667bb42b1b695f2a2fcf631f2061a4d5b76e19272e891",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.4424770840998584e-14,
+          1.0,
+          3.7010116651046976e-13,
+          1.3615260449021532e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "1e8cffab6cef9e4aab3e3b9bd37e88c49ca9c759c5552f194c37ed128036c44d",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.279209923760627e-15,
+          1.842625309061638e-14,
+          1.0815941892117209e-11,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "1f2d941cdf13614c4e9c613c87209194336be11add1a085c740d83607f5dbf15",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          4.111452609709696e-15,
+          1.0,
+          5.008774495965547e-14,
+          3.4424770840998584e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "269b085f680f9d24699612ab969dc6614239aa63bc19360a21ceb08a9ef0ad6e",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.365977659830095e-14,
+          1.0,
+          5.008774495965547e-14,
+          5.008774495965547e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "281aedb08b8cb6148bceac7a239ba3765fd17c8fb0917ef355a6fb43449ac2d6",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 2,
+        "correct": 0,
+        "nll": 25.749999913846896,
+        "probabilities": [
+          1.3615260449021532e-13,
+          4.75219310517444e-13,
+          1.0,
+          6.5602007333354084e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "2c3ab28042f2aec0435408b249e93c87f7ee1c2d0be826783468c7bf64b6d596",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          6.7786390819349774e-15,
+          7.68120477976069e-15,
+          5.6756852093598625e-14,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "36657f88de96087d5f2f87350863cd9b309a4e19bd373c0712193558616499fc",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          2.6810039512872516e-14,
+          7.68120477976069e-15,
+          1.62611098224923e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "386c81e3192ebfb7b5d878947deb1011cedee4d864bfd8041cf76143554a2ee9",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.0879678940140776e-14,
+          1.1176086437054457e-14,
+          6.101936989542922e-13,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "393e0da205f84f7d266fba9d80c1df85f5637f8c785a416a75220cc68c112a18",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 2,
+        "correct": 0,
+        "nll": 27.124999973445014,
+        "probabilities": [
+          3.0379751448858516e-14,
+          9.357622912219837e-14,
+          1.0,
+          1.6586784029604118e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "3d260c787bd226cb5f7d132015ab94a46ff1dc336aaee9db1f32368b61c99046",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          2.365977659830095e-14,
+          1.71390848833098e-15,
+          5.279209923760627e-15
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "4be779856ea59d9f03fa599c925c69a07bdd643557e56dc3fd44cd6d75ecc59c",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.9008374438584403e-14,
+          4.420228560345768e-14,
+          7.835042293777295e-13,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "4df32457ba83c5b572c611afac5bf4c7882e4f0c5999f392702412e830926580",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0603575851565739e-13,
+          1.3615260449021532e-13,
+          1.0,
+          3.266131668507727e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "4fb03f469446c657033edecbc8f38eb31b3ecc0cefc1239020eae815373c5d76",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.62611098224923e-14,
+          3.6283439801114165e-15,
+          1.1176086437054457e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "5d560a8eff8f51be761056bda61123d925a1dbfd1660c6f4660ef539b5f7723b",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.6756852093598625e-14,
+          1.0,
+          2.2447771723041465e-13,
+          1.5428111533547645e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "6efd6acf51a3804e47049c13a2dc70e8eb4e9194d24b14745d91fef339c3bf26",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": 0.00033539196910542914,
+        "probabilities": [
+          1.0057018152292985e-12,
+          2.1290710080362762e-12,
+          0.00033535013790242374,
+          0.9996646642684937
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "7f35b7d75e3df111f4fb8f98a0a31e2291db9cb3973c7705f62cfdb2cc1edd0d",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.62611098224923e-14,
+          4.111452609709696e-15,
+          1.266416662428502e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "89a69a583117aedd3529732b06f5927b85f56023e5ddc5714672dbd734d2e1c3",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          7.68120477976069e-15,
+          3.6283439801114165e-15,
+          1.1176086437054457e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "95e98a275920ad3efcab9a8c1c48eb437d2165b2d9fe57ea5023ffa635799a3f",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.7010116651046976e-13,
+          3.7010116651046976e-13,
+          1.0,
+          2.940077695190446e-11
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "9c42005a4093d488740f276bd5722af7066969e3baf6917abd5c676a282e8c71",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.9810088085995409e-13,
+          6.101936989542922e-13,
+          1.0,
+          1.0815941892117209e-11
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "b6763e33344e6d6228f8b7a8c8cfd5a53af52c03e9654838b4984f12d0a2be2b",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          8.703945394560476e-15,
+          1.0,
+          6.431393774746635e-14,
+          5.6756852093598625e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "b7d5b22c7a603819bbeb384e0bc5ad245761c0b4a681304bf1c136dff4376a6a",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.842625309061638e-14,
+          9.86286180222444e-15,
+          1.62611098224923e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "c667f7fc9235db843c6c2310b09c11df78c7215f668a094796dc47496dab0030",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 10.750021451364026,
+        "probabilities": [
+          0.9999785423278809,
+          6.560059787052985e-12,
+          2.1444948288262822e-05,
+          7.991788480987694e-11
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "da3ebaa06214eb7549b6ddf18590a9357612a67f8278d3650902e882bf6b0997",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 3,
+        "correct": 0,
+        "nll": 30.125000012738987,
+        "probabilities": [
+          8.258073180356443e-14,
+          2.365977659830095e-14,
+          9.357622912219837e-14,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "dc0b560d6476731ab695ca1ae09d4210b4bc46fd39df3097ca7e43ac3d7cb9e5",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 2,
+        "correct": 0,
+        "nll": 28.500000002683,
+        "probabilities": [
+          1.3615260449021532e-13,
+          1.2015425275829078e-13,
+          1.0,
+          4.1937956471276017e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "e89e28813dd4f5ecb902463218661559cf6108f7e075b823bfd124348d7aae1d",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.6283439801114165e-15,
+          1.0,
+          2.6810039512872516e-14,
+          3.4424770840998584e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "f00b8f5eee650e77604c8eee76416cc42e98ae60e8706f20ed8ae7b0bb200540",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          9.357622912219837e-14,
+          1.4637784257268138e-12,
+          1.0,
+          1.4637784257268138e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      }
+    ],
+    "context": [
+      {
+        "identity": "057715225287048335da1503435ad4f261647a987f035a725a1a143b3ee4ead1",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          6.5602007333354084e-12,
+          1.006039218945376e-12,
+          1.0,
+          9.545034901359273e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "085090438ceae26c9c8d8cc1f09a1c86bb31e2fa2f40cfa700e6f2f89f600681",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.4350379676339627e-14,
+          8.258073180356443e-14,
+          1.9810088085995409e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "0e701ee783e337921a595374b8094ae19f6c43a58e7b77fa4ee1886cbfba2699",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.4133626954497833e-12,
+          1.6586784029604118e-12,
+          1.0,
+          1.4637784257268138e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "1270eace9368bbfe6abdf1dd45389b6c8dee4445787ef6aef196724b0aceb105",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          9.357622912219837e-14,
+          1.0,
+          3.7010116651046976e-13,
+          8.258073180356443e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "14eedd378aef079209b9ae02f642e61d3334ce6603e7b277e121a1413c555047",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.734698101650168e-12,
+          3.978962558742749e-12,
+          1.0,
+          3.511422055901825e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "171194abc81d21a38b3a7fbafae658485247a6f58742060ad57c4ba73a130b3b",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.6756852093598625e-14,
+          1.0,
+          3.266131668507727e-13,
+          8.258073180356443e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "1873154a54a69ab024d667bb42b1b695f2a2fcf631f2061a4d5b76e19272e891",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          6.101936989542922e-13,
+          1.0,
+          4.8473686869998645e-11,
+          1.1399918552548738e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "1e8cffab6cef9e4aab3e3b9bd37e88c49ca9c759c5552f194c37ed128036c44d",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": 3.576279326012052e-07,
+        "probabilities": [
+          9.736197403853453e-10,
+          1.3887939409595873e-11,
+          3.9278620533877984e-07,
+          0.9999996423721313
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "1f2d941cdf13614c4e9c613c87209194336be11add1a085c740d83607f5dbf15",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.266416662428502e-14,
+          1.0,
+          1.0603575851565739e-13,
+          2.365977659830095e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "269b085f680f9d24699612ab969dc6614239aa63bc19360a21ceb08a9ef0ad6e",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.0379751448858516e-14,
+          1.0,
+          2.2447771723041465e-13,
+          1.5428111533547645e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "281aedb08b8cb6148bceac7a239ba3765fd17c8fb0917ef355a6fb43449ac2d6",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 2,
+        "correct": 0,
+        "nll": 26.249999994243346,
+        "probabilities": [
+          2.734698101650168e-12,
+          5.7893564074651405e-12,
+          1.0,
+          3.978962558742749e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "2c3ab28042f2aec0435408b249e93c87f7ee1c2d0be826783468c7bf64b6d596",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          4.420228560345768e-14,
+          3.0379751448858516e-14,
+          1.7482341258239636e-13,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "36657f88de96087d5f2f87350863cd9b309a4e19bd373c0712193558616499fc",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          3.4424770840998584e-14,
+          8.258073180356443e-14,
+          5.384939998250016e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "386c81e3192ebfb7b5d878947deb1011cedee4d864bfd8041cf76143554a2ee9",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.978962558742749e-12,
+          7.287724433256357e-14,
+          2.4133626954497833e-12,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "393e0da205f84f7d266fba9d80c1df85f5637f8c785a416a75220cc68c112a18",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 2,
+        "correct": 0,
+        "nll": 26.87499994859964,
+        "probabilities": [
+          1.0603575851565739e-13,
+          6.101936989542922e-13,
+          1.0,
+          2.1297852804275097e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "3d260c787bd226cb5f7d132015ab94a46ff1dc336aaee9db1f32368b61c99046",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.2015425275829078e-13,
+          1.1399918552548738e-12,
+          1.879528650772233e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "4be779856ea59d9f03fa599c925c69a07bdd643557e56dc3fd44cd6d75ecc59c",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.581747953784742e-10,
+          2.882350662401084e-13,
+          2.789468100949932e-10,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "4df32457ba83c5b572c611afac5bf4c7882e4f0c5999f392702412e830926580",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.098819161342914e-12,
+          6.101936989542922e-13,
+          1.0,
+          1.6586784029604118e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "4fb03f469446c657033edecbc8f38eb31b3ecc0cefc1239020eae815373c5d76",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          2.365977659830095e-14,
+          1.3615260449021532e-13,
+          2.2447771723041465e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "5d560a8eff8f51be761056bda61123d925a1dbfd1660c6f4660ef539b5f7723b",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.098819161342914e-12,
+          1.0,
+          2.4133626954497833e-12,
+          5.384939998250016e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "6efd6acf51a3804e47049c13a2dc70e8eb4e9194d24b14745d91fef339c3bf26",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 2,
+        "correct": 0,
+        "nll": 23.000000008881315,
+        "probabilities": [
+          7.433680407342713e-12,
+          2.4133626954497833e-12,
+          1.0,
+          1.0261879540562902e-10
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "7f35b7d75e3df111f4fb8f98a0a31e2291db9cb3973c7705f62cfdb2cc1edd0d",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          5.279209923760627e-15,
+          3.9008374438584403e-14,
+          1.5428111533547645e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "89a69a583117aedd3529732b06f5927b85f56023e5ddc5714672dbd734d2e1c3",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          7.287724433256357e-14,
+          2.5436656904062604e-13,
+          5.384939998250016e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "95e98a275920ad3efcab9a8c1c48eb437d2165b2d9fe57ea5023ffa635799a3f",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.879528650772233e-12,
+          4.508755348242577e-12,
+          1.0,
+          1.3887944613766301e-11
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "9c42005a4093d488740f276bd5722af7066969e3baf6917abd5c676a282e8c71",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.4637784257268138e-12,
+          2.1297852804275097e-12,
+          1.0,
+          1.29177994256241e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "b6763e33344e6d6228f8b7a8c8cfd5a53af52c03e9654838b4984f12d0a2be2b",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.279209923760627e-15,
+          1.0,
+          6.431393774746635e-14,
+          1.266416662428502e-14
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "b7d5b22c7a603819bbeb384e0bc5ad245761c0b4a681304bf1c136dff4376a6a",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          4.420228560345768e-14,
+          1.5428111533547645e-13,
+          6.914400150527522e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "c667f7fc9235db843c6c2310b09c11df78c7215f668a094796dc47496dab0030",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 1.7014133324860525,
+        "probabilities": [
+          0.8175744414329529,
+          1.312393305141768e-09,
+          0.18242551386356354,
+          1.2451643272015644e-08
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "da3ebaa06214eb7549b6ddf18590a9357612a67f8278d3650902e882bf6b0997",
+        "family": "ag_news",
+        "target": 0,
+        "prediction": 3,
+        "correct": 0,
+        "nll": 28.250000040762576,
+        "probabilities": [
+          5.384939998250016e-13,
+          1.62611098224923e-14,
+          1.5428111533547645e-13,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "dc0b560d6476731ab695ca1ae09d4210b4bc46fd39df3097ca7e43ac3d7cb9e5",
+        "family": "ag_news",
+        "target": 3,
+        "prediction": 2,
+        "correct": 0,
+        "nll": 27.375000048168875,
+        "probabilities": [
+          1.6586784029604118e-12,
+          4.1937956471276017e-13,
+          1.0,
+          1.29177994256241e-12
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "e89e28813dd4f5ecb902463218661559cf6108f7e075b823bfd124348d7aae1d",
+        "family": "ag_news",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          8.258073180356443e-14,
+          1.0,
+          4.1937956471276017e-13,
+          1.9810088085995409e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      },
+      {
+        "identity": "f00b8f5eee650e77604c8eee76416cc42e98ae60e8706f20ed8ae7b0bb200540",
+        "family": "ag_news",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0815941892117209e-11,
+          3.266131668507727e-13,
+          1.0,
+          3.266131668507727e-13
+        ],
+        "seed": 8201,
+        "episode": 2
+      }
+    ],
+    "cost": {
+      "text_input_tokens": 82056,
+      "image_tokens": 0,
+      "output_tokens": 176,
+      "samples": 0,
+      "verifier_calls": 0,
+      "forward_calls": 304,
+      "backward_calls": 128,
+      "optimizer_steps": 32,
+      "wall_seconds": 52.03272876283154,
+      "peak_allocated_mib": 7893.77197265625,
+      "peak_reserved_mib": 8302.0,
+      "process_gpu_mib": 8932.0,
+      "events": 337
+    }
+  },
+  "payload_sha256": "242086648783194cf5e8aec0ac6eb271243f5f44bfecb76b5e32b7282bfa9e10"
+}

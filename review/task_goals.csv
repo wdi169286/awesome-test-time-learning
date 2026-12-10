@@ -21,3 +21,13 @@ t3vf,Visual-feedback adaptation,distribution adaptation,Predicted and attained v
 vane,Shadow-prompt adaptation,distribution adaptation,Live-policy visual pairs,Candidate validation before prompt commitment,Candidate actions beyond observed-policy validation
 ttvla,Progress-feedback updates,policy improvement,Interaction progress from an evaluator,Feedback-based policy optimization,Independent completion and recovery
 evolvevla,Continual feedback learning,policy improvement,Delayed progress evaluations,Policy learning and temporal credit assignment,Live outcomes after policy-induced distribution change
+doctolora,Amortized context distillation,context assimilation,Document activations and source-distillation supervision,Generated LoRA weights used without original document,Later document questions and chunk/rank composition
+texttolora,Description-conditioned specialization,task induction,Natural-language task description,Source-trained hypernetwork generates task adapter,Held-out task descriptions under declared source preparation
+dynamic_eval,Sequential dynamic evaluation,distribution adaptation,Previously scored text segments,Gradient-fitted sequence parameters,Predict-before-update next-segment likelihood
+difftpt,Diffusion-augmented prompt tuning,distribution adaptation,Generated and ordinary views with similarity filtering,Entropy-fitted prompts change class scores,Original-query classification with declared generator access
+promptalign,Proxy-source distribution alignment,distribution adaptation,Unlabeled views and fixed source-token statistics,Multimodal prompts optimized by entropy and moment alignment,Query classification with proxy-source preparation recorded
+dmn,DMN-ZS,distribution adaptation,Pseudo-labeled test history and text anchors,Dynamic memory readout,Zero-shot stream classification
+dmn,DMN-TF,distribution adaptation,Static labeled supports plus dynamic test history,Frozen projections and separate memory reads,Few-shot classification with preserved support access
+dmn,DMN trained few-shot,distribution adaptation,Labeled support and test history,Supervised projection fitting plus static/dynamic memory,Few-shot classification under trained readout
+dpe,Dual prototype evolution,distribution adaptation,Confidence-ranked visual history and textual prototypes,Prototype residual updates with entropy and cross-modal alignment,Persistent-state classification on the declared class set
+fgttl,Future-gain token adaptation,distribution adaptation,Generated responses and predictive-entropy trajectories,Selected-token entropy updates with gain weighting and adaptive temperature,Online target-stream task performance with persistent LoRA parameters

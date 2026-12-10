@@ -1,21 +1,21 @@
-study,setting,contrast,effect_pp,ci95_low_pp,ci95_high_pp,seeds_or_orders,paired_units
-E1,Held-out relations,Preparation × update interaction,9.348958333333334,7.083333333333333,11.680013020833334,3,160
-E2 language,Qwen3-1.7B,Contextual update − frozen ICL,0.0,-5.972222222222222,5.208333333333334,3,30
-E2 language,Qwen3-0.6B,Contextual update − frozen ICL,-2.013888888888889,-5.763888888888889,1.8767361111111172,3,30
-E2 visual,"Pet · ViT-B/32 · erased adaptation, intact query",TPT − frozen query,-6.266666666666667,-9.0,-3.3333333333333335,3,500
-E2 visual,"Pet · RN50 · erased adaptation, intact query",TPT − frozen query,-6.0,-9.0,-3.2,3,500
-E3,TDA · collection change · ABBA phase 1 · current probe,Retain − reset,-2.8000000000000003,-5.1,-0.7000000000000001,5,200
-E4 language,Fresh queries · verified feedback,Updated − frozen single,-3.125,-13.28125,7.03125,3,128
-E4 language,Fresh queries · verified feedback,Updated − logit memory,2.34375,-6.770833333333333,11.71875,3,128
-E4 language,Shifted queries · verified feedback,Updated − frozen single,10.9375,-1.5625,24.21875,3,128
-E4 language,Shifted queries · verified feedback,Updated − logit memory,14.583333333333334,2.604166666666667,26.5625,3,128
-E4 visual,Fresh queries · verified feedback,Updated − frozen single,18.489583333333336,10.9375,26.5625,3,128
-E4 visual,Fresh queries · verified feedback,Updated − logit memory,2.34375,-6.770833333333333,11.979166666666668,3,128
-E4 visual,Shifted queries · verified feedback,Updated − frozen single,20.3125,13.28125,28.90625,3,128
-E4 visual,Shifted queries · verified feedback,Updated − logit memory,7.552083333333333,-3.3854166666666665,18.489583333333336,3,128
-E4 robot,VideoUnmaskSwap,Residual update − base policy,-2.666666666666667,-12.0,6.666666666666667,3,50
-E4 robot,VideoUnmaskSwap,Residual update − frozen-centered search,3.3333333333333335,-4.0,11.333333333333332,3,50
-E4 robot,PickHighlight,Residual update − base policy,-1.3333333333333335,-13.333333333333334,8.666666666666668,3,50
-E4 robot,PickHighlight,Residual update − frozen-centered search,-4.0,-14.000000000000002,6.666666666666667,3,50
-E4 visual,Fresh queries · verified feedback,Updated − frozen context,4.6875,-5.46875,15.625,3,128
-E4 visual,Shifted queries · verified feedback,Updated − frozen context,14.84375,4.947916666666666,25.0,3,128
+study,setting,contrast,effect_pp,ci95_low_pp,ci95_high_pp,seeds_or_orders,paired_units,sd_pp
+E1,Held-out relations,Preparation × update interaction,9.348958333333334,7.083333333333333,11.680013020833334,3,160,0.33222267766075697
+E2 language,Qwen3-1.7B,Contextual update − frozen ICL,0.0,-5.972222222222222,5.208333333333334,3,30,2.7322660517925
+E2 language,Qwen3-0.6B,Contextual update − frozen ICL,-2.013888888888889,-5.763888888888889,1.8767361111111172,3,30,0.9394270318381029
+E2 visual,"Pet · ViT-B/32 · erased adaptation, intact query",TPT − frozen query,-6.266666666666667,-9.0,-3.3333333333333335,3,500,0.4618802153517011
+E2 visual,"Pet · RN50 · erased adaptation, intact query",TPT − frozen query,-6.0,-9.0,-3.2,3,500,0.6928203230275511
+E3,TDA · collection change · ABBA phase 1 · current probe,Retain − reset,-2.8000000000000003,-5.1,-0.7000000000000001,5,200,0.8366600265340757
+E4 language,Fresh queries · verified feedback,Updated − frozen single,-3.125,-13.28125,7.03125,3,128,0.0
+E4 language,Fresh queries · verified feedback,Updated − logit memory,2.34375,-6.770833333333333,11.71875,3,128,3.58013726168425
+E4 language,Shifted queries · verified feedback,Updated − frozen single,10.9375,-1.5625,24.21875,3,128,1.3531646934131853
+E4 language,Shifted queries · verified feedback,Updated − logit memory,14.583333333333334,2.604166666666667,26.5625,3,128,3.9322054350368494
+E4 visual,Fresh queries · verified feedback,Updated − frozen single,18.489583333333336,10.9375,26.5625,3,128,3.5228513693928862
+E4 visual,Fresh queries · verified feedback,Updated − logit memory,2.34375,-6.770833333333333,11.979166666666668,3,128,3.58013726168425
+E4 visual,Shifted queries · verified feedback,Updated − frozen single,20.3125,13.28125,28.90625,3,128,4.133986423538423
+E4 visual,Shifted queries · verified feedback,Updated − logit memory,7.552083333333333,-3.3854166666666665,18.489583333333336,3,128,4.302789490067267
+E4 robot,VideoUnmaskSwap,Residual update − base policy,-2.666666666666667,-12.0,6.666666666666667,3,50,3.0550504633038935
+E4 robot,VideoUnmaskSwap,Residual update − frozen-centered search,3.3333333333333335,-4.0,11.333333333333332,3,50,3.0550504633038935
+E4 robot,PickHighlight,Residual update − base policy,-1.3333333333333335,-13.333333333333334,8.666666666666668,3,50,5.033222956847166
+E4 robot,PickHighlight,Residual update − frozen-centered search,-4.0,-14.000000000000002,6.666666666666667,3,50,4.0
+E4 visual,Fresh queries · verified feedback,Updated − frozen context,4.6875,-5.46875,15.625,3,128,3.58013726168425
+E4 visual,Shifted queries · verified feedback,Updated − frozen context,14.84375,4.947916666666666,25.0,3,128,6.394806853025352

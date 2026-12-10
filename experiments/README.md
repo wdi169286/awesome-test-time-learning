@@ -9,12 +9,13 @@ update production across language, vision–language and action interfaces.
 | E2 · Evidence validity | Vary support identifiability and adaptation/query visual evidence | [Language](../code/ch8_study/e2_language.py) · [Vision](../code/ch8_study/e2_vision.py) | [Result index](../results/README.md#e1e4-paired-effects) |
 | E3 · State applicability | Cross collection and output-codebook changes, with reset, retention, routing and returning probes | [Streams](../code/ch8_study/e3.py) | [Result index](../results/README.md#e1e4-paired-effects) |
 | E4 · Feedback and action | Compare selection, experience reuse and updating on fresh instances, shifts and live robot trials | [Feedback](../code/ch8_study/e4.py) · [Robot](../code/ch8_study/e4_robot.py) | [Result index](../results/README.md#e1e4-paired-effects) |
-| E5A · Producer transfer | Apply initial and evolved producers to common reset learners under source-only admission gates | [Producer test](../code/ch8_study/followup_v2/study.py) | [E5A records](../results/README.md#e5a-producer-transfer) |
+| E5A · Evidence-generator transfer | Exchange initial/evolved supervision on reset learners, crossing reference source and feedback | [Generator study](../code/registered_studies/supplement_v3/study.py) | [E5A records](../results/README.md#e5a-evidence-generator-transfer) |
 
 ## Protocols and assets
 
 - [E1–E4 settings](protocols/e1_e4.json) specify cohorts, seeds, update budgets and endpoints.
-- [E5A visual settings](protocols/e5a_vision_selected.json) specify evolution and student-transfer budgets.
+- [Reliability and generator-transfer settings](protocols/evidence_reliability_and_generator_transfer.json) specify the three-seed AG News/TREC/VSR study.
+- [Additional VSR cohort](protocols/e5a_vision_selected.json) specifies the seed-7201 observations.
 - [Cohort records](cohorts/) identify disjoint development, adaptation and evaluation examples.
 - [Official source commits](official_sources.lock.json) and [model identities](model_assets.lock.json) bind external implementations and weights.
 - [Cohorts and parameter settings](amendments.md) describe the settings attached to released observations.
@@ -30,7 +31,13 @@ from the repository root.
 python -m pip install -r requirements-replay.txt
 python scripts/validate_repository.py
 python scripts/replay_results.py
+python scripts/replay_reliability.py
+python scripts/replay_e5a.py
 ```
 
 [Results](../results/README.md) links quantitative summaries to their source
 records. [Released cohorts](STATUS.md) lists the observations included here.
+
+The [reliability implementation](../code/registered_studies/supplement_v3/study.py)
+uses the same frozen code and cohort bindings as the E5A records. Each released
+unit retains its probabilities, targets, update ledger and payload fingerprint.

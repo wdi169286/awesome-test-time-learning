@@ -1,0 +1,23 @@
+{
+  "version": "ttl-evidence-recursion-v3-r2-20261207",
+  "seeds": [8201, 8202, 8203],
+  "data_seed": 91001,
+  "vision_split": {"adaptation_families": ["vertical", "contact", "depth", "containment"], "source_families": ["vertical", "contact"], "new_families": ["depth", "containment"], "contact_relations": ["touching", "attached to", "connected to", "against", "off", "detached from"], "selection": "metadata availability and image independence before model inference"},
+  "models": {
+    "language": {"model": "Qwen/Qwen3-4B", "revision": "1cfa9a7208912126459214e8b04321603b3df60c"},
+    "vision": {"model": "Qwen/Qwen2.5-VL-3B-Instruct", "revision": "66285546d2b821cf421d4f5eb2576359d3770cd3"}
+  },
+  "datasets": {
+    "ag_news": {"repo": "fancyzhx/ag_news", "revision": "eb185aade064a813bc0b7f42de02595523103ca4"},
+    "trec": {"repo": "SetFit/TREC-QC", "revision": "0a34640b3cac3affef6f0abdfb81e3d0ecffcf92"},
+    "vsr": {"repo": "cambridgeltl/vsr_random", "revision": "b2053328fafdd018ff56cf1dfa9643caaa4e69b8"}
+  },
+  "optimizer": {"lr_grid": [0.00005, 0.0001], "steps": 32, "batch": 4, "lora_rank": 8, "lora_alpha": 8, "lora_dropout": 0, "target_modules": ["q_proj", "v_proj"], "gradient_clip": 1, "weight_decay": 0, "betas": [0.9, 0.999], "eps": 1e-8},
+  "interface": {"max_tokens": 8192, "min_pixels": 50176, "max_pixels": 50176, "thinking": false, "training_loss": "full-vocabulary answer-token cross entropy", "prediction": "constrained answer-token probabilities", "context_examples": 16, "retrieval_examples": 4},
+  "admission": {"support": 64, "query": 64, "minimum_above_chance": 0.15, "minimum_visual_advantage": 0.05, "selection": "minimum development query NLL among declared finite-update recipes", "positive_update_gain_required": false},
+  "A": {"episodes": 8, "support": 16, "query": 32, "qualities": ["clean", "partial", "uninformative", "misleading"], "arms": ["frozen", "context_all", "retrieval4", "update_only", "update_context"], "steps": [0, 8, 32], "primary_step": 32},
+  "B": {"rounds": 4, "source_per_round": 128, "source_total": 512, "source_batch": 4, "steps_per_round": 32, "producer_checkpoints": [0, 32, 64, 128], "references": ["initial", "current"], "feedback": ["verified", "corrupted"], "candidates": 4, "sampling_temperature": 1.0, "corruption_fraction": 0.25, "groups": ["same", "new"], "episodes_per_group": 4, "support": 16, "query": 32, "student_steps": [0, 8, 32], "probe_conditions": [[0, false], [0, true], [32, false], [64, false], [128, false], [128, true]], "primary_producer_step": 128, "primary_student_step": 32, "primary_history": false, "feedback_selection": "first verifier-accepted sampled answer, otherwise sample plurality with lowest-label tie", "source_feedback_only": true, "query_feedback": false},
+  "statistics": {"report": "mean plus/minus sample SD", "sd_ddof": 1, "independent_unit": "evolution or adaptation seed", "hierarchy": "query mean within episode, equal episode mean within group, seed mean and sample SD", "differences": "pair within seed and episode before computing seed SD", "pool_modalities": false, "primary_endpoints": ["accuracy", "NLL"], "secondary": ["support accuracy", "label confusion", "conditional correction", "conditional regression", "source competence", "cost"]},
+  "resources": {"minimum_free_gib": 16, "minimum_gpu_free_mib": 26000, "persist_student_weights": false, "persist_producer_weights_and_optimizer": true, "preserve_all_query_records": true, "checkpoint_budget_gib": 6},
+  "goal_map": {"G1": ["existing E1 recall", "existing E3 robot memory"], "G2": ["existing E1 support-defined rules", "existing E2 support identifiability"], "G3": ["A evidence reliability", "B same/new task transfer"], "G4": ["existing E4 policy feedback", "B feedback-selected evidence recursion"]}
+}

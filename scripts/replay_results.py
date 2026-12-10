@@ -84,7 +84,7 @@ for split in ['fresh','shift']:
  for _ in range(3000):
   seeds=rng.choice([0,1,2],3,replace=True);rng.choice([0],1,replace=True);q=rng.integers(0,128,128)
   samples.append(delta[seeds][:,q].mean())
- got={'mean':float(delta.mean()),'ci95':np.quantile(samples,[.025,.975]).tolist(),'seeds':3,'queries_per_seed':128}
+ got={'mean':float(delta.mean()),'seed_sd':float(delta.mean(axis=1).std(ddof=1)),'ci95':np.quantile(samples,[.025,.975]).tolist(),'seeds':3,'queries_per_seed':128}
  exp=(.046875,[-.0546875,.15625])if split=='fresh'else(.1484375,[.049479166666666664,.25])
  np.testing.assert_allclose([got['mean'],*got['ci95']],[exp[0],*exp[1]],atol=1e-12,rtol=0)
  out.append({'contrast':'E4 updated-minus-context/'+split,**got})
@@ -96,6 +96,8 @@ for row, result in zip(published, out, strict=True):
  np.testing.assert_allclose(
   [float(row['effect_pp']), float(row['ci95_low_pp']), float(row['ci95_high_pp'])],
   [100*result['mean'], 100*result['ci95'][0], 100*result['ci95'][1]], atol=1e-12, rtol=0)
+ if row.get('sd_pp'):
+  np.testing.assert_allclose(float(row['sd_pp']),100*result['seed_sd'],atol=1e-12,rtol=0)
  assert int(row['seeds_or_orders']) == result['seeds']
  assert int(row['paired_units']) == result.get('units', result.get('queries_per_seed'))
 (R/'replay_output').mkdir(exist_ok=True)

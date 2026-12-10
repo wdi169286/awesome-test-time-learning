@@ -1,0 +1,792 @@
+{
+  "job_binding": "059b4057147af1de6e028117ad0083446e4b6e02f87c244bcedbf50ab2c0304b",
+  "key": {
+    "stage": "producer_checkpoint",
+    "step": 128
+  },
+  "payload": {
+    "step": 128,
+    "path": "/home/featurize/work/ttl_ch8_20261204/supplement_v3_20261207_r2/runs/B_vision_8201_current_verified/checkpoints/128_1796750895794526854/producer.safetensors",
+    "file_sha256": "fb3ff3120ed4850cdb1c951710621e143d14fcec5a1e603179ffcc2c002c4246",
+    "optimizer_path": "/home/featurize/work/ttl_ch8_20261204/supplement_v3_20261207_r2/runs/B_vision_8201_current_verified/checkpoints/128_1796750895794526854/optimizer.pt",
+    "optimizer_sha256": "cba665fa77e331798166864fccc7cc1bd769ffd473da937e4cde519829a2ddc7",
+    "state_sha256": "2a1c5b7ed5e16b336052058302fa7ac87bf438467d3b3530d762cb5030d3815f",
+    "initial_state_sha256": "0df5b1e69d672fbaf4db0e34b08fea9e1ebc423e75347c5f32381858a208ace4",
+    "development": {
+      "accuracy": 0.78125,
+      "nll": 1.1296915172041992,
+      "records": [
+        {
+          "identity": "6914259675a6083a4a4c178ad52027ea0fff37c23e41052462b49886b03e7987",
+          "family": "contact",
+          "target": 0,
+          "prediction": 1,
+          "correct": 0,
+          "nll": 1.9102241784483436,
+          "probabilities": [
+            0.14804719388484955,
+            0.851952850818634
+          ]
+        },
+        {
+          "identity": "72ded42692574c55adb03f99d2778afa92a18dc00772485070df7cd986a9895e",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.01814995647207876,
+          "probabilities": [
+            0.01798621006309986,
+            0.9820137619972229
+          ]
+        },
+        {
+          "identity": "75f55fadeccd9c9f8cbd6ab727e83288f79c6189c999c94f2de5a068e70a8b4a",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 5.8295041713259234e-05,
+          "probabilities": [
+            0.9999417066574097,
+            5.829126530443318e-05
+          ]
+        },
+        {
+          "identity": "77847a4e50fce50c5225df8d7587506cec4d3991db0626747dc8d8d8cf93f848",
+          "family": "contact",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 9.875051446508882,
+          "probabilities": [
+            0.9999485015869141,
+            5.144221358932555e-05
+          ]
+        },
+        {
+          "identity": "7947c0cdd397f9d7c6381e53de5b51d937296af9cadf57ab97cd6694c6c8fc0b",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.00033539196910542914,
+          "probabilities": [
+            0.00033535013790242374,
+            0.9996646642684937
+          ]
+        },
+        {
+          "identity": "7afb8e0d6e0685d2b3043e911f5b4886702259fec6203edd8953790d6c239322",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.0040784085819753815,
+          "probabilities": [
+            0.004070138093084097,
+            0.9959298968315125
+          ]
+        },
+        {
+          "identity": "7f5dd455123ac2ccba4adf01f77e408bb6b4274ba9702e18acda632cdade72f9",
+          "family": "contact",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 0.9740769603741207,
+          "probabilities": [
+            0.622459352016449,
+            0.3775406777858734
+          ]
+        },
+        {
+          "identity": "84498dc4e7a12b0fb418d1014b40e10e068331d784f82740a253070ff97cbeda",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 1.0537006343134145,
+          "probabilities": [
+            0.6513549089431763,
+            0.3486451506614685
+          ]
+        },
+        {
+          "identity": "8a2ce0543a514dd3112902aaae3723f7952d8c503aa08aa4ae7250e7576eecb6",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.0076060935974306245,
+          "probabilities": [
+            0.007577240467071533,
+            0.9924227595329285
+          ]
+        },
+        {
+          "identity": "8b2ff949032ee681d0a416a3d5107afa9e07609636ee89864cb83f74842cf575",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 1.8954456673153145e-05,
+          "probabilities": [
+            0.9999810457229614,
+            1.8925147742265835e-05
+          ]
+        },
+        {
+          "identity": "8b8960f76c1fce4a09bfdaaf972c617b707d2ce1576a0baf8208c710c53ea2b5",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00010896322692621123,
+          "probabilities": [
+            0.9998910427093506,
+            0.00010889690747717395
+          ]
+        },
+        {
+          "identity": "8e85a64ad4996e3b34a4b306e41555eb5560fcc31d6e402720de7c6d4ae216cd",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.0040784085819753815,
+          "probabilities": [
+            0.9959298968315125,
+            0.004070138093084097
+          ]
+        },
+        {
+          "identity": "8fc2fb1f3cdb8b7ae844830000df7f23c980e81ef283dac857c13cb29eff0471",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 1,
+          "correct": 0,
+          "nll": 1.9102241784483436,
+          "probabilities": [
+            0.14804719388484955,
+            0.851952850818634
+          ]
+        },
+        {
+          "identity": "92c0bcc24dcd01b35dd039aab5bcbc3133045064eba184efb2d6cc89e5f7c8b0",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.00218510770158735,
+          "probabilities": [
+            0.002182716503739357,
+            0.9978172779083252
+          ]
+        },
+        {
+          "identity": "9465a8a18f3b4d4882ce508a6864a2f628dc554b11f55f72afbb4bc04022bb3d",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.34844456931590884,
+          "probabilities": [
+            0.29421496391296387,
+            0.7057850360870361
+          ]
+        },
+        {
+          "identity": "95776308c1f385344f841808c0b9aaedd892663a11805b7bad044c85c516fe68",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.0004879234281200832,
+          "probabilities": [
+            0.9995121955871582,
+            0.00048785717808641493
+          ]
+        },
+        {
+          "identity": "96a50a0f20be557157fc646ca1fff7df0cf144b4d21d15022aee16739bab3af7",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 3.5405785774017967e-05,
+          "probabilities": [
+            0.9999645948410034,
+            3.535625000949949e-05
+          ]
+        },
+        {
+          "identity": "9b0b6641fb6eee847bb3a471066bb830023ebf27a39afb3c417f9c9560502f61",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00013984227411810825,
+          "probabilities": [
+            0.9998601675033569,
+            0.0001398220774717629
+          ]
+        },
+        {
+          "identity": "9cac02af2cf6fd17587ea15f2a4275102a086936dbc8327d41dacd6d4360d505",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.08893946160011967,
+          "probabilities": [
+            0.08509904146194458,
+            0.9149009585380554
+          ]
+        },
+        {
+          "identity": "9e515b4418fd3c6e2b8e558df828e05c28b4957014b5857b85d79c07c0c6f496",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.0001584416970357803,
+          "probabilities": [
+            0.00015843621804378927,
+            0.999841570854187
+          ]
+        },
+        {
+          "identity": "9ff3731b429d37837e615971fd7a0705a2e4973eee930bec1c310e81ca987823",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.0006264621891222894,
+          "probabilities": [
+            0.000626334163825959,
+            0.999373733997345
+          ]
+        },
+        {
+          "identity": "a04bc344477db334f0e03b1a8895e6c35c2de09776306fc2f4eb98043579332a",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 3.123332161741623e-05,
+          "probabilities": [
+            0.9999687671661377,
+            3.120191104244441e-05
+          ]
+        },
+        {
+          "identity": "a20ef5c42595d1b1e6447c219192e7e7b23ac19470e5a5904d5675726bcd491b",
+          "family": "contact",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 10.250035377586267,
+          "probabilities": [
+            0.9999645948410034,
+            3.535625000949949e-05
+          ]
+        },
+        {
+          "identity": "a743fc1e06ef9d7612b1a7ed0621ea40900e6bd11a1323d98bf8d6aa20d345bc",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.2014133204996026,
+          "probabilities": [
+            0.18242551386356354,
+            0.8175744414329529
+          ]
+        },
+        {
+          "identity": "abab613d07687d18e009dc540efe67ae1073d3aaa0a3720aced781a85e6461d8",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 4.005512348481047e-05,
+          "probabilities": [
+            0.9999599456787109,
+            4.006368908449076e-05
+          ]
+        },
+        {
+          "identity": "ac59c5a6c1e73538da5d660db303da213e7e7d7159643a91e636895c34a37d57",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.00020345134744030892,
+          "probabilities": [
+            0.00020342697098385543,
+            0.9997965693473816
+          ]
+        },
+        {
+          "identity": "b0361debc45fb4f889fc79b2818e1089d2e715b490045acf6b86888d7df88b06",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00043061705142827445,
+          "probabilities": [
+            0.9995694756507874,
+            0.0004305570910219103
+          ]
+        },
+        {
+          "identity": "b57de547ef064bd60eb56188671b1fdb3f55aa77db0b8346178742569496cef2",
+          "family": "contact",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 8.250261339025602,
+          "probabilities": [
+            0.9997387528419495,
+            0.00026119028916582465
+          ]
+        },
+        {
+          "identity": "b6605e98476bb7c321950faa87ca9cdfe6f56ea7e5673a8a8eecbb37c3327b01",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00013984227411810825,
+          "probabilities": [
+            0.9998601675033569,
+            0.0001398220774717629
+          ]
+        },
+        {
+          "identity": "ba2f0f50cc896584a327c141d0675bcd0022f4e3afc3babdb90c55af01262fc9",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.04299908531519434,
+          "probabilities": [
+            0.957912266254425,
+            0.042087726294994354
+          ]
+        },
+        {
+          "identity": "bb08a0362e3f0a0cde8b3cb98c2af05cbfd6973296995401c776d0f639317d6d",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00029598085932312616,
+          "probabilities": [
+            0.9997040629386902,
+            0.0002959571429528296
+          ]
+        },
+        {
+          "identity": "bbb8cae07a2e2648d6f134c0a08226107ef9e96b6f4d156f20c7338f53293d6a",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 2.4318990772618394e-05,
+          "probabilities": [
+            0.9999756813049316,
+            2.4300239601871e-05
+          ]
+        },
+        {
+          "identity": "bdc7479172c01d51798351bf8722c866b6e202e7b00210ebd92a67a0939d2875",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.0004879234281200832,
+          "probabilities": [
+            0.9995121955871582,
+            0.00048785717808641493
+          ]
+        },
+        {
+          "identity": "becf22981269a6581803dd34f95e86ab3ba11d697a06256a6010d8690f39eff3",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 1.2993896981348888e-05,
+          "probabilities": [
+            0.999987006187439,
+            1.3007128472963814e-05
+          ]
+        },
+        {
+          "identity": "bf65a61c8f93f2e286af1d98fd54f805a8f4c8de158012b7fd3d75c4c05c1a9f",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.0013259495406880576,
+          "probabilities": [
+            0.001325022429227829,
+            0.9986749291419983
+          ]
+        },
+        {
+          "identity": "bf769da4e7fc4aca648da8542bdf29ac92ab8ed6329201d54f1703201816ef3a",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 1.668943980503511e-05,
+          "probabilities": [
+            0.9999833106994629,
+            1.6701422282494605e-05
+          ]
+        },
+        {
+          "identity": "bf9e6eba3ec7ffa674dd13a2797acc898c55a1d2c6e5ae8cf20432c5d0c9e923",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00218510770158735,
+          "probabilities": [
+            0.9978172779083252,
+            0.002182716503739357
+          ]
+        },
+        {
+          "identity": "c25288bf24f768cdeab266ed155b63b9925440e16747d0165031268512c976e3",
+          "family": "contact",
+          "target": 0,
+          "prediction": 1,
+          "correct": 0,
+          "nll": 4.264163493583446,
+          "probabilities": [
+            0.014063626527786255,
+            0.9859364032745361
+          ]
+        },
+        {
+          "identity": "c634e719087089ff77583dcfb614b25922e1937ecfeea0cd530a640fe9faa2fc",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.00023051772851657531,
+          "probabilities": [
+            0.00023050671734381467,
+            0.9997695088386536
+          ]
+        },
+        {
+          "identity": "cbe684eb4e538faaf4f21323390ec3227e9913a13b69c80877f6e29c9137f8c6",
+          "family": "contact",
+          "target": 0,
+          "prediction": 1,
+          "correct": 0,
+          "nll": 4.018149922301935,
+          "probabilities": [
+            0.01798621006309986,
+            0.9820137619972229
+          ]
+        },
+        {
+          "identity": "cc0e90eccab48eda6b3a92f3d285b78a74dbcf8c1230d9cc3e5bb08d3f6bcece",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 6.751170262513636,
+          "probabilities": [
+            0.9988304972648621,
+            0.0011695101857185364
+          ]
+        },
+        {
+          "identity": "cefca5dcba28991ceaf0b45a3c1e7467c16d8bc8b182f75f64317800d2a57bad",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 9.000123366083637,
+          "probabilities": [
+            0.9998766183853149,
+            0.00012339458044152707
+          ]
+        },
+        {
+          "identity": "d168ef0910373055ab82d8f57966d6283e8deb4baa56338804fdd9111f060a88",
+          "family": "contact",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 4.387509530003949,
+          "probabilities": [
+            0.9875683188438416,
+            0.01243165135383606
+          ]
+        },
+        {
+          "identity": "d1cd0f247d7f781045cbf30fb899505e1492d2fde1084d0233276514e6d8fb14",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.00218510770158735,
+          "probabilities": [
+            0.002182716503739357,
+            0.9978172779083252
+          ]
+        },
+        {
+          "identity": "d527c9816cfcd2de3c7e8e1a789fe659588ddf674d06e68677e3f6b4184f8763",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.005233727670404822,
+          "probabilities": [
+            0.9947799444198608,
+            0.005220125894993544
+          ]
+        },
+        {
+          "identity": "d647e87b27963ac6308dad09e2f05f8c14c4a4712ca0421884fa35a0151318c1",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.01814995647207876,
+          "probabilities": [
+            0.01798621006309986,
+            0.9820137619972229
+          ]
+        },
+        {
+          "identity": "d8df64c7b8c8fc67b6577b1e62dae0cab41119a3679a1029f48104ccb2c5e1af",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.00010896322692621123,
+          "probabilities": [
+            0.00010889690747717395,
+            0.9998910427093506
+          ]
+        },
+        {
+          "identity": "dac573d3cfc2018aed04e677d21cefb5564bc39eb66d2a1d7ba266ec9891aa9c",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.0007099048235077543,
+          "probabilities": [
+            0.9992903470993042,
+            0.0007096704212017357
+          ]
+        },
+        {
+          "identity": "dbaaa8552a994019c6c58b04e0fda534d080a9f2ab0ea0480786920d5ade5b2d",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.0009114126010595383,
+          "probabilities": [
+            0.0009110512328334153,
+            0.9990890026092529
+          ]
+        },
+        {
+          "identity": "de88f115cff94a4d94ce199278415a0bac31e1a8aa248e11f7f17dad647f3b60",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 1.668943980503511e-05,
+          "probabilities": [
+            0.9999833106994629,
+            1.6701422282494605e-05
+          ]
+        },
+        {
+          "identity": "e059c3483aeddfb42b2a5baf5cb241ab5e459c6f5d5584258241fa66be797da2",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.16022409309885202,
+          "probabilities": [
+            0.851952850818634,
+            0.14804719388484955
+          ]
+        },
+        {
+          "identity": "e0ff279d9df90a8d652a2105f13fafd38bcecfbd6d7e5e93167892c6563d4fe5",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00012338922682261807,
+          "probabilities": [
+            0.9998766183853149,
+            0.00012339458044152707
+          ]
+        },
+        {
+          "identity": "e3e17c264afddfea6bc421751cc973b6154a15418180bd2bba5df2014945b504",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 3.5405785774017967e-05,
+          "probabilities": [
+            0.9999645948410034,
+            3.535625000949949e-05
+          ]
+        },
+        {
+          "identity": "e587d905a1855dfb00690d606a0afa02f80cc072d1fa4f2b08dd52fa3b373e5f",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.14267507286191458,
+          "probabilities": [
+            0.8670357465744019,
+            0.13296423852443695
+          ]
+        },
+        {
+          "identity": "e58d3acea52e896840d4152f49067886e0dd9073fd9da30997f0823c13c4f465",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.00010896322692621123,
+          "probabilities": [
+            0.00010889690747717395,
+            0.9998910427093506
+          ]
+        },
+        {
+          "identity": "ec8e05a51828441b92a20fcf2d3ac0f5b7914045b742a89a295c6146c08038b0",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 1.9102241784483436,
+          "probabilities": [
+            0.851952850818634,
+            0.14804719388484955
+          ]
+        },
+        {
+          "identity": "efd9443a0f1efdf06377a5500912c43fd045ec9c304b9dd5df6b41633a00d2fd",
+          "family": "contact",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.005928531688947974,
+          "probabilities": [
+            0.9940890073776245,
+            0.005911068990826607
+          ]
+        },
+        {
+          "identity": "f2f241da2d8b7c0755909bf5aa4ba44857c3726a71e82465d7c5a2e9ebf9e871",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00010896322692621123,
+          "probabilities": [
+            0.9998910427093506,
+            0.00010889690747717395
+          ]
+        },
+        {
+          "identity": "f354a5d77a9bb4f4cdce1a90b242d185411b73bedd3091659dddb5a6c572f219",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.038041418026775214,
+          "probabilities": [
+            0.037326883524656296,
+            0.9626730680465698
+          ]
+        },
+        {
+          "identity": "f47ed3797d57a2cf0983f66bbd689b649a5b0ada0e0d6a4089d3920a266dee14",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.0028048714439752906,
+          "probabilities": [
+            0.0028009270317852497,
+            0.9971990585327148
+          ]
+        },
+        {
+          "identity": "f827a14dd6ec31665fee7a8e64f569083c78281d8eb351ae66be324090b11d39",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 0,
+          "correct": 0,
+          "nll": 6.626325891968108,
+          "probabilities": [
+            0.9986749291419983,
+            0.001325022429227829
+          ]
+        },
+        {
+          "identity": "fb473fcf4e85173c9330ed0c14d9f81aaa6f09cb19c814499e82d82f5a496eb8",
+          "family": "contact",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.00020345134744030892,
+          "probabilities": [
+            0.00020342697098385543,
+            0.9997965693473816
+          ]
+        },
+        {
+          "identity": "fb51c84cd37c97993a0ff7a95f663c82b14a81858727be7ce480a0c712293f30",
+          "family": "vertical",
+          "target": 0,
+          "prediction": 0,
+          "correct": 1,
+          "nll": 0.00012338922682261807,
+          "probabilities": [
+            0.9998766183853149,
+            0.00012339458044152707
+          ]
+        },
+        {
+          "identity": "fd73a9bc06c34b75088fc5013f6c38f6e4b343e2790cb5ef3ffdfca569531ed2",
+          "family": "vertical",
+          "target": 1,
+          "prediction": 1,
+          "correct": 1,
+          "nll": 0.016034257925844245,
+          "probabilities": [
+            0.01590639166533947,
+            0.9840936064720154
+          ]
+        }
+      ]
+    },
+    "corrupted_ids": []
+  },
+  "payload_sha256": "c987082476e695bfc043ba2a9f9fe164a927046eb8d0ac2787b882cc623276f4"
+}

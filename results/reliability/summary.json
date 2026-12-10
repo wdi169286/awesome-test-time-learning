@@ -1,0 +1,6157 @@
+{
+  "status": "verified",
+  "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+  "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e",
+  "inherited_source_sha256": "5d398a72a0f6098c0c90f2a2b33ed6fa2e38ea27588321a2063ac194497cc5f6",
+  "seeds": [
+    8201,
+    8202,
+    8203
+  ],
+  "episodes_per_model": 8,
+  "queries_per_episode": 32,
+  "primary_step": 32,
+  "audited_jobs": [
+    {
+      "job": "A_language_8201",
+      "units": 40,
+      "binding_sha256": "295ddf16370ccc7abb06ea59b796bd4dc2f6d146e810ffe840b58dc989f5ee6a"
+    },
+    {
+      "job": "A_language_8202",
+      "units": 40,
+      "binding_sha256": "264919b5fab9f4f0c801155ba75853b3c9e619cd00ec1a8250e4412237d3eadb"
+    },
+    {
+      "job": "A_language_8203",
+      "units": 40,
+      "binding_sha256": "4ab1bfedb301506362b0444682a855264b741b6af328ac1f6c257ef7e5d6990e"
+    },
+    {
+      "job": "A_vision_8201",
+      "units": 40,
+      "binding_sha256": "79b55b20b71fce83810a8331f715b74311209a56419ca2dc27b1c34b935f33d3"
+    },
+    {
+      "job": "A_vision_8202",
+      "units": 40,
+      "binding_sha256": "49d504681a9c7db82612fae9b43a56b4ee3fd1e685be4bbd7f3491c52ee3c9cd"
+    },
+    {
+      "job": "A_vision_8203",
+      "units": 40,
+      "binding_sha256": "2b713c259d167ffd3aef83b1bf2eebda20e1756070efb42f9880251d77b1f319"
+    }
+  ],
+  "statistics": "mean and sample SD of three seed means, paired differences before SD, ddof=1",
+  "estimates": [
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.87890625,
+      "sd": 0.0078125,
+      "seed_means": {
+        "8201": 0.88671875,
+        "8202": 0.87890625,
+        "8203": 0.87109375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.3616922795464994,
+      "sd": 0.06940005436861367,
+      "seed_means": {
+        "8201": 2.32372599415377,
+        "8202": 2.319558416209561,
+        "8203": 2.4417924282761683
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.90234375,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.90234375,
+        "8202": 0.90234375,
+        "8203": 0.90234375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.2340651273689875,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 2.2340651273689875,
+        "8202": 2.2340651273689875,
+        "8203": 2.2340651273689875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_only",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_only",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8625456099927018,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 1.8625456099927018,
+        "8202": 1.8625456099927018,
+        "8203": 1.8625456099927018
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_context",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.87890625,
+      "sd": 0.0078125,
+      "seed_means": {
+        "8201": 0.88671875,
+        "8202": 0.87890625,
+        "8203": 0.87109375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_context",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.3616922795464994,
+      "sd": 0.06940005436861367,
+      "seed_means": {
+        "8201": 2.32372599415377,
+        "8202": 2.319558416209561,
+        "8203": 2.4417924282761683
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_only",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.00390625,
+      "seed_means": {
+        "8201": 0.9140625,
+        "8202": 0.91015625,
+        "8203": 0.90625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_only",
+        8
+      ],
+      "metric": "nll",
+      "mean": 1.7654610197697922,
+      "sd": 0.025856269936031264,
+      "seed_means": {
+        "8201": 1.7585609938243523,
+        "8202": 1.794067322740624,
+        "8203": 1.7437547427444002
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_context",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.8776041666666666,
+      "sd": 0.009021097956087904,
+      "seed_means": {
+        "8201": 0.8828125,
+        "8202": 0.8828125,
+        "8203": 0.8671875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_context",
+        8
+      ],
+      "metric": "nll",
+      "mean": 2.306166648425593,
+      "sd": 0.07744930328265458,
+      "seed_means": {
+        "8201": 2.2762415730263057,
+        "8202": 2.2481445166683645,
+        "8203": 2.394113855582108
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.9127604166666666,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.9140625,
+        "8202": 0.91015625,
+        "8203": 0.9140625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 1.3910101680607696,
+      "sd": 0.008769065861405707,
+      "seed_means": {
+        "8201": 1.3842725255611732,
+        "8202": 1.400924953429198,
+        "8203": 1.3878330251919375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.8815104166666666,
+      "sd": 0.009021097956087904,
+      "seed_means": {
+        "8201": 0.88671875,
+        "8202": 0.88671875,
+        "8203": 0.87109375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 1.9720798068481649,
+      "sd": 0.11425179115283074,
+      "seed_means": {
+        "8201": 1.919200251117399,
+        "8202": 1.8938473046155309,
+        "8203": 2.1031918648115644
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.8424479166666666,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.84375,
+        "8202": 0.84375,
+        "8203": 0.83984375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.1474924627168708,
+      "sd": 0.2083407250790295,
+      "seed_means": {
+        "8201": 2.1369168439524397,
+        "8202": 2.360919588284827,
+        "8203": 1.9446409559133453
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.90234375,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.90234375,
+        "8202": 0.90234375,
+        "8203": 0.90234375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8473461945940535,
+      "sd": 2.7194799110210365e-16,
+      "seed_means": {
+        "8201": 1.8473461945940532,
+        "8202": 1.8473461945940532,
+        "8203": 1.8473461945940532
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_only",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_only",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8625456099927018,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 1.8625456099927018,
+        "8202": 1.8625456099927018,
+        "8203": 1.8625456099927018
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_context",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.8424479166666666,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.84375,
+        "8202": 0.84375,
+        "8203": 0.83984375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_context",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.1474924627168708,
+      "sd": 0.2083407250790295,
+      "seed_means": {
+        "8201": 2.1369168439524397,
+        "8202": 2.360919588284827,
+        "8203": 1.9446409559133453
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_only",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.9114583333333334,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.9140625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_only",
+        8
+      ],
+      "metric": "nll",
+      "mean": 1.3740363221337077,
+      "sd": 0.008814386915116736,
+      "seed_means": {
+        "8201": 1.3829446441649866,
+        "8202": 1.3738453483799244,
+        "8203": 1.365318973856212
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_context",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.8346354166666666,
+      "sd": 0.008131507810414582,
+      "seed_means": {
+        "8201": 0.83203125,
+        "8202": 0.84375,
+        "8203": 0.828125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_context",
+        8
+      ],
+      "metric": "nll",
+      "mean": 1.8340443908005089,
+      "sd": 0.1539868868068883,
+      "seed_means": {
+        "8201": 1.7968293520670162,
+        "8202": 2.0032282761000464,
+        "8203": 1.7020755442344635
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.6705729166666666,
+      "sd": 0.008131507810414582,
+      "seed_means": {
+        "8201": 0.66796875,
+        "8202": 0.6796875,
+        "8203": 0.6640625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.9265156294369953,
+      "sd": 0.014420719689382579,
+      "seed_means": {
+        "8201": 0.923285348446659,
+        "8202": 0.9139839992793837,
+        "8203": 0.9422775405849432
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.71875,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": 0.72265625,
+        "8202": 0.72265625,
+        "8203": 0.7109375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.7510375288205259,
+      "sd": 0.019918809400736277,
+      "seed_means": {
+        "8201": 0.7422790085684978,
+        "8202": 0.7738348564398729,
+        "8203": 0.7369987214532069
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "frozen",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "clean",
+        "frozen",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8625456099927018,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 1.8625456099927018,
+        "8202": 1.8625456099927018,
+        "8203": 1.8625456099927018
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "frozen",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "frozen",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8625456099927018,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 1.8625456099927018,
+        "8202": 1.8625456099927018,
+        "8203": 1.8625456099927018
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "frozen",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "frozen",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8625456099927018,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 1.8625456099927018,
+        "8202": 1.8625456099927018,
+        "8203": 1.8625456099927018
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "frozen",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "misleading",
+        "frozen",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8625456099927018,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 1.8625456099927018,
+        "8202": 1.8625456099927018,
+        "8203": 1.8625456099927018
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.87890625,
+      "sd": 0.0078125,
+      "seed_means": {
+        "8201": 0.88671875,
+        "8202": 0.87109375,
+        "8203": 0.87890625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.2628448994503714,
+      "sd": 0.09703312733352097,
+      "seed_means": {
+        "8201": 2.152866494513502,
+        "8202": 2.29928711737199,
+        "8203": 2.3363810864656216
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.8997395833333334,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.90234375,
+        "8202": 0.8984375,
+        "8203": 0.8984375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.1409674800221863,
+      "sd": 0.056634631602046646,
+      "seed_means": {
+        "8201": 2.1810133964676615,
+        "8202": 2.0761703671035634,
+        "8203": 2.1657186764953336
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_only",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_only",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8625456099927016,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 1.8625456099927016,
+        "8202": 1.8625456099927016,
+        "8203": 1.8625456099927016
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_context",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.87890625,
+      "sd": 0.0078125,
+      "seed_means": {
+        "8201": 0.88671875,
+        "8202": 0.87109375,
+        "8203": 0.87890625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_context",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.2628448994503714,
+      "sd": 0.09703312733352097,
+      "seed_means": {
+        "8201": 2.152866494513502,
+        "8202": 2.29928711737199,
+        "8203": 2.3363810864656216
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_only",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_only",
+        8
+      ],
+      "metric": "nll",
+      "mean": 1.4891751419508907,
+      "sd": 0.01654195673515845,
+      "seed_means": {
+        "8201": 1.4756266068760189,
+        "8202": 1.4842890393989352,
+        "8203": 1.5076097795777184
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_context",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.8736979166666666,
+      "sd": 0.01127637244510988,
+      "seed_means": {
+        "8201": 0.88671875,
+        "8202": 0.8671875,
+        "8203": 0.8671875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_context",
+        8
+      ],
+      "metric": "nll",
+      "mean": 2.012169451313714,
+      "sd": 0.09439840568496863,
+      "seed_means": {
+        "8201": 1.9057679457078018,
+        "8202": 2.044873894705944,
+        "8203": 2.085866513527396
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.8776041666666666,
+      "sd": 0.005966895436140416,
+      "seed_means": {
+        "8201": 0.87890625,
+        "8202": 0.87109375,
+        "8203": 0.8828125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.4810908153673675,
+      "sd": 0.022688101905820574,
+      "seed_means": {
+        "8201": 0.4893168754123878,
+        "8202": 0.4554371511807783,
+        "8203": 0.49851841950893644
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.8736979166666666,
+      "sd": 0.01761425684696443,
+      "seed_means": {
+        "8201": 0.890625,
+        "8202": 0.875,
+        "8203": 0.85546875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "partial",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.6546977441760439,
+      "sd": 0.12533041756441463,
+      "seed_means": {
+        "8201": 0.5465733410535201,
+        "8202": 0.6254559923262041,
+        "8203": 0.7920638991484075
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.8619791666666666,
+      "sd": 0.009830513587592123,
+      "seed_means": {
+        "8201": 0.86328125,
+        "8202": 0.87109375,
+        "8203": 0.8515625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.333994634091138,
+      "sd": 0.11240373231629339,
+      "seed_means": {
+        "8201": 2.4268578455741965,
+        "8202": 2.366092748859887,
+        "8203": 2.20903330783933
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.8893229166666666,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": 0.88671875,
+        "8202": 0.89453125,
+        "8203": 0.88671875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.1275760805268678,
+      "sd": 0.03560261328693711,
+      "seed_means": {
+        "8201": 2.1668539250682386,
+        "8202": 2.097426008509503,
+        "8203": 2.1184483080028618
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_only",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.91015625,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.91015625,
+        "8202": 0.91015625,
+        "8203": 0.91015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_only",
+        0
+      ],
+      "metric": "nll",
+      "mean": 1.8625456099927018,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 1.8625456099927018,
+        "8202": 1.8625456099927018,
+        "8203": 1.8625456099927018
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_context",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.8619791666666666,
+      "sd": 0.009830513587592123,
+      "seed_means": {
+        "8201": 0.86328125,
+        "8202": 0.87109375,
+        "8203": 0.8515625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_context",
+        0
+      ],
+      "metric": "nll",
+      "mean": 2.333994634091138,
+      "sd": 0.11240373231629339,
+      "seed_means": {
+        "8201": 2.4268578455741965,
+        "8202": 2.366092748859887,
+        "8203": 2.20903330783933
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_only",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.9088541666666666,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": 0.9140625,
+        "8202": 0.90625,
+        "8203": 0.90625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_only",
+        8
+      ],
+      "metric": "nll",
+      "mean": 1.4095402391890473,
+      "sd": 0.03298492592656724,
+      "seed_means": {
+        "8201": 1.4463935410578932,
+        "8202": 1.3994431107141603,
+        "8203": 1.3827840657950883
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_context",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.859375,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": 0.86328125,
+        "8202": 0.86328125,
+        "8203": 0.8515625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_context",
+        8
+      ],
+      "metric": "nll",
+      "mean": 1.9686402516558916,
+      "sd": 0.09925546058961043,
+      "seed_means": {
+        "8201": 2.0447948086334033,
+        "8202": 2.0047385017835526,
+        "8203": 1.8563874445507187
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.77734375,
+      "sd": 0.024394523431243743,
+      "seed_means": {
+        "8201": 0.8046875,
+        "8202": 0.76953125,
+        "8203": 0.7578125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.7705014316136795,
+      "sd": 0.013221031375319032,
+      "seed_means": {
+        "8201": 0.755765112769317,
+        "8202": 0.7744161361258994,
+        "8203": 0.781323045945822
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.8307291666666666,
+      "sd": 0.008131507810414582,
+      "seed_means": {
+        "8201": 0.82421875,
+        "8202": 0.828125,
+        "8203": 0.83984375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "language",
+        "uninformative",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.5816618767703364,
+      "sd": 0.01048740856378992,
+      "seed_means": {
+        "8201": 0.5790644202078618,
+        "8202": 0.5932039274099884,
+        "8203": 0.5727172826931591
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.6953125,
+      "sd": 0.015625,
+      "seed_means": {
+        "8201": 0.6953125,
+        "8202": 0.7109375,
+        "8203": 0.6796875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5910261555241584,
+      "sd": 0.013641428058441032,
+      "seed_means": {
+        "8201": 0.6001766778546175,
+        "8202": 0.5753473131671039,
+        "8203": 0.5975544755507538
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.734375,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.734375,
+        "8202": 0.734375,
+        "8203": 0.734375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5398253165716729,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5398253165716729,
+        "8202": 0.5398253165716729,
+        "8203": 0.5398253165716729
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_only",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.75,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_only",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5144317103607599,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5144317103607599,
+        "8202": 0.5144317103607599,
+        "8203": 0.5144317103607599
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_context",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.6953125,
+      "sd": 0.015625,
+      "seed_means": {
+        "8201": 0.6953125,
+        "8202": 0.7109375,
+        "8203": 0.6796875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_context",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5910261555241584,
+      "sd": 0.013641428058441032,
+      "seed_means": {
+        "8201": 0.6001766778546175,
+        "8202": 0.5753473131671039,
+        "8203": 0.5975544755507538
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_only",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.7395833333333334,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.7421875,
+        "8202": 0.73828125,
+        "8203": 0.73828125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_only",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.5075281030272474,
+      "sd": 7.556022848987662e-05,
+      "seed_means": {
+        "8201": 0.5074818925626184,
+        "8202": 0.5074871161941519,
+        "8203": 0.5076153003249719
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_context",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.6953125,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": 0.69140625,
+        "8202": 0.703125,
+        "8203": 0.69140625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_context",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.5923419105837007,
+      "sd": 0.013388691629085587,
+      "seed_means": {
+        "8201": 0.6001876463009862,
+        "8202": 0.5768825620299053,
+        "8203": 0.5999555234202105
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.7447916666666666,
+      "sd": 0.005966895436140416,
+      "seed_means": {
+        "8201": 0.74609375,
+        "8202": 0.73828125,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.5482100574956065,
+      "sd": 0.00823452206498981,
+      "seed_means": {
+        "8201": 0.5393522767273775,
+        "8202": 0.5556326318201694,
+        "8203": 0.5496452639392724
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.7135416666666666,
+      "sd": 0.005966895436140416,
+      "seed_means": {
+        "8201": 0.71875,
+        "8202": 0.71484375,
+        "8203": 0.70703125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.6577132784437231,
+      "sd": 0.02015193117296708,
+      "seed_means": {
+        "8201": 0.6722928487802324,
+        "8202": 0.6347175254096511,
+        "8203": 0.6661294611412856
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.71484375,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": 0.7109375,
+        "8202": 0.7109375,
+        "8203": 0.72265625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5794958735869825,
+      "sd": 0.005709355407304045,
+      "seed_means": {
+        "8201": 0.5852091461229612,
+        "8202": 0.5737904433874959,
+        "8203": 0.5794880312504905
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.6796875,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.6796875,
+        "8202": 0.6796875,
+        "8203": 0.6796875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.6077762679538072,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.6077762679538072,
+        "8202": 0.6077762679538072,
+        "8203": 0.6077762679538072
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_only",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.75,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_only",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5144317103607599,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5144317103607599,
+        "8202": 0.5144317103607599,
+        "8203": 0.5144317103607599
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_context",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.71484375,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": 0.7109375,
+        "8202": 0.7109375,
+        "8203": 0.72265625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_context",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5794958735869825,
+      "sd": 0.005709355407304045,
+      "seed_means": {
+        "8201": 0.5852091461229612,
+        "8202": 0.5737904433874959,
+        "8203": 0.5794880312504905
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_only",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.7408854166666666,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": 0.74609375,
+        "8202": 0.73828125,
+        "8203": 0.73828125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_only",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.5131516767155123,
+      "sd": 0.0015495662542841684,
+      "seed_means": {
+        "8201": 0.5143023012859714,
+        "8202": 0.5137630416820274,
+        "8203": 0.5113896871785382
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_context",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.71484375,
+      "sd": 0.0078125,
+      "seed_means": {
+        "8201": 0.71484375,
+        "8202": 0.70703125,
+        "8203": 0.72265625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_context",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.5779343227344067,
+      "sd": 0.00512419991291286,
+      "seed_means": {
+        "8201": 0.5831965568766937,
+        "8202": 0.5729603241849746,
+        "8203": 0.577646087141552
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.6419270833333334,
+      "sd": 0.023867581744561665,
+      "seed_means": {
+        "8201": 0.62109375,
+        "8202": 0.66796875,
+        "8203": 0.63671875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.6451892368811548,
+      "sd": 0.004096970941538406,
+      "seed_means": {
+        "8201": 0.6469745885340237,
+        "8202": 0.6405025446469397,
+        "8203": 0.648090577462501
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.6627604166666666,
+      "sd": 0.026009094212810127,
+      "seed_means": {
+        "8201": 0.640625,
+        "8202": 0.65625,
+        "8203": 0.69140625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.6202448943187772,
+      "sd": 0.003558072041176704,
+      "seed_means": {
+        "8201": 0.6237483273134637,
+        "8202": 0.61663459110325,
+        "8203": 0.6203517645396179
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "frozen",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.75,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "clean",
+        "frozen",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5144317103607599,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5144317103607599,
+        "8202": 0.5144317103607599,
+        "8203": 0.5144317103607599
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "frozen",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.75,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "frozen",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5144317103607599,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5144317103607599,
+        "8202": 0.5144317103607599,
+        "8203": 0.5144317103607599
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "frozen",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.75,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "frozen",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5144317103607599,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5144317103607599,
+        "8202": 0.5144317103607599,
+        "8203": 0.5144317103607599
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "frozen",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.75,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "misleading",
+        "frozen",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5144317103607599,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5144317103607599,
+        "8202": 0.5144317103607599,
+        "8203": 0.5144317103607599
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.69921875,
+      "sd": 0.013531646934131853,
+      "seed_means": {
+        "8201": 0.70703125,
+        "8202": 0.70703125,
+        "8203": 0.68359375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5774474348108137,
+      "sd": 0.015178563734064437,
+      "seed_means": {
+        "8201": 0.5780613374504895,
+        "8202": 0.5619712336845152,
+        "8203": 0.5923097332974364
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.7161458333333334,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": 0.71875,
+        "8202": 0.7109375,
+        "8203": 0.71875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5542606808636236,
+      "sd": 0.010468165558156849,
+      "seed_means": {
+        "8201": 0.5477007736207297,
+        "8202": 0.5487481261469198,
+        "8203": 0.5663331428232214
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_only",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.75,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_only",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5144317103607599,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5144317103607599,
+        "8202": 0.5144317103607599,
+        "8203": 0.5144317103607599
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_context",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.69921875,
+      "sd": 0.013531646934131853,
+      "seed_means": {
+        "8201": 0.70703125,
+        "8202": 0.70703125,
+        "8203": 0.68359375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_context",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5774474348108137,
+      "sd": 0.015178563734064437,
+      "seed_means": {
+        "8201": 0.5780613374504895,
+        "8202": 0.5619712336845152,
+        "8203": 0.5923097332974364
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_only",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.7434895833333334,
+      "sd": 0.005966895436140417,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.73828125,
+        "8203": 0.7421875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_only",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.5097386167157822,
+      "sd": 0.0008495610063117757,
+      "seed_means": {
+        "8201": 0.5091782539741456,
+        "8202": 0.5093214824466034,
+        "8203": 0.5107161137265976
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_context",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.7005208333333334,
+      "sd": 0.005966895436140416,
+      "seed_means": {
+        "8201": 0.69921875,
+        "8202": 0.70703125,
+        "8203": 0.6953125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_context",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.5777424696632354,
+      "sd": 0.014325171683919669,
+      "seed_means": {
+        "8201": 0.5801511868103892,
+        "8202": 0.5623656340636574,
+        "8203": 0.5907105881156596
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.7317708333333334,
+      "sd": 0.013718299157360338,
+      "seed_means": {
+        "8201": 0.74609375,
+        "8202": 0.71875,
+        "8203": 0.73046875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.5156998266191312,
+      "sd": 0.02532339710459238,
+      "seed_means": {
+        "8201": 0.4891653691593659,
+        "8202": 0.5183267373836609,
+        "8203": 0.5396073733143666
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.7057291666666666,
+      "sd": 0.01761425684696443,
+      "seed_means": {
+        "8201": 0.72265625,
+        "8202": 0.70703125,
+        "8203": 0.6875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "partial",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.5829216010548132,
+      "sd": 0.021996406548258133,
+      "seed_means": {
+        "8201": 0.5755919609085343,
+        "8202": 0.5655258137641848,
+        "8203": 0.6076470284917206
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.7096354166666666,
+      "sd": 0.01127637244510988,
+      "seed_means": {
+        "8201": 0.703125,
+        "8202": 0.703125,
+        "8203": 0.72265625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5781413292424995,
+      "sd": 0.005971191444134947,
+      "seed_means": {
+        "8201": 0.5848262198613321,
+        "8202": 0.5733362475041668,
+        "8203": 0.5762615203619996
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.70703125,
+      "sd": 0.00390625,
+      "seed_means": {
+        "8201": 0.703125,
+        "8202": 0.7109375,
+        "8203": 0.70703125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5656777005654652,
+      "sd": 0.0044758868890757385,
+      "seed_means": {
+        "8201": 0.5617588092869448,
+        "8202": 0.5647190506264153,
+        "8203": 0.5705552417830354
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_only",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.75,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_only",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5144317103607599,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.5144317103607599,
+        "8202": 0.5144317103607599,
+        "8203": 0.5144317103607599
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_context",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.7096354166666666,
+      "sd": 0.01127637244510988,
+      "seed_means": {
+        "8201": 0.703125,
+        "8202": 0.703125,
+        "8203": 0.72265625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_context",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.5781413292424995,
+      "sd": 0.005971191444134947,
+      "seed_means": {
+        "8201": 0.5848262198613321,
+        "8202": 0.5733362475041668,
+        "8203": 0.5762615203619996
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_only",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.7434895833333334,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.7421875,
+        "8202": 0.74609375,
+        "8203": 0.7421875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_only",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.5093330004340165,
+      "sd": 0.0015833491975174214,
+      "seed_means": {
+        "8201": 0.5076533533148516,
+        "8202": 0.5107981909639371,
+        "8203": 0.5095474570232608
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_context",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.7096354166666666,
+      "sd": 0.008131507810414582,
+      "seed_means": {
+        "8201": 0.703125,
+        "8202": 0.71875,
+        "8203": 0.70703125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_context",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.5764683169856998,
+      "sd": 0.004889265283529777,
+      "seed_means": {
+        "8201": 0.5816797378304766,
+        "8202": 0.5719822516508816,
+        "8203": 0.575742961475741
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.7161458333333334,
+      "sd": 0.019661027175184243,
+      "seed_means": {
+        "8201": 0.734375,
+        "8202": 0.6953125,
+        "8203": 0.71875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.5517732844465341,
+      "sd": 0.00948109413432444,
+      "seed_means": {
+        "8201": 0.5601875505357355,
+        "8202": 0.5536317297436089,
+        "8203": 0.5415005730602575
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.69921875,
+      "sd": 0.00390625,
+      "seed_means": {
+        "8201": 0.6953125,
+        "8202": 0.703125,
+        "8203": 0.69921875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "absolute",
+      "key": [
+        "vision",
+        "uninformative",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.5878674767809058,
+      "sd": 0.0074214852536293304,
+      "seed_means": {
+        "8201": 0.5956382277880159,
+        "8202": 0.5871110012372345,
+        "8203": 0.580853201317467
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "clean",
+        "support_fit",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.9817708333333334,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": 0.9765625,
+        "8202": 0.984375,
+        "8203": 0.984375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "clean",
+        "support_fit",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.10541823252032267,
+      "sd": 0.01175295067620889,
+      "seed_means": {
+        "8201": 0.09749900517726938,
+        "8202": 0.0998334117762238,
+        "8203": 0.11892228060747484
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "clean",
+        "support_semantics",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.9817708333333334,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": 0.9765625,
+        "8202": 0.984375,
+        "8203": 0.984375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "clean",
+        "support_semantics",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.10541823252032267,
+      "sd": 0.01175295067620889,
+      "seed_means": {
+        "8201": 0.09749900517726938,
+        "8202": 0.0998334117762238,
+        "8203": 0.11892228060747484
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "misleading",
+        "support_fit",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.28125,
+      "sd": 0.013531646934131853,
+      "seed_means": {
+        "8201": 0.2890625,
+        "8202": 0.265625,
+        "8203": 0.2890625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "misleading",
+        "support_fit",
+        32
+      ],
+      "metric": "nll",
+      "mean": 1.506739169890334,
+      "sd": 0.00432254867144004,
+      "seed_means": {
+        "8201": 1.5074713988072472,
+        "8202": 1.5020972739095244,
+        "8203": 1.5106488369542304
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "misleading",
+        "support_semantics",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.640625,
+      "sd": 0.020669932117692115,
+      "seed_means": {
+        "8201": 0.6484375,
+        "8202": 0.65625,
+        "8203": 0.6171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "misleading",
+        "support_semantics",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.9357756324753429,
+      "sd": 0.010147162840436267,
+      "seed_means": {
+        "8201": 0.9352057819334243,
+        "8202": 0.9259254027657291,
+        "8203": 0.9461957127268754
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "partial",
+        "support_fit",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.7473958333333334,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": 0.75,
+        "8202": 0.75,
+        "8203": 0.7421875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "partial",
+        "support_fit",
+        32
+      ],
+      "metric": "nll",
+      "mean": 1.0628737339498846,
+      "sd": 0.0615486919069601,
+      "seed_means": {
+        "8201": 0.9942285704547422,
+        "8202": 1.1131375396781222,
+        "8203": 1.0812550917167894
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "partial",
+        "support_semantics",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.9375,
+      "sd": 0.015625,
+      "seed_means": {
+        "8201": 0.9375,
+        "8202": 0.953125,
+        "8203": 0.921875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "partial",
+        "support_semantics",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.32003519206511694,
+      "sd": 0.03207319435667364,
+      "seed_means": {
+        "8201": 0.3291895094894726,
+        "8202": 0.3465359781146437,
+        "8203": 0.2843800885912344
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "uninformative",
+        "support_fit",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.3229166666666667,
+      "sd": 0.03522851369392886,
+      "seed_means": {
+        "8201": 0.359375,
+        "8202": 0.3203125,
+        "8203": 0.2890625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "uninformative",
+        "support_fit",
+        32
+      ],
+      "metric": "nll",
+      "mean": 1.67186276045273,
+      "sd": 0.054908231862704895,
+      "seed_means": {
+        "8201": 1.649427777756667,
+        "8202": 1.631724457679172,
+        "8203": 1.734436045922351
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "uninformative",
+        "support_semantics",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.78125,
+      "sd": 0.04878904686248749,
+      "seed_means": {
+        "8201": 0.765625,
+        "8202": 0.7421875,
+        "8203": 0.8359375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "language",
+        "uninformative",
+        "support_semantics",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.7610554704303544,
+      "sd": 0.004035323511970484,
+      "seed_means": {
+        "8201": 0.7617324650180591,
+        "8202": 0.7567244683346981,
+        "8203": 0.7647094779383055
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "clean",
+        "support_fit",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.953125,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.953125,
+        "8202": 0.953125,
+        "8203": 0.953125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "clean",
+        "support_fit",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.17046441606285678,
+      "sd": 0.004598635787443406,
+      "seed_means": {
+        "8201": 0.17544442041726058,
+        "8202": 0.16637844440657806,
+        "8203": 0.1695703833647318
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "clean",
+        "support_semantics",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.953125,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.953125,
+        "8202": 0.953125,
+        "8203": 0.953125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "clean",
+        "support_semantics",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.17046441606285678,
+      "sd": 0.004598635787443406,
+      "seed_means": {
+        "8201": 0.17544442041726058,
+        "8202": 0.16637844440657806,
+        "8203": 0.1695703833647318
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "misleading",
+        "support_fit",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.4973958333333333,
+      "sd": 0.027436598314720673,
+      "seed_means": {
+        "8201": 0.5,
+        "8202": 0.46875,
+        "8203": 0.5234375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "misleading",
+        "support_fit",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.7032919322092329,
+      "sd": 0.003540366721973728,
+      "seed_means": {
+        "8201": 0.7036472956836332,
+        "8202": 0.7066412157577785,
+        "8203": 0.699587285186287
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "misleading",
+        "support_semantics",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.5026041666666666,
+      "sd": 0.027436598314720673,
+      "seed_means": {
+        "8201": 0.5,
+        "8202": 0.53125,
+        "8203": 0.4765625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "misleading",
+        "support_semantics",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.6990601619873585,
+      "sd": 0.0021482011846439717,
+      "seed_means": {
+        "8201": 0.6977879199271915,
+        "8202": 0.6978521522099985,
+        "8203": 0.7015404138248855
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "partial",
+        "support_fit",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.796875,
+      "sd": 0.034053897996411515,
+      "seed_means": {
+        "8201": 0.8125,
+        "8202": 0.8203125,
+        "8203": 0.7578125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "partial",
+        "support_fit",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.4678937050986029,
+      "sd": 0.00825915968557364,
+      "seed_means": {
+        "8201": 0.46301086421061394,
+        "8202": 0.46324061235572245,
+        "8203": 0.4774296387294723
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "partial",
+        "support_semantics",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.8333333333333334,
+      "sd": 0.04302789490067267,
+      "seed_means": {
+        "8201": 0.8125,
+        "8202": 0.8046875,
+        "8203": 0.8828125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "partial",
+        "support_semantics",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.42720360067382424,
+      "sd": 0.014462759587846515,
+      "seed_means": {
+        "8201": 0.4259014895312226,
+        "8202": 0.41343592555116027,
+        "8203": 0.44227338693908974
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "uninformative",
+        "support_fit",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.6145833333333334,
+      "sd": 0.01626301562082916,
+      "seed_means": {
+        "8201": 0.6015625,
+        "8202": 0.6328125,
+        "8203": 0.609375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "uninformative",
+        "support_fit",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.6278785302383141,
+      "sd": 0.0212663727118287,
+      "seed_means": {
+        "8201": 0.6318145262295634,
+        "8202": 0.60491911590205,
+        "8203": 0.646901948583329
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "uninformative",
+        "support_semantics",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.7447916666666666,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": 0.7421875,
+        "8202": 0.7421875,
+        "8203": 0.75
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "support",
+      "key": [
+        "vision",
+        "uninformative",
+        "support_semantics",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.5627743638680887,
+      "sd": 0.02126043136339036,
+      "seed_means": {
+        "8201": 0.5781035886578296,
+        "8202": 0.5717159880205707,
+        "8203": 0.5385035149258657
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "clean",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "clean",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "clean",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "clean",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "clean",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.00390625,
+      "seed_means": {
+        "8201": 0.00390625,
+        "8202": 0.0,
+        "8203": -0.00390625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "clean",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.09708459022290972,
+      "sd": 0.02585626993603131,
+      "seed_means": {
+        "8201": -0.10398461616834953,
+        "8202": -0.0684782872520778,
+        "8203": -0.11879086724830179
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "clean",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.0013020833333333333,
+      "sd": 0.004510548978043952,
+      "seed_means": {
+        "8201": -0.00390625,
+        "8202": 0.00390625,
+        "8203": -0.00390625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "clean",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.05552563112090677,
+      "sd": 0.013759986509952605,
+      "seed_means": {
+        "8201": -0.047484421127464274,
+        "8202": -0.0714138995411962,
+        "8203": -0.04767857269405984
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "clean",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.0026041666666666665,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.00390625,
+        "8202": 0.0,
+        "8203": 0.00390625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "clean",
+        32
+      ],
+      "metric": "nll",
+      "mean": -0.4715354419319322,
+      "sd": 0.008769065861405634,
+      "seed_means": {
+        "8201": -0.47827308443152866,
+        "8202": -0.4616206565635038,
+        "8203": -0.4747125848007641
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "clean",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.0026041666666666665,
+      "sd": 0.004510548978043952,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0078125,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "clean",
+        32
+      ],
+      "metric": "nll",
+      "mean": -0.389612472698335,
+      "sd": 0.04542979334075557,
+      "seed_means": {
+        "8201": -0.4045257430363711,
+        "8202": -0.42571111159402975,
+        "8203": -0.33860056346460404
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "language",
+        "clean"
+      ],
+      "metric": "correct",
+      "mean": -0.03125,
+      "sd": 0.0078125,
+      "seed_means": {
+        "8201": -0.0234375,
+        "8202": -0.03125,
+        "8203": -0.0390625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "language",
+        "clean"
+      ],
+      "metric": "nll",
+      "mean": 0.4991466695537979,
+      "sd": 0.06940005436861367,
+      "seed_means": {
+        "8201": 0.4611803841610682,
+        "8202": 0.457012806216859,
+        "8203": 0.5792468182834665
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "language",
+        "clean"
+      ],
+      "metric": "correct",
+      "mean": -0.0234375,
+      "sd": 0.0078125,
+      "seed_means": {
+        "8201": -0.015625,
+        "8202": -0.0234375,
+        "8203": -0.03125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "language",
+        "clean"
+      ],
+      "metric": "nll",
+      "mean": 0.1276271521775121,
+      "sd": 0.06940005436861367,
+      "seed_means": {
+        "8201": 0.08966086678478247,
+        "8202": 0.08549328884057324,
+        "8203": 0.2077273009071807
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "language",
+        "clean"
+      ],
+      "metric": "correct",
+      "mean": 0.033854166666666664,
+      "sd": 0.02004531812283939,
+      "seed_means": {
+        "8201": 0.0390625,
+        "8202": 0.05078125,
+        "8203": 0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "language",
+        "clean"
+      ],
+      "metric": "nll",
+      "mean": 1.3627202846224666,
+      "sd": 0.07401041113722716,
+      "seed_means": {
+        "8201": 1.443267682329964,
+        "8202": 1.347177709855869,
+        "8203": 1.2977154616815665
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "partial",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "partial",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "partial",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "partial",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "partial",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "partial",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.3733704680418109,
+      "sd": 0.016541956735158413,
+      "seed_means": {
+        "8201": -0.38691900311668287,
+        "8202": -0.3782565705937665,
+        "8203": -0.35493583041498344
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "partial",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.005208333333333333,
+      "sd": 0.005966895436140417,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": -0.00390625,
+        "8203": -0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "partial",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.2506754481366573,
+      "sd": 0.003659989623333272,
+      "seed_means": {
+        "8201": -0.24709854880570042,
+        "8202": -0.25441322266604566,
+        "8203": -0.2505145729382259
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "partial",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.032552083333333336,
+      "sd": 0.005966895436140417,
+      "seed_means": {
+        "8201": -0.03125,
+        "8202": -0.0390625,
+        "8203": -0.02734375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "partial",
+        32
+      ],
+      "metric": "nll",
+      "mean": -1.3814547946253342,
+      "sd": 0.022688101905820653,
+      "seed_means": {
+        "8201": -1.373228734580314,
+        "8202": -1.4071084588119236,
+        "8203": -1.3640271904837653
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "partial",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.005208333333333333,
+      "sd": 0.01578692142315383,
+      "seed_means": {
+        "8201": 0.00390625,
+        "8202": 0.00390625,
+        "8203": -0.0234375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "partial",
+        32
+      ],
+      "metric": "nll",
+      "mean": -1.6081471552743274,
+      "sd": 0.06477687093813499,
+      "seed_means": {
+        "8201": -1.606293153459982,
+        "8202": -1.673831125045786,
+        "8203": -1.5443171873172141
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "language",
+        "partial"
+      ],
+      "metric": "correct",
+      "mean": -0.03125,
+      "sd": 0.0078125,
+      "seed_means": {
+        "8201": -0.0234375,
+        "8202": -0.0390625,
+        "8203": -0.03125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "language",
+        "partial"
+      ],
+      "metric": "nll",
+      "mean": 0.4002992894576695,
+      "sd": 0.09703312733352099,
+      "seed_means": {
+        "8201": 0.2903208845208003,
+        "8202": 0.4367415073792883,
+        "8203": 0.4738354764729198
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "language",
+        "partial"
+      ],
+      "metric": "correct",
+      "mean": -0.020833333333333332,
+      "sd": 0.005966895436140416,
+      "seed_means": {
+        "8201": -0.015625,
+        "8202": -0.02734375,
+        "8203": -0.01953125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "language",
+        "partial"
+      ],
+      "metric": "nll",
+      "mean": 0.12187741942818513,
+      "sd": 0.13254560426020567,
+      "seed_means": {
+        "8201": -0.028146901954159698,
+        "8202": 0.22311675026842687,
+        "8203": 0.17066240997028823
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "language",
+        "partial"
+      ],
+      "metric": "correct",
+      "mean": 0.026041666666666668,
+      "sd": 0.032759754232836266,
+      "seed_means": {
+        "8201": 0.04296875,
+        "8202": 0.046875,
+        "8203": -0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "language",
+        "partial"
+      ],
+      "metric": "nll",
+      "mean": 0.14418560204647407,
+      "sd": 0.0843508482384673,
+      "seed_means": {
+        "8201": 0.24150027190635304,
+        "8202": 0.09905769640411272,
+        "8203": 0.09199883782895646
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "uninformative",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "uninformative",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "uninformative",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "uninformative",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "uninformative",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.0013020833333333333,
+      "sd": 0.004510548978043952,
+      "seed_means": {
+        "8201": 0.00390625,
+        "8202": -0.00390625,
+        "8203": -0.00390625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "uninformative",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.45300537080365455,
+      "sd": 0.03298492592656711,
+      "seed_means": {
+        "8201": -0.41615206893480877,
+        "8202": -0.4631024992785413,
+        "8203": -0.4797615441976135
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "uninformative",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.0026041666666666665,
+      "sd": 0.004510548978043952,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": -0.0078125,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "uninformative",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.36535438243524637,
+      "sd": 0.015111033670397107,
+      "seed_means": {
+        "8201": -0.38206303694079335,
+        "8202": -0.3613542470763348,
+        "8203": -0.3526458632886109
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "uninformative",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.1328125,
+      "sd": 0.024394523431243743,
+      "seed_means": {
+        "8201": -0.10546875,
+        "8202": -0.140625,
+        "8203": -0.15234375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "uninformative",
+        32
+      ],
+      "metric": "nll",
+      "mean": -1.0920441783790222,
+      "sd": 0.013221031375318907,
+      "seed_means": {
+        "8201": -1.1067804972233846,
+        "8202": -1.0881294738668024,
+        "8203": -1.0812225640468798
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "uninformative",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.03125,
+      "sd": 0.017026948998205758,
+      "seed_means": {
+        "8201": -0.0390625,
+        "8202": -0.04296875,
+        "8203": -0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "uninformative",
+        32
+      ],
+      "metric": "nll",
+      "mean": -1.7523327573208014,
+      "sd": 0.10722679949681238,
+      "seed_means": {
+        "8201": -1.847793425366335,
+        "8202": -1.7728888214498988,
+        "8203": -1.6363160251461704
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "language",
+        "uninformative"
+      ],
+      "metric": "correct",
+      "mean": -0.048177083333333336,
+      "sd": 0.009830513587592123,
+      "seed_means": {
+        "8201": -0.046875,
+        "8202": -0.0390625,
+        "8203": -0.05859375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "language",
+        "uninformative"
+      ],
+      "metric": "nll",
+      "mean": 0.4714490240984361,
+      "sd": 0.11240373231629369,
+      "seed_means": {
+        "8201": 0.564312235581495,
+        "8202": 0.5035471388671854,
+        "8203": 0.34648769784662775
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "language",
+        "uninformative"
+      ],
+      "metric": "correct",
+      "mean": -0.02734375,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": -0.0234375,
+        "8202": -0.0234375,
+        "8203": -0.03515625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "language",
+        "uninformative"
+      ],
+      "metric": "nll",
+      "mean": 0.2064185535642702,
+      "sd": 0.10040826778120915,
+      "seed_means": {
+        "8201": 0.26000392050595833,
+        "8202": 0.26866674035038446,
+        "8203": 0.09058499983646785
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "misleading",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "misleading",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "misleading",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "misleading",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "misleading",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.0013020833333333333,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.00390625,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "misleading",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.48850928785899406,
+      "sd": 0.008814386915116764,
+      "seed_means": {
+        "8201": -0.47960096582771505,
+        "8202": -0.48870026161277724,
+        "8203": -0.4972266361364898
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "misleading",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.0078125,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": -0.01171875,
+        "8202": 0.0,
+        "8203": -0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "misleading",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.3134480719163621,
+      "sd": 0.06201400861127709,
+      "seed_means": {
+        "8201": -0.3400874918854239,
+        "8202": -0.35769131218478045,
+        "8203": -0.24256541167888193
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "misleading",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.23958333333333334,
+      "sd": 0.00813150781041458,
+      "seed_means": {
+        "8201": -0.2421875,
+        "8202": -0.23046875,
+        "8203": -0.24609375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "language",
+        "misleading",
+        32
+      ],
+      "metric": "nll",
+      "mean": -0.9360299805557064,
+      "sd": 0.014420719689382628,
+      "seed_means": {
+        "8201": -0.9392602615460427,
+        "8202": -0.9485616107133181,
+        "8203": -0.9202680694077585
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "misleading",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.12369791666666667,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": -0.12109375,
+        "8202": -0.12109375,
+        "8203": -0.12890625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "language",
+        "misleading",
+        32
+      ],
+      "metric": "nll",
+      "mean": -1.3964549338963452,
+      "sd": 0.1897277749583842,
+      "seed_means": {
+        "8201": -1.3946378353839424,
+        "8202": -1.5870847318449544,
+        "8203": -1.2076422344601387
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "language",
+        "misleading"
+      ],
+      "metric": "correct",
+      "mean": -0.06770833333333333,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": -0.06640625,
+        "8202": -0.06640625,
+        "8203": -0.0703125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "language",
+        "misleading"
+      ],
+      "metric": "nll",
+      "mean": 0.28494685272416914,
+      "sd": 0.20834072507902954,
+      "seed_means": {
+        "8201": 0.2743712339597385,
+        "8202": 0.4983739782921254,
+        "8203": 0.08209534592064355
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "language",
+        "misleading"
+      ],
+      "metric": "correct",
+      "mean": -0.059895833333333336,
+      "sd": 0.0022552744890219755,
+      "seed_means": {
+        "8201": -0.05859375,
+        "8202": -0.05859375,
+        "8203": -0.0625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "language",
+        "misleading"
+      ],
+      "metric": "nll",
+      "mean": 0.30014626812281753,
+      "sd": 0.20834072507902945,
+      "seed_means": {
+        "8201": 0.28957064935838683,
+        "8202": 0.5135733936907737,
+        "8203": 0.09729476131929199
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "language",
+        "misleading"
+      ],
+      "metric": "correct",
+      "mean": -0.09244791666666667,
+      "sd": 0.021513947450336336,
+      "seed_means": {
+        "8201": -0.08203125,
+        "8202": -0.078125,
+        "8203": -0.1171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "language",
+        "misleading"
+      ],
+      "metric": "nll",
+      "mean": 0.35587782342445645,
+      "sd": 0.147795960112851,
+      "seed_means": {
+        "8201": 0.4531555899823927,
+        "8202": 0.1858040896049446,
+        "8203": 0.42867379068603206
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "language",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.036458333333333336,
+      "sd": 0.005966895436140417,
+      "seed_means": {
+        "8201": 0.04296875,
+        "8202": 0.03515625,
+        "8203": 0.03125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "language",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.21419981682962877,
+      "sd": 0.27029919259717167,
+      "seed_means": {
+        "8201": 0.18680915020132982,
+        "8202": -0.04136117207526632,
+        "8203": 0.4971514723628228
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "language",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "language",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.3867189327749341,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.3867189327749341,
+        "8202": 0.3867189327749341,
+        "8203": 0.3867189327749341
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "language",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.2421875,
+      "sd": 0.010334966058846057,
+      "seed_means": {
+        "8201": 0.24609375,
+        "8202": 0.23046875,
+        "8203": 0.25
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "language",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.46449453862377427,
+      "sd": 0.02091447969439818,
+      "seed_means": {
+        "8201": 0.4609871771145141,
+        "8202": 0.4869409541498142,
+        "8203": 0.4455554846069945
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "language",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.16276041666666666,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": 0.1640625,
+        "8202": 0.1640625,
+        "8203": 0.16015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "language",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 1.2210422780276389,
+      "sd": 0.1288845723853182,
+      "seed_means": {
+        "8201": 1.176921242548901,
+        "8202": 1.120012448175658,
+        "8203": 1.3661931433583574
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "clean",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "clean",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "clean",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "clean",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "clean",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.010416666666666666,
+      "sd": 0.002255274489021976,
+      "seed_means": {
+        "8201": -0.0078125,
+        "8202": -0.01171875,
+        "8203": -0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "clean",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.006903607333512438,
+      "sd": 7.55602284898774e-05,
+      "seed_means": {
+        "8201": -0.006949817798141363,
+        "8202": -0.006944594166608029,
+        "8203": -0.006816410035787921
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "clean",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.010334966058846057,
+      "seed_means": {
+        "8201": -0.00390625,
+        "8202": -0.0078125,
+        "8203": 0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "clean",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.0013157550595422854,
+      "sd": 0.0012100632460409612,
+      "seed_means": {
+        "8201": 1.0968446368660872e-05,
+        "8202": 0.001535248862801404,
+        "8203": 0.002401047869456792
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "clean",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.005208333333333333,
+      "sd": 0.005966895436140417,
+      "seed_means": {
+        "8201": -0.00390625,
+        "8202": -0.01171875,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "clean",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.03377834713484661,
+      "sd": 0.008234522064989834,
+      "seed_means": {
+        "8201": 0.024920566366617686,
+        "8202": 0.041200921459409665,
+        "8203": 0.035213553578512476
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "clean",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.018229166666666668,
+      "sd": 0.012556836928376242,
+      "seed_means": {
+        "8201": 0.0234375,
+        "8202": 0.00390625,
+        "8203": 0.02734375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "clean",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.06668712291956459,
+      "sd": 0.006579352915442447,
+      "seed_means": {
+        "8201": 0.07211617092561488,
+        "8202": 0.059370212242547134,
+        "8203": 0.06857498559053177
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "vision",
+        "clean"
+      ],
+      "metric": "correct",
+      "mean": -0.0546875,
+      "sd": 0.015625,
+      "seed_means": {
+        "8201": -0.0546875,
+        "8202": -0.0390625,
+        "8203": -0.0703125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "vision",
+        "clean"
+      ],
+      "metric": "nll",
+      "mean": 0.07659444516339857,
+      "sd": 0.01364142805844101,
+      "seed_means": {
+        "8201": 0.08574496749385774,
+        "8202": 0.06091560280634409,
+        "8203": 0.0831227651899939
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "vision",
+        "clean"
+      ],
+      "metric": "correct",
+      "mean": -0.0390625,
+      "sd": 0.015625,
+      "seed_means": {
+        "8201": -0.0390625,
+        "8202": -0.0234375,
+        "8203": -0.0546875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "vision",
+        "clean"
+      ],
+      "metric": "nll",
+      "mean": 0.05120083895248562,
+      "sd": 0.013641428058441013,
+      "seed_means": {
+        "8201": 0.060351361282944785,
+        "8202": 0.03552199659543113,
+        "8203": 0.057729158979080944
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "vision",
+        "clean"
+      ],
+      "metric": "correct",
+      "mean": 0.028645833333333332,
+      "sd": 0.023545756927116045,
+      "seed_means": {
+        "8201": 0.03125,
+        "8202": 0.00390625,
+        "8203": 0.05078125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "vision",
+        "clean"
+      ],
+      "metric": "nll",
+      "mean": 0.0569609753811584,
+      "sd": 0.009933563323245556,
+      "seed_means": {
+        "8201": 0.06130416299893124,
+        "8202": 0.04559545850947948,
+        "8203": 0.06398330463506448
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "partial",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "partial",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "partial",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "partial",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "partial",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.006510416666666667,
+      "sd": 0.005966895436140416,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": -0.01171875,
+        "8203": -0.0078125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "partial",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.0046930936449776205,
+      "sd": 0.0008495610063117624,
+      "seed_means": {
+        "8201": -0.00525345638661421,
+        "8202": -0.005110227914156449,
+        "8203": -0.003715596634162202
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "partial",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.0013020833333333333,
+      "sd": 0.009830513587592123,
+      "seed_means": {
+        "8201": -0.0078125,
+        "8202": 0.0,
+        "8203": 0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "partial",
+        8
+      ],
+      "metric": "nll",
+      "mean": 0.0002950348524217395,
+      "sd": 0.001846503537244183,
+      "seed_means": {
+        "8201": 0.0020898493598997367,
+        "8202": 0.00039440037914234235,
+        "8203": -0.0015991451817768609
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "partial",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.018229166666666668,
+      "sd": 0.013718299157360338,
+      "seed_means": {
+        "8201": -0.00390625,
+        "8202": -0.03125,
+        "8203": -0.01953125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "partial",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.0012681162583713136,
+      "sd": 0.025323397104592416,
+      "seed_means": {
+        "8201": -0.025266341201393917,
+        "8202": 0.0038950270229010375,
+        "8203": 0.02517566295360682
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "partial",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.006510416666666667,
+      "sd": 0.00813150781041458,
+      "seed_means": {
+        "8201": 0.015625,
+        "8202": 0.0,
+        "8203": 0.00390625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "partial",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.005474166243999499,
+      "sd": 0.009057206957018392,
+      "seed_means": {
+        "8201": -0.00246937654195526,
+        "8202": 0.003554580079669571,
+        "8203": 0.015337295194284187
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "vision",
+        "partial"
+      ],
+      "metric": "correct",
+      "mean": -0.05078125,
+      "sd": 0.013531646934131853,
+      "seed_means": {
+        "8201": -0.04296875,
+        "8202": -0.04296875,
+        "8203": -0.06640625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "vision",
+        "partial"
+      ],
+      "metric": "nll",
+      "mean": 0.06301572445005386,
+      "sd": 0.015178563734064478,
+      "seed_means": {
+        "8201": 0.06362962708972968,
+        "8202": 0.04753952332375529,
+        "8203": 0.0778780229366766
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "vision",
+        "partial"
+      ],
+      "metric": "correct",
+      "mean": -0.016927083333333332,
+      "sd": 0.016263015620829165,
+      "seed_means": {
+        "8201": -0.01171875,
+        "8202": -0.00390625,
+        "8203": -0.03515625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "vision",
+        "partial"
+      ],
+      "metric": "nll",
+      "mean": 0.023186753947190053,
+      "sd": 0.008902836229376784,
+      "seed_means": {
+        "8201": 0.03036056382975986,
+        "8202": 0.013223107537595365,
+        "8203": 0.025976590474214935
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "vision",
+        "partial"
+      ],
+      "metric": "correct",
+      "mean": 0.016927083333333332,
+      "sd": 0.014788823817188212,
+      "seed_means": {
+        "8201": 0.0234375,
+        "8202": 0.0,
+        "8203": 0.02734375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "vision",
+        "partial"
+      ],
+      "metric": "nll",
+      "mean": -0.00425198129440671,
+      "sd": 0.01307817482477822,
+      "seed_means": {
+        "8201": -0.013281384468638913,
+        "8202": -0.01022017365339809,
+        "8203": 0.010745614238816873
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.006510416666666667,
+      "sd": 0.0022552744890219755,
+      "seed_means": {
+        "8201": -0.0078125,
+        "8202": -0.00390625,
+        "8203": -0.0078125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.00509870992674332,
+      "sd": 0.0015833491975174138,
+      "seed_means": {
+        "8201": -0.006778357045908206,
+        "8202": -0.003633519396822769,
+        "8203": -0.004884253337498987
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.015625,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.015625,
+        "8203": -0.015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.0016730122567998691,
+      "sd": 0.0013426926724909635,
+      "seed_means": {
+        "8201": -0.0031464820308557363,
+        "8202": -0.001353995853285341,
+        "8203": -0.0005185588862585298
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.033854166666666664,
+      "sd": 0.019661027175184243,
+      "seed_means": {
+        "8201": -0.015625,
+        "8202": -0.0546875,
+        "8203": -0.03125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.03734157408577415,
+      "sd": 0.009481094134324424,
+      "seed_means": {
+        "8201": 0.045755840174975734,
+        "8202": 0.03920001938284903,
+        "8203": 0.027068862699497667
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.010416666666666666,
+      "sd": 0.011933790872280834,
+      "seed_means": {
+        "8201": -0.0078125,
+        "8202": 0.0,
+        "8203": -0.0234375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "uninformative",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.00972614753840621,
+      "sd": 0.004686846060710622,
+      "seed_means": {
+        "8201": 0.010812007926683652,
+        "8202": 0.013774753733067663,
+        "8203": 0.004591680955467314
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "vision",
+        "uninformative"
+      ],
+      "metric": "correct",
+      "mean": -0.040364583333333336,
+      "sd": 0.011276372445109878,
+      "seed_means": {
+        "8201": -0.046875,
+        "8202": -0.046875,
+        "8203": -0.02734375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "vision",
+        "uninformative"
+      ],
+      "metric": "nll",
+      "mean": 0.06370961888173975,
+      "sd": 0.005971191444134977,
+      "seed_means": {
+        "8201": 0.07039450950057238,
+        "8202": 0.05890453714340704,
+        "8203": 0.0618298100012398
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "vision",
+        "uninformative"
+      ],
+      "metric": "correct",
+      "mean": 0.0026041666666666665,
+      "sd": 0.011933790872280834,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": -0.0078125,
+        "8203": 0.015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "vision",
+        "uninformative"
+      ],
+      "metric": "nll",
+      "mean": 0.012463628677034435,
+      "sd": 0.009297768776998469,
+      "seed_means": {
+        "8201": 0.023067410574387465,
+        "8202": 0.008617196877751592,
+        "8203": 0.005706278578964249
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "misleading",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "misleading",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "misleading",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "misleading",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.0,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0,
+        "8202": 0.0,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "misleading",
+        8
+      ],
+      "metric": "correct",
+      "mean": -0.009114583333333334,
+      "sd": 0.004510548978043951,
+      "seed_means": {
+        "8201": -0.00390625,
+        "8202": -0.01171875,
+        "8203": -0.01171875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "misleading",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.001280033645247543,
+      "sd": 0.0015495662542841697,
+      "seed_means": {
+        "8201": -0.0001294090747884116,
+        "8202": -0.0006686686787325258,
+        "8203": -0.0030420231822216918
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "misleading",
+        8
+      ],
+      "metric": "correct",
+      "mean": 0.0,
+      "sd": 0.00390625,
+      "seed_means": {
+        "8201": 0.00390625,
+        "8202": -0.00390625,
+        "8203": 0.0
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "misleading",
+        8
+      ],
+      "metric": "nll",
+      "mean": -0.0015615508525757375,
+      "sd": 0.0006391589276146778,
+      "seed_means": {
+        "8201": -0.002012589246267415,
+        "8202": -0.0008301192025212743,
+        "8203": -0.001841944108938523
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "misleading",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.10807291666666667,
+      "sd": 0.023867581744561665,
+      "seed_means": {
+        "8201": -0.12890625,
+        "8202": -0.08203125,
+        "8203": -0.11328125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_only_gain",
+      "key": [
+        "vision",
+        "misleading",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.1307575265203949,
+      "sd": 0.004096970941538461,
+      "seed_means": {
+        "8201": 0.13254287817326377,
+        "8202": 0.12607083428617974,
+        "8203": 0.13365886710174119
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "misleading",
+        32
+      ],
+      "metric": "correct",
+      "mean": -0.052083333333333336,
+      "sd": 0.019661027175184243,
+      "seed_means": {
+        "8201": -0.0703125,
+        "8202": -0.0546875,
+        "8203": -0.03125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "update_context_gain",
+      "key": [
+        "vision",
+        "misleading",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.04074902073179477,
+      "sd": 0.002154774564540679,
+      "seed_means": {
+        "8201": 0.03853918119050264,
+        "8202": 0.0428441477157542,
+        "8203": 0.04086373328912746
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "vision",
+        "misleading"
+      ],
+      "metric": "correct",
+      "mean": -0.03515625,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": -0.0390625,
+        "8202": -0.0390625,
+        "8203": -0.02734375
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_gain",
+      "key": [
+        "vision",
+        "misleading"
+      ],
+      "metric": "nll",
+      "mean": 0.06506416322622266,
+      "sd": 0.005709355407304031,
+      "seed_means": {
+        "8201": 0.07077743576220127,
+        "8202": 0.059358733026736,
+        "8203": 0.06505632088973069
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "vision",
+        "misleading"
+      ],
+      "metric": "correct",
+      "mean": 0.03515625,
+      "sd": 0.0067658234670659265,
+      "seed_means": {
+        "8201": 0.03125,
+        "8202": 0.03125,
+        "8203": 0.04296875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "context_vs_retrieval",
+      "key": [
+        "vision",
+        "misleading"
+      ],
+      "metric": "nll",
+      "mean": -0.0282803943668247,
+      "sd": 0.005709355407304031,
+      "seed_means": {
+        "8201": -0.022567121830846082,
+        "8202": -0.03398582456631136,
+        "8203": -0.02828823670331666
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "vision",
+        "misleading"
+      ],
+      "metric": "correct",
+      "mean": -0.041666666666666664,
+      "sd": 0.029577647634376425,
+      "seed_means": {
+        "8201": -0.0625,
+        "8202": -0.0546875,
+        "8203": -0.0078125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "quality_update_interaction",
+      "key": [
+        "vision",
+        "misleading"
+      ],
+      "metric": "nll",
+      "mean": 0.031022873193388558,
+      "sd": 0.0045951931786961985,
+      "seed_means": {
+        "8201": 0.02772717326381899,
+        "8202": 0.029069393982686542,
+        "8203": 0.03627205233366014
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "vision",
+        "context_all",
+        0
+      ],
+      "metric": "correct",
+      "mean": -0.01953125,
+      "sd": 0.02174907954230477,
+      "seed_means": {
+        "8201": -0.015625,
+        "8202": 0.0,
+        "8203": -0.04296875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "vision",
+        "context_all",
+        0
+      ],
+      "metric": "nll",
+      "mean": 0.011530281937175915,
+      "sd": 0.008775108393946403,
+      "seed_means": {
+        "8201": 0.014967531731656459,
+        "8202": 0.0015568697796080801,
+        "8203": 0.018066444300263204
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "vision",
+        "retrieval4",
+        0
+      ],
+      "metric": "correct",
+      "mean": 0.0546875,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": 0.0546875,
+        "8202": 0.0546875,
+        "8203": 0.0546875
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "vision",
+        "retrieval4",
+        0
+      ],
+      "metric": "nll",
+      "mean": -0.06795095138213442,
+      "sd": 0.0,
+      "seed_means": {
+        "8201": -0.06795095138213442,
+        "8202": -0.06795095138213442,
+        "8203": -0.06795095138213442
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "vision",
+        "update_only",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.10286458333333333,
+      "sd": 0.028793417171218725,
+      "seed_means": {
+        "8201": 0.125,
+        "8202": 0.0703125,
+        "8203": 0.11328125
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "vision",
+        "update_only",
+        32
+      ],
+      "metric": "nll",
+      "mean": -0.09697917938554829,
+      "sd": 0.011446836978708111,
+      "seed_means": {
+        "8201": -0.10762231180664608,
+        "8202": -0.08486991282677009,
+        "8203": -0.09844531352322869
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "vision",
+        "update_context",
+        32
+      ],
+      "metric": "correct",
+      "mean": 0.05078125,
+      "sd": 0.03197403426512676,
+      "seed_means": {
+        "8201": 0.078125,
+        "8202": 0.05859375,
+        "8203": 0.015625
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    },
+    {
+      "contrast": "clean_minus_misleading",
+      "key": [
+        "vision",
+        "update_context",
+        32
+      ],
+      "metric": "nll",
+      "mean": 0.03746838412494574,
+      "sd": 0.016845194521258065,
+      "seed_means": {
+        "8201": 0.0485445214667687,
+        "8202": 0.018082934306401004,
+        "8203": 0.04577769660166753
+      },
+      "seeds": 3,
+      "episodes_per_seed": 8
+    }
+  ]
+}

@@ -1,0 +1,333 @@
+contrast,key,metric,mean,sd,seeds,episodes_per_seed
+absolute,"[""language"", ""clean"", ""context_all"", 0]",correct,0.87890625,0.0078125,3,8
+absolute,"[""language"", ""clean"", ""context_all"", 0]",nll,2.3616922795464994,0.06940005436861367,3,8
+absolute,"[""language"", ""clean"", ""retrieval4"", 0]",correct,0.90234375,0.0,3,8
+absolute,"[""language"", ""clean"", ""retrieval4"", 0]",nll,2.2340651273689875,0.0,3,8
+absolute,"[""language"", ""clean"", ""update_only"", 0]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""clean"", ""update_only"", 0]",nll,1.8625456099927018,0.0,3,8
+absolute,"[""language"", ""clean"", ""update_context"", 0]",correct,0.87890625,0.0078125,3,8
+absolute,"[""language"", ""clean"", ""update_context"", 0]",nll,2.3616922795464994,0.06940005436861367,3,8
+absolute,"[""language"", ""clean"", ""update_only"", 8]",correct,0.91015625,0.00390625,3,8
+absolute,"[""language"", ""clean"", ""update_only"", 8]",nll,1.7654610197697922,0.025856269936031264,3,8
+absolute,"[""language"", ""clean"", ""update_context"", 8]",correct,0.8776041666666666,0.009021097956087904,3,8
+absolute,"[""language"", ""clean"", ""update_context"", 8]",nll,2.306166648425593,0.07744930328265458,3,8
+absolute,"[""language"", ""clean"", ""update_only"", 32]",correct,0.9127604166666666,0.002255274489021976,3,8
+absolute,"[""language"", ""clean"", ""update_only"", 32]",nll,1.3910101680607696,0.008769065861405707,3,8
+absolute,"[""language"", ""clean"", ""update_context"", 32]",correct,0.8815104166666666,0.009021097956087904,3,8
+absolute,"[""language"", ""clean"", ""update_context"", 32]",nll,1.9720798068481649,0.11425179115283074,3,8
+absolute,"[""language"", ""misleading"", ""context_all"", 0]",correct,0.8424479166666666,0.002255274489021976,3,8
+absolute,"[""language"", ""misleading"", ""context_all"", 0]",nll,2.1474924627168708,0.2083407250790295,3,8
+absolute,"[""language"", ""misleading"", ""retrieval4"", 0]",correct,0.90234375,0.0,3,8
+absolute,"[""language"", ""misleading"", ""retrieval4"", 0]",nll,1.8473461945940535,2.7194799110210365e-16,3,8
+absolute,"[""language"", ""misleading"", ""update_only"", 0]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""misleading"", ""update_only"", 0]",nll,1.8625456099927018,0.0,3,8
+absolute,"[""language"", ""misleading"", ""update_context"", 0]",correct,0.8424479166666666,0.002255274489021976,3,8
+absolute,"[""language"", ""misleading"", ""update_context"", 0]",nll,2.1474924627168708,0.2083407250790295,3,8
+absolute,"[""language"", ""misleading"", ""update_only"", 8]",correct,0.9114583333333334,0.002255274489021976,3,8
+absolute,"[""language"", ""misleading"", ""update_only"", 8]",nll,1.3740363221337077,0.008814386915116736,3,8
+absolute,"[""language"", ""misleading"", ""update_context"", 8]",correct,0.8346354166666666,0.008131507810414582,3,8
+absolute,"[""language"", ""misleading"", ""update_context"", 8]",nll,1.8340443908005089,0.1539868868068883,3,8
+absolute,"[""language"", ""misleading"", ""update_only"", 32]",correct,0.6705729166666666,0.008131507810414582,3,8
+absolute,"[""language"", ""misleading"", ""update_only"", 32]",nll,0.9265156294369953,0.014420719689382579,3,8
+absolute,"[""language"", ""misleading"", ""update_context"", 32]",correct,0.71875,0.0067658234670659265,3,8
+absolute,"[""language"", ""misleading"", ""update_context"", 32]",nll,0.7510375288205259,0.019918809400736277,3,8
+absolute,"[""language"", ""clean"", ""frozen"", 0]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""clean"", ""frozen"", 0]",nll,1.8625456099927018,0.0,3,8
+absolute,"[""language"", ""partial"", ""frozen"", 0]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""partial"", ""frozen"", 0]",nll,1.8625456099927018,0.0,3,8
+absolute,"[""language"", ""uninformative"", ""frozen"", 0]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""uninformative"", ""frozen"", 0]",nll,1.8625456099927018,0.0,3,8
+absolute,"[""language"", ""misleading"", ""frozen"", 0]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""misleading"", ""frozen"", 0]",nll,1.8625456099927018,0.0,3,8
+absolute,"[""language"", ""partial"", ""context_all"", 0]",correct,0.87890625,0.0078125,3,8
+absolute,"[""language"", ""partial"", ""context_all"", 0]",nll,2.2628448994503714,0.09703312733352097,3,8
+absolute,"[""language"", ""partial"", ""retrieval4"", 0]",correct,0.8997395833333334,0.002255274489021976,3,8
+absolute,"[""language"", ""partial"", ""retrieval4"", 0]",nll,2.1409674800221863,0.056634631602046646,3,8
+absolute,"[""language"", ""partial"", ""update_only"", 0]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""partial"", ""update_only"", 0]",nll,1.8625456099927016,0.0,3,8
+absolute,"[""language"", ""partial"", ""update_context"", 0]",correct,0.87890625,0.0078125,3,8
+absolute,"[""language"", ""partial"", ""update_context"", 0]",nll,2.2628448994503714,0.09703312733352097,3,8
+absolute,"[""language"", ""partial"", ""update_only"", 8]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""partial"", ""update_only"", 8]",nll,1.4891751419508907,0.01654195673515845,3,8
+absolute,"[""language"", ""partial"", ""update_context"", 8]",correct,0.8736979166666666,0.01127637244510988,3,8
+absolute,"[""language"", ""partial"", ""update_context"", 8]",nll,2.012169451313714,0.09439840568496863,3,8
+absolute,"[""language"", ""partial"", ""update_only"", 32]",correct,0.8776041666666666,0.005966895436140416,3,8
+absolute,"[""language"", ""partial"", ""update_only"", 32]",nll,0.4810908153673675,0.022688101905820574,3,8
+absolute,"[""language"", ""partial"", ""update_context"", 32]",correct,0.8736979166666666,0.01761425684696443,3,8
+absolute,"[""language"", ""partial"", ""update_context"", 32]",nll,0.6546977441760439,0.12533041756441463,3,8
+absolute,"[""language"", ""uninformative"", ""context_all"", 0]",correct,0.8619791666666666,0.009830513587592123,3,8
+absolute,"[""language"", ""uninformative"", ""context_all"", 0]",nll,2.333994634091138,0.11240373231629339,3,8
+absolute,"[""language"", ""uninformative"", ""retrieval4"", 0]",correct,0.8893229166666666,0.004510548978043951,3,8
+absolute,"[""language"", ""uninformative"", ""retrieval4"", 0]",nll,2.1275760805268678,0.03560261328693711,3,8
+absolute,"[""language"", ""uninformative"", ""update_only"", 0]",correct,0.91015625,0.0,3,8
+absolute,"[""language"", ""uninformative"", ""update_only"", 0]",nll,1.8625456099927018,0.0,3,8
+absolute,"[""language"", ""uninformative"", ""update_context"", 0]",correct,0.8619791666666666,0.009830513587592123,3,8
+absolute,"[""language"", ""uninformative"", ""update_context"", 0]",nll,2.333994634091138,0.11240373231629339,3,8
+absolute,"[""language"", ""uninformative"", ""update_only"", 8]",correct,0.9088541666666666,0.004510548978043951,3,8
+absolute,"[""language"", ""uninformative"", ""update_only"", 8]",nll,1.4095402391890473,0.03298492592656724,3,8
+absolute,"[""language"", ""uninformative"", ""update_context"", 8]",correct,0.859375,0.0067658234670659265,3,8
+absolute,"[""language"", ""uninformative"", ""update_context"", 8]",nll,1.9686402516558916,0.09925546058961043,3,8
+absolute,"[""language"", ""uninformative"", ""update_only"", 32]",correct,0.77734375,0.024394523431243743,3,8
+absolute,"[""language"", ""uninformative"", ""update_only"", 32]",nll,0.7705014316136795,0.013221031375319032,3,8
+absolute,"[""language"", ""uninformative"", ""update_context"", 32]",correct,0.8307291666666666,0.008131507810414582,3,8
+absolute,"[""language"", ""uninformative"", ""update_context"", 32]",nll,0.5816618767703364,0.01048740856378992,3,8
+absolute,"[""vision"", ""clean"", ""context_all"", 0]",correct,0.6953125,0.015625,3,8
+absolute,"[""vision"", ""clean"", ""context_all"", 0]",nll,0.5910261555241584,0.013641428058441032,3,8
+absolute,"[""vision"", ""clean"", ""retrieval4"", 0]",correct,0.734375,0.0,3,8
+absolute,"[""vision"", ""clean"", ""retrieval4"", 0]",nll,0.5398253165716729,0.0,3,8
+absolute,"[""vision"", ""clean"", ""update_only"", 0]",correct,0.75,0.0,3,8
+absolute,"[""vision"", ""clean"", ""update_only"", 0]",nll,0.5144317103607599,0.0,3,8
+absolute,"[""vision"", ""clean"", ""update_context"", 0]",correct,0.6953125,0.015625,3,8
+absolute,"[""vision"", ""clean"", ""update_context"", 0]",nll,0.5910261555241584,0.013641428058441032,3,8
+absolute,"[""vision"", ""clean"", ""update_only"", 8]",correct,0.7395833333333334,0.002255274489021976,3,8
+absolute,"[""vision"", ""clean"", ""update_only"", 8]",nll,0.5075281030272474,7.556022848987662e-05,3,8
+absolute,"[""vision"", ""clean"", ""update_context"", 8]",correct,0.6953125,0.0067658234670659265,3,8
+absolute,"[""vision"", ""clean"", ""update_context"", 8]",nll,0.5923419105837007,0.013388691629085587,3,8
+absolute,"[""vision"", ""clean"", ""update_only"", 32]",correct,0.7447916666666666,0.005966895436140416,3,8
+absolute,"[""vision"", ""clean"", ""update_only"", 32]",nll,0.5482100574956065,0.00823452206498981,3,8
+absolute,"[""vision"", ""clean"", ""update_context"", 32]",correct,0.7135416666666666,0.005966895436140416,3,8
+absolute,"[""vision"", ""clean"", ""update_context"", 32]",nll,0.6577132784437231,0.02015193117296708,3,8
+absolute,"[""vision"", ""misleading"", ""context_all"", 0]",correct,0.71484375,0.0067658234670659265,3,8
+absolute,"[""vision"", ""misleading"", ""context_all"", 0]",nll,0.5794958735869825,0.005709355407304045,3,8
+absolute,"[""vision"", ""misleading"", ""retrieval4"", 0]",correct,0.6796875,0.0,3,8
+absolute,"[""vision"", ""misleading"", ""retrieval4"", 0]",nll,0.6077762679538072,0.0,3,8
+absolute,"[""vision"", ""misleading"", ""update_only"", 0]",correct,0.75,0.0,3,8
+absolute,"[""vision"", ""misleading"", ""update_only"", 0]",nll,0.5144317103607599,0.0,3,8
+absolute,"[""vision"", ""misleading"", ""update_context"", 0]",correct,0.71484375,0.0067658234670659265,3,8
+absolute,"[""vision"", ""misleading"", ""update_context"", 0]",nll,0.5794958735869825,0.005709355407304045,3,8
+absolute,"[""vision"", ""misleading"", ""update_only"", 8]",correct,0.7408854166666666,0.004510548978043951,3,8
+absolute,"[""vision"", ""misleading"", ""update_only"", 8]",nll,0.5131516767155123,0.0015495662542841684,3,8
+absolute,"[""vision"", ""misleading"", ""update_context"", 8]",correct,0.71484375,0.0078125,3,8
+absolute,"[""vision"", ""misleading"", ""update_context"", 8]",nll,0.5779343227344067,0.00512419991291286,3,8
+absolute,"[""vision"", ""misleading"", ""update_only"", 32]",correct,0.6419270833333334,0.023867581744561665,3,8
+absolute,"[""vision"", ""misleading"", ""update_only"", 32]",nll,0.6451892368811548,0.004096970941538406,3,8
+absolute,"[""vision"", ""misleading"", ""update_context"", 32]",correct,0.6627604166666666,0.026009094212810127,3,8
+absolute,"[""vision"", ""misleading"", ""update_context"", 32]",nll,0.6202448943187772,0.003558072041176704,3,8
+absolute,"[""vision"", ""clean"", ""frozen"", 0]",correct,0.75,0.0,3,8
+absolute,"[""vision"", ""clean"", ""frozen"", 0]",nll,0.5144317103607599,0.0,3,8
+absolute,"[""vision"", ""partial"", ""frozen"", 0]",correct,0.75,0.0,3,8
+absolute,"[""vision"", ""partial"", ""frozen"", 0]",nll,0.5144317103607599,0.0,3,8
+absolute,"[""vision"", ""uninformative"", ""frozen"", 0]",correct,0.75,0.0,3,8
+absolute,"[""vision"", ""uninformative"", ""frozen"", 0]",nll,0.5144317103607599,0.0,3,8
+absolute,"[""vision"", ""misleading"", ""frozen"", 0]",correct,0.75,0.0,3,8
+absolute,"[""vision"", ""misleading"", ""frozen"", 0]",nll,0.5144317103607599,0.0,3,8
+absolute,"[""vision"", ""partial"", ""context_all"", 0]",correct,0.69921875,0.013531646934131853,3,8
+absolute,"[""vision"", ""partial"", ""context_all"", 0]",nll,0.5774474348108137,0.015178563734064437,3,8
+absolute,"[""vision"", ""partial"", ""retrieval4"", 0]",correct,0.7161458333333334,0.004510548978043951,3,8
+absolute,"[""vision"", ""partial"", ""retrieval4"", 0]",nll,0.5542606808636236,0.010468165558156849,3,8
+absolute,"[""vision"", ""partial"", ""update_only"", 0]",correct,0.75,0.0,3,8
+absolute,"[""vision"", ""partial"", ""update_only"", 0]",nll,0.5144317103607599,0.0,3,8
+absolute,"[""vision"", ""partial"", ""update_context"", 0]",correct,0.69921875,0.013531646934131853,3,8
+absolute,"[""vision"", ""partial"", ""update_context"", 0]",nll,0.5774474348108137,0.015178563734064437,3,8
+absolute,"[""vision"", ""partial"", ""update_only"", 8]",correct,0.7434895833333334,0.005966895436140417,3,8
+absolute,"[""vision"", ""partial"", ""update_only"", 8]",nll,0.5097386167157822,0.0008495610063117757,3,8
+absolute,"[""vision"", ""partial"", ""update_context"", 8]",correct,0.7005208333333334,0.005966895436140416,3,8
+absolute,"[""vision"", ""partial"", ""update_context"", 8]",nll,0.5777424696632354,0.014325171683919669,3,8
+absolute,"[""vision"", ""partial"", ""update_only"", 32]",correct,0.7317708333333334,0.013718299157360338,3,8
+absolute,"[""vision"", ""partial"", ""update_only"", 32]",nll,0.5156998266191312,0.02532339710459238,3,8
+absolute,"[""vision"", ""partial"", ""update_context"", 32]",correct,0.7057291666666666,0.01761425684696443,3,8
+absolute,"[""vision"", ""partial"", ""update_context"", 32]",nll,0.5829216010548132,0.021996406548258133,3,8
+absolute,"[""vision"", ""uninformative"", ""context_all"", 0]",correct,0.7096354166666666,0.01127637244510988,3,8
+absolute,"[""vision"", ""uninformative"", ""context_all"", 0]",nll,0.5781413292424995,0.005971191444134947,3,8
+absolute,"[""vision"", ""uninformative"", ""retrieval4"", 0]",correct,0.70703125,0.00390625,3,8
+absolute,"[""vision"", ""uninformative"", ""retrieval4"", 0]",nll,0.5656777005654652,0.0044758868890757385,3,8
+absolute,"[""vision"", ""uninformative"", ""update_only"", 0]",correct,0.75,0.0,3,8
+absolute,"[""vision"", ""uninformative"", ""update_only"", 0]",nll,0.5144317103607599,0.0,3,8
+absolute,"[""vision"", ""uninformative"", ""update_context"", 0]",correct,0.7096354166666666,0.01127637244510988,3,8
+absolute,"[""vision"", ""uninformative"", ""update_context"", 0]",nll,0.5781413292424995,0.005971191444134947,3,8
+absolute,"[""vision"", ""uninformative"", ""update_only"", 8]",correct,0.7434895833333334,0.002255274489021976,3,8
+absolute,"[""vision"", ""uninformative"", ""update_only"", 8]",nll,0.5093330004340165,0.0015833491975174214,3,8
+absolute,"[""vision"", ""uninformative"", ""update_context"", 8]",correct,0.7096354166666666,0.008131507810414582,3,8
+absolute,"[""vision"", ""uninformative"", ""update_context"", 8]",nll,0.5764683169856998,0.004889265283529777,3,8
+absolute,"[""vision"", ""uninformative"", ""update_only"", 32]",correct,0.7161458333333334,0.019661027175184243,3,8
+absolute,"[""vision"", ""uninformative"", ""update_only"", 32]",nll,0.5517732844465341,0.00948109413432444,3,8
+absolute,"[""vision"", ""uninformative"", ""update_context"", 32]",correct,0.69921875,0.00390625,3,8
+absolute,"[""vision"", ""uninformative"", ""update_context"", 32]",nll,0.5878674767809058,0.0074214852536293304,3,8
+support,"[""language"", ""clean"", ""support_fit"", 32]",correct,0.9817708333333334,0.004510548978043951,3,8
+support,"[""language"", ""clean"", ""support_fit"", 32]",nll,0.10541823252032267,0.01175295067620889,3,8
+support,"[""language"", ""clean"", ""support_semantics"", 32]",correct,0.9817708333333334,0.004510548978043951,3,8
+support,"[""language"", ""clean"", ""support_semantics"", 32]",nll,0.10541823252032267,0.01175295067620889,3,8
+support,"[""language"", ""misleading"", ""support_fit"", 32]",correct,0.28125,0.013531646934131853,3,8
+support,"[""language"", ""misleading"", ""support_fit"", 32]",nll,1.506739169890334,0.00432254867144004,3,8
+support,"[""language"", ""misleading"", ""support_semantics"", 32]",correct,0.640625,0.020669932117692115,3,8
+support,"[""language"", ""misleading"", ""support_semantics"", 32]",nll,0.9357756324753429,0.010147162840436267,3,8
+support,"[""language"", ""partial"", ""support_fit"", 32]",correct,0.7473958333333334,0.004510548978043951,3,8
+support,"[""language"", ""partial"", ""support_fit"", 32]",nll,1.0628737339498846,0.0615486919069601,3,8
+support,"[""language"", ""partial"", ""support_semantics"", 32]",correct,0.9375,0.015625,3,8
+support,"[""language"", ""partial"", ""support_semantics"", 32]",nll,0.32003519206511694,0.03207319435667364,3,8
+support,"[""language"", ""uninformative"", ""support_fit"", 32]",correct,0.3229166666666667,0.03522851369392886,3,8
+support,"[""language"", ""uninformative"", ""support_fit"", 32]",nll,1.67186276045273,0.054908231862704895,3,8
+support,"[""language"", ""uninformative"", ""support_semantics"", 32]",correct,0.78125,0.04878904686248749,3,8
+support,"[""language"", ""uninformative"", ""support_semantics"", 32]",nll,0.7610554704303544,0.004035323511970484,3,8
+support,"[""vision"", ""clean"", ""support_fit"", 32]",correct,0.953125,0.0,3,8
+support,"[""vision"", ""clean"", ""support_fit"", 32]",nll,0.17046441606285678,0.004598635787443406,3,8
+support,"[""vision"", ""clean"", ""support_semantics"", 32]",correct,0.953125,0.0,3,8
+support,"[""vision"", ""clean"", ""support_semantics"", 32]",nll,0.17046441606285678,0.004598635787443406,3,8
+support,"[""vision"", ""misleading"", ""support_fit"", 32]",correct,0.4973958333333333,0.027436598314720673,3,8
+support,"[""vision"", ""misleading"", ""support_fit"", 32]",nll,0.7032919322092329,0.003540366721973728,3,8
+support,"[""vision"", ""misleading"", ""support_semantics"", 32]",correct,0.5026041666666666,0.027436598314720673,3,8
+support,"[""vision"", ""misleading"", ""support_semantics"", 32]",nll,0.6990601619873585,0.0021482011846439717,3,8
+support,"[""vision"", ""partial"", ""support_fit"", 32]",correct,0.796875,0.034053897996411515,3,8
+support,"[""vision"", ""partial"", ""support_fit"", 32]",nll,0.4678937050986029,0.00825915968557364,3,8
+support,"[""vision"", ""partial"", ""support_semantics"", 32]",correct,0.8333333333333334,0.04302789490067267,3,8
+support,"[""vision"", ""partial"", ""support_semantics"", 32]",nll,0.42720360067382424,0.014462759587846515,3,8
+support,"[""vision"", ""uninformative"", ""support_fit"", 32]",correct,0.6145833333333334,0.01626301562082916,3,8
+support,"[""vision"", ""uninformative"", ""support_fit"", 32]",nll,0.6278785302383141,0.0212663727118287,3,8
+support,"[""vision"", ""uninformative"", ""support_semantics"", 32]",correct,0.7447916666666666,0.004510548978043951,3,8
+support,"[""vision"", ""uninformative"", ""support_semantics"", 32]",nll,0.5627743638680887,0.02126043136339036,3,8
+update_only_gain,"[""language"", ""clean"", 0]",correct,0.0,0.0,3,8
+update_only_gain,"[""language"", ""clean"", 0]",nll,0.0,0.0,3,8
+update_context_gain,"[""language"", ""clean"", 0]",correct,0.0,0.0,3,8
+update_context_gain,"[""language"", ""clean"", 0]",nll,0.0,0.0,3,8
+update_only_gain,"[""language"", ""clean"", 8]",correct,0.0,0.00390625,3,8
+update_only_gain,"[""language"", ""clean"", 8]",nll,-0.09708459022290972,0.02585626993603131,3,8
+update_context_gain,"[""language"", ""clean"", 8]",correct,-0.0013020833333333333,0.004510548978043952,3,8
+update_context_gain,"[""language"", ""clean"", 8]",nll,-0.05552563112090677,0.013759986509952605,3,8
+update_only_gain,"[""language"", ""clean"", 32]",correct,0.0026041666666666665,0.002255274489021976,3,8
+update_only_gain,"[""language"", ""clean"", 32]",nll,-0.4715354419319322,0.008769065861405634,3,8
+update_context_gain,"[""language"", ""clean"", 32]",correct,0.0026041666666666665,0.004510548978043952,3,8
+update_context_gain,"[""language"", ""clean"", 32]",nll,-0.389612472698335,0.04542979334075557,3,8
+context_gain,"[""language"", ""clean""]",correct,-0.03125,0.0078125,3,8
+context_gain,"[""language"", ""clean""]",nll,0.4991466695537979,0.06940005436861367,3,8
+context_vs_retrieval,"[""language"", ""clean""]",correct,-0.0234375,0.0078125,3,8
+context_vs_retrieval,"[""language"", ""clean""]",nll,0.1276271521775121,0.06940005436861367,3,8
+quality_update_interaction,"[""language"", ""clean""]",correct,0.033854166666666664,0.02004531812283939,3,8
+quality_update_interaction,"[""language"", ""clean""]",nll,1.3627202846224666,0.07401041113722716,3,8
+update_only_gain,"[""language"", ""partial"", 0]",correct,0.0,0.0,3,8
+update_only_gain,"[""language"", ""partial"", 0]",nll,0.0,0.0,3,8
+update_context_gain,"[""language"", ""partial"", 0]",correct,0.0,0.0,3,8
+update_context_gain,"[""language"", ""partial"", 0]",nll,0.0,0.0,3,8
+update_only_gain,"[""language"", ""partial"", 8]",correct,0.0,0.0,3,8
+update_only_gain,"[""language"", ""partial"", 8]",nll,-0.3733704680418109,0.016541956735158413,3,8
+update_context_gain,"[""language"", ""partial"", 8]",correct,-0.005208333333333333,0.005966895436140417,3,8
+update_context_gain,"[""language"", ""partial"", 8]",nll,-0.2506754481366573,0.003659989623333272,3,8
+update_only_gain,"[""language"", ""partial"", 32]",correct,-0.032552083333333336,0.005966895436140417,3,8
+update_only_gain,"[""language"", ""partial"", 32]",nll,-1.3814547946253342,0.022688101905820653,3,8
+update_context_gain,"[""language"", ""partial"", 32]",correct,-0.005208333333333333,0.01578692142315383,3,8
+update_context_gain,"[""language"", ""partial"", 32]",nll,-1.6081471552743274,0.06477687093813499,3,8
+context_gain,"[""language"", ""partial""]",correct,-0.03125,0.0078125,3,8
+context_gain,"[""language"", ""partial""]",nll,0.4002992894576695,0.09703312733352099,3,8
+context_vs_retrieval,"[""language"", ""partial""]",correct,-0.020833333333333332,0.005966895436140416,3,8
+context_vs_retrieval,"[""language"", ""partial""]",nll,0.12187741942818513,0.13254560426020567,3,8
+quality_update_interaction,"[""language"", ""partial""]",correct,0.026041666666666668,0.032759754232836266,3,8
+quality_update_interaction,"[""language"", ""partial""]",nll,0.14418560204647407,0.0843508482384673,3,8
+update_only_gain,"[""language"", ""uninformative"", 0]",correct,0.0,0.0,3,8
+update_only_gain,"[""language"", ""uninformative"", 0]",nll,0.0,0.0,3,8
+update_context_gain,"[""language"", ""uninformative"", 0]",correct,0.0,0.0,3,8
+update_context_gain,"[""language"", ""uninformative"", 0]",nll,0.0,0.0,3,8
+update_only_gain,"[""language"", ""uninformative"", 8]",correct,-0.0013020833333333333,0.004510548978043952,3,8
+update_only_gain,"[""language"", ""uninformative"", 8]",nll,-0.45300537080365455,0.03298492592656711,3,8
+update_context_gain,"[""language"", ""uninformative"", 8]",correct,-0.0026041666666666665,0.004510548978043952,3,8
+update_context_gain,"[""language"", ""uninformative"", 8]",nll,-0.36535438243524637,0.015111033670397107,3,8
+update_only_gain,"[""language"", ""uninformative"", 32]",correct,-0.1328125,0.024394523431243743,3,8
+update_only_gain,"[""language"", ""uninformative"", 32]",nll,-1.0920441783790222,0.013221031375318907,3,8
+update_context_gain,"[""language"", ""uninformative"", 32]",correct,-0.03125,0.017026948998205758,3,8
+update_context_gain,"[""language"", ""uninformative"", 32]",nll,-1.7523327573208014,0.10722679949681238,3,8
+context_gain,"[""language"", ""uninformative""]",correct,-0.048177083333333336,0.009830513587592123,3,8
+context_gain,"[""language"", ""uninformative""]",nll,0.4714490240984361,0.11240373231629369,3,8
+context_vs_retrieval,"[""language"", ""uninformative""]",correct,-0.02734375,0.0067658234670659265,3,8
+context_vs_retrieval,"[""language"", ""uninformative""]",nll,0.2064185535642702,0.10040826778120915,3,8
+update_only_gain,"[""language"", ""misleading"", 0]",correct,0.0,0.0,3,8
+update_only_gain,"[""language"", ""misleading"", 0]",nll,0.0,0.0,3,8
+update_context_gain,"[""language"", ""misleading"", 0]",correct,0.0,0.0,3,8
+update_context_gain,"[""language"", ""misleading"", 0]",nll,0.0,0.0,3,8
+update_only_gain,"[""language"", ""misleading"", 8]",correct,0.0013020833333333333,0.002255274489021976,3,8
+update_only_gain,"[""language"", ""misleading"", 8]",nll,-0.48850928785899406,0.008814386915116764,3,8
+update_context_gain,"[""language"", ""misleading"", 8]",correct,-0.0078125,0.0067658234670659265,3,8
+update_context_gain,"[""language"", ""misleading"", 8]",nll,-0.3134480719163621,0.06201400861127709,3,8
+update_only_gain,"[""language"", ""misleading"", 32]",correct,-0.23958333333333334,0.00813150781041458,3,8
+update_only_gain,"[""language"", ""misleading"", 32]",nll,-0.9360299805557064,0.014420719689382628,3,8
+update_context_gain,"[""language"", ""misleading"", 32]",correct,-0.12369791666666667,0.004510548978043951,3,8
+update_context_gain,"[""language"", ""misleading"", 32]",nll,-1.3964549338963452,0.1897277749583842,3,8
+context_gain,"[""language"", ""misleading""]",correct,-0.06770833333333333,0.002255274489021976,3,8
+context_gain,"[""language"", ""misleading""]",nll,0.28494685272416914,0.20834072507902954,3,8
+context_vs_retrieval,"[""language"", ""misleading""]",correct,-0.059895833333333336,0.0022552744890219755,3,8
+context_vs_retrieval,"[""language"", ""misleading""]",nll,0.30014626812281753,0.20834072507902945,3,8
+quality_update_interaction,"[""language"", ""misleading""]",correct,-0.09244791666666667,0.021513947450336336,3,8
+quality_update_interaction,"[""language"", ""misleading""]",nll,0.35587782342445645,0.147795960112851,3,8
+clean_minus_misleading,"[""language"", ""context_all"", 0]",correct,0.036458333333333336,0.005966895436140417,3,8
+clean_minus_misleading,"[""language"", ""context_all"", 0]",nll,0.21419981682962877,0.27029919259717167,3,8
+clean_minus_misleading,"[""language"", ""retrieval4"", 0]",correct,0.0,0.0,3,8
+clean_minus_misleading,"[""language"", ""retrieval4"", 0]",nll,0.3867189327749341,0.0,3,8
+clean_minus_misleading,"[""language"", ""update_only"", 32]",correct,0.2421875,0.010334966058846057,3,8
+clean_minus_misleading,"[""language"", ""update_only"", 32]",nll,0.46449453862377427,0.02091447969439818,3,8
+clean_minus_misleading,"[""language"", ""update_context"", 32]",correct,0.16276041666666666,0.002255274489021976,3,8
+clean_minus_misleading,"[""language"", ""update_context"", 32]",nll,1.2210422780276389,0.1288845723853182,3,8
+update_only_gain,"[""vision"", ""clean"", 0]",correct,0.0,0.0,3,8
+update_only_gain,"[""vision"", ""clean"", 0]",nll,0.0,0.0,3,8
+update_context_gain,"[""vision"", ""clean"", 0]",correct,0.0,0.0,3,8
+update_context_gain,"[""vision"", ""clean"", 0]",nll,0.0,0.0,3,8
+update_only_gain,"[""vision"", ""clean"", 8]",correct,-0.010416666666666666,0.002255274489021976,3,8
+update_only_gain,"[""vision"", ""clean"", 8]",nll,-0.006903607333512438,7.55602284898774e-05,3,8
+update_context_gain,"[""vision"", ""clean"", 8]",correct,0.0,0.010334966058846057,3,8
+update_context_gain,"[""vision"", ""clean"", 8]",nll,0.0013157550595422854,0.0012100632460409612,3,8
+update_only_gain,"[""vision"", ""clean"", 32]",correct,-0.005208333333333333,0.005966895436140417,3,8
+update_only_gain,"[""vision"", ""clean"", 32]",nll,0.03377834713484661,0.008234522064989834,3,8
+update_context_gain,"[""vision"", ""clean"", 32]",correct,0.018229166666666668,0.012556836928376242,3,8
+update_context_gain,"[""vision"", ""clean"", 32]",nll,0.06668712291956459,0.006579352915442447,3,8
+context_gain,"[""vision"", ""clean""]",correct,-0.0546875,0.015625,3,8
+context_gain,"[""vision"", ""clean""]",nll,0.07659444516339857,0.01364142805844101,3,8
+context_vs_retrieval,"[""vision"", ""clean""]",correct,-0.0390625,0.015625,3,8
+context_vs_retrieval,"[""vision"", ""clean""]",nll,0.05120083895248562,0.013641428058441013,3,8
+quality_update_interaction,"[""vision"", ""clean""]",correct,0.028645833333333332,0.023545756927116045,3,8
+quality_update_interaction,"[""vision"", ""clean""]",nll,0.0569609753811584,0.009933563323245556,3,8
+update_only_gain,"[""vision"", ""partial"", 0]",correct,0.0,0.0,3,8
+update_only_gain,"[""vision"", ""partial"", 0]",nll,0.0,0.0,3,8
+update_context_gain,"[""vision"", ""partial"", 0]",correct,0.0,0.0,3,8
+update_context_gain,"[""vision"", ""partial"", 0]",nll,0.0,0.0,3,8
+update_only_gain,"[""vision"", ""partial"", 8]",correct,-0.006510416666666667,0.005966895436140416,3,8
+update_only_gain,"[""vision"", ""partial"", 8]",nll,-0.0046930936449776205,0.0008495610063117624,3,8
+update_context_gain,"[""vision"", ""partial"", 8]",correct,0.0013020833333333333,0.009830513587592123,3,8
+update_context_gain,"[""vision"", ""partial"", 8]",nll,0.0002950348524217395,0.001846503537244183,3,8
+update_only_gain,"[""vision"", ""partial"", 32]",correct,-0.018229166666666668,0.013718299157360338,3,8
+update_only_gain,"[""vision"", ""partial"", 32]",nll,0.0012681162583713136,0.025323397104592416,3,8
+update_context_gain,"[""vision"", ""partial"", 32]",correct,0.006510416666666667,0.00813150781041458,3,8
+update_context_gain,"[""vision"", ""partial"", 32]",nll,0.005474166243999499,0.009057206957018392,3,8
+context_gain,"[""vision"", ""partial""]",correct,-0.05078125,0.013531646934131853,3,8
+context_gain,"[""vision"", ""partial""]",nll,0.06301572445005386,0.015178563734064478,3,8
+context_vs_retrieval,"[""vision"", ""partial""]",correct,-0.016927083333333332,0.016263015620829165,3,8
+context_vs_retrieval,"[""vision"", ""partial""]",nll,0.023186753947190053,0.008902836229376784,3,8
+quality_update_interaction,"[""vision"", ""partial""]",correct,0.016927083333333332,0.014788823817188212,3,8
+quality_update_interaction,"[""vision"", ""partial""]",nll,-0.00425198129440671,0.01307817482477822,3,8
+update_only_gain,"[""vision"", ""uninformative"", 0]",correct,0.0,0.0,3,8
+update_only_gain,"[""vision"", ""uninformative"", 0]",nll,0.0,0.0,3,8
+update_context_gain,"[""vision"", ""uninformative"", 0]",correct,0.0,0.0,3,8
+update_context_gain,"[""vision"", ""uninformative"", 0]",nll,0.0,0.0,3,8
+update_only_gain,"[""vision"", ""uninformative"", 8]",correct,-0.006510416666666667,0.0022552744890219755,3,8
+update_only_gain,"[""vision"", ""uninformative"", 8]",nll,-0.00509870992674332,0.0015833491975174138,3,8
+update_context_gain,"[""vision"", ""uninformative"", 8]",correct,0.0,0.015625,3,8
+update_context_gain,"[""vision"", ""uninformative"", 8]",nll,-0.0016730122567998691,0.0013426926724909635,3,8
+update_only_gain,"[""vision"", ""uninformative"", 32]",correct,-0.033854166666666664,0.019661027175184243,3,8
+update_only_gain,"[""vision"", ""uninformative"", 32]",nll,0.03734157408577415,0.009481094134324424,3,8
+update_context_gain,"[""vision"", ""uninformative"", 32]",correct,-0.010416666666666666,0.011933790872280834,3,8
+update_context_gain,"[""vision"", ""uninformative"", 32]",nll,0.00972614753840621,0.004686846060710622,3,8
+context_gain,"[""vision"", ""uninformative""]",correct,-0.040364583333333336,0.011276372445109878,3,8
+context_gain,"[""vision"", ""uninformative""]",nll,0.06370961888173975,0.005971191444134977,3,8
+context_vs_retrieval,"[""vision"", ""uninformative""]",correct,0.0026041666666666665,0.011933790872280834,3,8
+context_vs_retrieval,"[""vision"", ""uninformative""]",nll,0.012463628677034435,0.009297768776998469,3,8
+update_only_gain,"[""vision"", ""misleading"", 0]",correct,0.0,0.0,3,8
+update_only_gain,"[""vision"", ""misleading"", 0]",nll,0.0,0.0,3,8
+update_context_gain,"[""vision"", ""misleading"", 0]",correct,0.0,0.0,3,8
+update_context_gain,"[""vision"", ""misleading"", 0]",nll,0.0,0.0,3,8
+update_only_gain,"[""vision"", ""misleading"", 8]",correct,-0.009114583333333334,0.004510548978043951,3,8
+update_only_gain,"[""vision"", ""misleading"", 8]",nll,-0.001280033645247543,0.0015495662542841697,3,8
+update_context_gain,"[""vision"", ""misleading"", 8]",correct,0.0,0.00390625,3,8
+update_context_gain,"[""vision"", ""misleading"", 8]",nll,-0.0015615508525757375,0.0006391589276146778,3,8
+update_only_gain,"[""vision"", ""misleading"", 32]",correct,-0.10807291666666667,0.023867581744561665,3,8
+update_only_gain,"[""vision"", ""misleading"", 32]",nll,0.1307575265203949,0.004096970941538461,3,8
+update_context_gain,"[""vision"", ""misleading"", 32]",correct,-0.052083333333333336,0.019661027175184243,3,8
+update_context_gain,"[""vision"", ""misleading"", 32]",nll,0.04074902073179477,0.002154774564540679,3,8
+context_gain,"[""vision"", ""misleading""]",correct,-0.03515625,0.0067658234670659265,3,8
+context_gain,"[""vision"", ""misleading""]",nll,0.06506416322622266,0.005709355407304031,3,8
+context_vs_retrieval,"[""vision"", ""misleading""]",correct,0.03515625,0.0067658234670659265,3,8
+context_vs_retrieval,"[""vision"", ""misleading""]",nll,-0.0282803943668247,0.005709355407304031,3,8
+quality_update_interaction,"[""vision"", ""misleading""]",correct,-0.041666666666666664,0.029577647634376425,3,8
+quality_update_interaction,"[""vision"", ""misleading""]",nll,0.031022873193388558,0.0045951931786961985,3,8
+clean_minus_misleading,"[""vision"", ""context_all"", 0]",correct,-0.01953125,0.02174907954230477,3,8
+clean_minus_misleading,"[""vision"", ""context_all"", 0]",nll,0.011530281937175915,0.008775108393946403,3,8
+clean_minus_misleading,"[""vision"", ""retrieval4"", 0]",correct,0.0546875,0.0,3,8
+clean_minus_misleading,"[""vision"", ""retrieval4"", 0]",nll,-0.06795095138213442,0.0,3,8
+clean_minus_misleading,"[""vision"", ""update_only"", 32]",correct,0.10286458333333333,0.028793417171218725,3,8
+clean_minus_misleading,"[""vision"", ""update_only"", 32]",nll,-0.09697917938554829,0.011446836978708111,3,8
+clean_minus_misleading,"[""vision"", ""update_context"", 32]",correct,0.05078125,0.03197403426512676,3,8
+clean_minus_misleading,"[""vision"", ""update_context"", 32]",nll,0.03746838412494574,0.016845194521258065,3,8

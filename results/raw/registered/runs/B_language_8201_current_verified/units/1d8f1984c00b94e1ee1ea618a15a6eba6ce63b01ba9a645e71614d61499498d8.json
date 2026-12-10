@@ -1,0 +1,3363 @@
+{
+  "job_binding": "947f2aabeef9e49c274c9df6d38b33d922f94ba0863766a916ef6856cfb206a1",
+  "key": {
+    "stage": "transfer",
+    "episode": 6,
+    "group": "new",
+    "producer_step": 0,
+    "history": false
+  },
+  "payload": {
+    "key": {
+      "stage": "transfer",
+      "episode": 6,
+      "group": "new",
+      "producer_step": 0,
+      "history": false
+    },
+    "support_ids": [
+      "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+      "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+      "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+      "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+      "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+      "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240",
+      "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610",
+      "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+      "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+      "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+      "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+      "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884",
+      "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+      "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+      "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d",
+      "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf"
+    ],
+    "support_labels": [
+      1,
+      1,
+      3,
+      0,
+      1,
+      1,
+      0,
+      3,
+      2,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "producer_proposals": [
+      {
+        "identity": "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+        "probabilities": [
+          7.299526538773193e-10,
+          0.9626730680465698,
+          2.4172711832193272e-08,
+          0.037326883524656296
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+        "probabilities": [
+          0.002472620690241456,
+          0.9975263476371765,
+          1.0650628610164858e-06,
+          2.504787666168795e-08
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+        "probabilities": [
+          1.3709505992665072e-06,
+          1.522988668511971e-08,
+          4.785088094649836e-06,
+          0.9999938011169434
+        ],
+        "prediction": 3
+      },
+      {
+        "identity": "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+        "probabilities": [
+          0.9999921321868896,
+          7.889262633398175e-06,
+          2.789446174045196e-10,
+          1.4930828795556295e-10
+        ],
+        "prediction": 0
+      },
+      {
+        "identity": "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+        "probabilities": [
+          7.229930543140028e-11,
+          0.9046505093574524,
+          0.09534946084022522,
+          2.3942243743135805e-09
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240",
+        "probabilities": [
+          6.475948453044111e-07,
+          0.9999994039535522,
+          7.05287564461976e-11,
+          7.433676070534023e-12
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610",
+        "probabilities": [
+          0.9988304972648621,
+          0.0011695101857185364,
+          4.0539055445876215e-10,
+          3.157184791380274e-10
+        ],
+        "prediction": 0
+      },
+      {
+        "identity": "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+        "probabilities": [
+          2.882073648746014e-13,
+          9.610241977497935e-05,
+          7.432966568632349e-12,
+          0.9999039173126221
+        ],
+        "prediction": 3
+      },
+      {
+        "identity": "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+        "probabilities": [
+          5.788642135073907e-12,
+          0.00012339458044152707,
+          0.9998766183853149,
+          1.0260613886314829e-10
+        ],
+        "prediction": 2
+      },
+      {
+        "identity": "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+        "probabilities": [
+          1.0603575851565739e-13,
+          1.0,
+          4.508755348242577e-12,
+          4.1937956471276017e-13
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+        "probabilities": [
+          0.9626730680465698,
+          0.037326883524656296,
+          6.789617479352472e-11,
+          1.9452580171663847e-11
+        ],
+        "prediction": 0
+      },
+      {
+        "identity": "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884",
+        "probabilities": [
+          1.006039218945376e-12,
+          1.0,
+          2.940077695190446e-11,
+          1.0261879540562902e-10
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+        "probabilities": [
+          3.488759975356359e-11,
+          0.9241418242454529,
+          0.07585817575454712,
+          6.183974443629836e-10
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+        "probabilities": [
+          2.129757524851894e-12,
+          0.999987006187439,
+          1.3007128472963814e-05,
+          3.331501047254548e-11
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d",
+        "probabilities": [
+          1.2501528701136522e-09,
+          1.0,
+          1.8189616479702408e-09,
+          2.4616969573898473e-10
+        ],
+        "prediction": 1
+      },
+      {
+        "identity": "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+        "probabilities": [
+          0.9998018145561218,
+          0.00012338533997535706,
+          3.581037966160494e-10,
+          7.48370002838783e-05
+        ],
+        "prediction": 0
+      }
+    ],
+    "producer_state_sha256": "e44a103f2e300288c9dff47707e10db1bdc205729fc7821ff9c341ae90ed1907",
+    "initial_student_state_sha256": "d7db0ce459027927e6077bb703e1f3e0d7859ab2ddba7343c202dffd39e89802",
+    "final_student_state_sha256": "d2f7c80ac35d853ae38e2ec475ea2ff069cffa89bfbd0d7893f29d816f3d4189",
+    "updates": [
+      {
+        "step": 1,
+        "support_ids": [
+          "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+          "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+          "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+          "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d"
+        ],
+        "targets": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "loss": 0.034564049906746774,
+        "gradient_norm": 1.6357605457305908
+      },
+      {
+        "step": 2,
+        "support_ids": [
+          "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+          "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+          "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+          "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240"
+        ],
+        "targets": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.00743932928443769,
+        "gradient_norm": 0.5164657831192017
+      },
+      {
+        "step": 3,
+        "support_ids": [
+          "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+          "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+          "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+          "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610"
+        ],
+        "targets": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "loss": 0.00044983487896388397,
+        "gradient_norm": 0.022464260458946228
+      },
+      {
+        "step": 4,
+        "support_ids": [
+          "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+          "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+          "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+          "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884"
+        ],
+        "targets": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.0063030347227766015,
+        "gradient_norm": 0.3578149378299713
+      },
+      {
+        "step": 5,
+        "support_ids": [
+          "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+          "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+          "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+          "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d"
+        ],
+        "targets": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "loss": 0.0011020202056197803,
+        "gradient_norm": 0.0815809890627861
+      },
+      {
+        "step": 6,
+        "support_ids": [
+          "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+          "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+          "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+          "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240"
+        ],
+        "targets": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "loss": 3.516480083476381e-05,
+        "gradient_norm": 0.0029040419030934572
+      },
+      {
+        "step": 7,
+        "support_ids": [
+          "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+          "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+          "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+          "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610"
+        ],
+        "targets": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "loss": 0.03232285397098167,
+        "gradient_norm": 2.9332807064056396
+      },
+      {
+        "step": 8,
+        "support_ids": [
+          "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+          "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+          "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+          "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884"
+        ],
+        "targets": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.0005898061644984409,
+        "gradient_norm": 0.04574187472462654
+      },
+      {
+        "step": 9,
+        "support_ids": [
+          "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+          "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+          "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+          "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d"
+        ],
+        "targets": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "loss": 5.542926311363772e-05,
+        "gradient_norm": 0.004235575906932354
+      },
+      {
+        "step": 10,
+        "support_ids": [
+          "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+          "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+          "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+          "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240"
+        ],
+        "targets": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "loss": 1.1175747644642797e-05,
+        "gradient_norm": 0.0007680636481381953
+      },
+      {
+        "step": 11,
+        "support_ids": [
+          "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+          "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+          "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+          "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610"
+        ],
+        "targets": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "loss": 0.001958214360513466,
+        "gradient_norm": 0.14661431312561035
+      },
+      {
+        "step": 12,
+        "support_ids": [
+          "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+          "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+          "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+          "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884"
+        ],
+        "targets": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.00035789509274763986,
+        "gradient_norm": 0.02493601106107235
+      },
+      {
+        "step": 13,
+        "support_ids": [
+          "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+          "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+          "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+          "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d"
+        ],
+        "targets": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "loss": 4.8247653381849887e-05,
+        "gradient_norm": 0.003497521625831723
+      },
+      {
+        "step": 14,
+        "support_ids": [
+          "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+          "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+          "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+          "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240"
+        ],
+        "targets": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "loss": 5.27498239932811e-06,
+        "gradient_norm": 0.0003472032258287072
+      },
+      {
+        "step": 15,
+        "support_ids": [
+          "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+          "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+          "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+          "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610"
+        ],
+        "targets": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "loss": 0.0007680504483573714,
+        "gradient_norm": 0.04462726041674614
+      },
+      {
+        "step": 16,
+        "support_ids": [
+          "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+          "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+          "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+          "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884"
+        ],
+        "targets": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.0002674582428880967,
+        "gradient_norm": 0.01861497014760971
+      },
+      {
+        "step": 17,
+        "support_ids": [
+          "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+          "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+          "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+          "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d"
+        ],
+        "targets": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "loss": 2.291746923788196e-05,
+        "gradient_norm": 0.0016063307411968708
+      },
+      {
+        "step": 18,
+        "support_ids": [
+          "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+          "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+          "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+          "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240"
+        ],
+        "targets": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "loss": 3.337849191709097e-06,
+        "gradient_norm": 0.0002117635594913736
+      },
+      {
+        "step": 19,
+        "support_ids": [
+          "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+          "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+          "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+          "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610"
+        ],
+        "targets": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "loss": 0.00020751210823277688,
+        "gradient_norm": 0.010717831552028656
+      },
+      {
+        "step": 20,
+        "support_ids": [
+          "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+          "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+          "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+          "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884"
+        ],
+        "targets": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.00015851999705773778,
+        "gradient_norm": 0.00988541729748249
+      },
+      {
+        "step": 21,
+        "support_ids": [
+          "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+          "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+          "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+          "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d"
+        ],
+        "targets": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "loss": 2.9741506494929126e-05,
+        "gradient_norm": 0.0019831510726362467
+      },
+      {
+        "step": 22,
+        "support_ids": [
+          "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+          "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+          "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+          "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240"
+        ],
+        "targets": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "loss": 4.649137393286651e-06,
+        "gradient_norm": 0.0003078438458032906
+      },
+      {
+        "step": 23,
+        "support_ids": [
+          "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+          "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+          "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+          "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610"
+        ],
+        "targets": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "loss": 0.00025938892932231283,
+        "gradient_norm": 0.015302547253668308
+      },
+      {
+        "step": 24,
+        "support_ids": [
+          "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+          "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+          "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+          "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884"
+        ],
+        "targets": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.00022209421877050772,
+        "gradient_norm": 0.013869431801140308
+      },
+      {
+        "step": 25,
+        "support_ids": [
+          "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+          "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+          "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+          "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d"
+        ],
+        "targets": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "loss": 5.250651041421861e-05,
+        "gradient_norm": 0.003924351651221514
+      },
+      {
+        "step": 26,
+        "support_ids": [
+          "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+          "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+          "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+          "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240"
+        ],
+        "targets": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "loss": 6.020010516749608e-06,
+        "gradient_norm": 0.0004557959036901593
+      },
+      {
+        "step": 27,
+        "support_ids": [
+          "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+          "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+          "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+          "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610"
+        ],
+        "targets": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "loss": 0.00018766288573601742,
+        "gradient_norm": 0.010586652904748917
+      },
+      {
+        "step": 28,
+        "support_ids": [
+          "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+          "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+          "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+          "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884"
+        ],
+        "targets": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.00010786918937810697,
+        "gradient_norm": 0.007040456868708134
+      },
+      {
+        "step": 29,
+        "support_ids": [
+          "ae446d6443e22930da813ade419ea93fa75ba2697c94520c46476c2f1e273e15",
+          "273569c6d8499ee618b52fb0a25c4ff4fe3719d1c17bf05e2046b44083b83fb8",
+          "93d5a6f2e5895cc1e38d5387c8db419771927702e06c84f94f096f88abfdcd6b",
+          "36a2f875ac038ae5828b61965a691283de515cbf918e5d3b925a829b74f9897d"
+        ],
+        "targets": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "loss": 2.083111526474113e-05,
+        "gradient_norm": 0.0014800654025748372
+      },
+      {
+        "step": 30,
+        "support_ids": [
+          "ec4b30bdb938967a61c8dbd05d2ca7857a2dc222a31627aff6e79460696b89b0",
+          "6c6a188f0c8bed5feefb5eac7ab4cf22692eaa64c73a42f27478b77770c0ce3e",
+          "baae66ed2c67b34e2c844f8a1cfa41cefb0793b48326dd5f1e99fcd486202013",
+          "88c44c6d9a87b712bd31a64754d10842dc2807c854b659c52583776413a93240"
+        ],
+        "targets": [
+          3,
+          1,
+          1,
+          1
+        ],
+        "loss": 8.135961250488322e-06,
+        "gradient_norm": 0.0005435300408862531
+      },
+      {
+        "step": 31,
+        "support_ids": [
+          "15bed2d7c87f91fa49f45178335010a6cae7cf74ea044f02479c851ffed5cfdf",
+          "565a80244ed9618a6d1df255a1ad0ef05d43ec034dd758629c6f9720af606f14",
+          "2e490b93f3e2db2d9a5be40407db3f031c905dc8d8b745f428ad9385be5e2708",
+          "a165cd42ebdc0f989415e04911d7d0712f484e2a1f08f7153db303fafb743610"
+        ],
+        "targets": [
+          0,
+          2,
+          3,
+          0
+        ],
+        "loss": 0.000234079981957791,
+        "gradient_norm": 0.012890711426734924
+      },
+      {
+        "step": 32,
+        "support_ids": [
+          "18040f87d6c4a830b7e088723d229de48872f12dba77db74d50f8dc176938881",
+          "0473c790a41ec7b07cd9c9756dfddc388a4d228e6fca6e731d453d93a6a08791",
+          "d720e340251df6cf483222a9d2139965cb5bef2888a77cd9da6ec60502c79a63",
+          "10faa9f438f01d850726d62998d8078046446b40facf4754510b00fa37fbe884"
+        ],
+        "targets": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "loss": 0.0001161855434475001,
+        "gradient_norm": 0.0074416277930140495
+      }
+    ],
+    "curve": [
+      {
+        "step": 0,
+        "records": [
+          {
+            "identity": "0330a2461bc62b54ab625741bb2018a19a81203251036430bb78210660cff1d2",
+            "family": "trec",
+            "target": 1,
+            "prediction": 0,
+            "correct": 0,
+            "nll": 2.578889790538251,
+            "probabilities": [
+              0.9241418242454529,
+              0.07585817575454712,
+              1.771738450395688e-10,
+              3.0788194910202904e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "062d643ac09f938f02410577c279815c70cbcd335019b264bde3c55000b5c80a",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 13.5000013809911,
+            "probabilities": [
+              4.508748843029542e-12,
+              0.9999985694885254,
+              1.370957193103095e-06,
+              2.940073531854104e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "06dd6e249de540eb5e0a965d3cf1a928553e6d24d90a649ac2357d58041f9822",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 24.87499996909088,
+            "probabilities": [
+              1.1399918552548738e-12,
+              1.0,
+              2.734698101650168e-12,
+              1.573710259328287e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "104944b88b03848b9fb82679d8c97db7597b8c09c8fd44fc94c69e9eaa4f57f6",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 12.000006206100874,
+            "probabilities": [
+              1.7482232838022388e-13,
+              0.9999938011169434,
+              6.144174221844878e-06,
+              3.331523598659736e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "19787b6bf547f81f52bcb9cac33091028e8e0644c7d572e30f6d7a2d65677b04",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 23.25000000266353,
+            "probabilities": [
+              5.008774495965547e-14,
+              1.0,
+              5.384939998250016e-13,
+              7.99195987166712e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "42e90fbc4475fa8a8066078caad96cb863a9218acd540fd60fcebb55d15e35cc",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 0.0011701871371203843,
+            "probabilities": [
+              0.9988304972648621,
+              0.0011695101857185364,
+              1.387170239786073e-11,
+              2.410540300354369e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "4db3d6cc44e4aad8d393d67a5de3201546a88caa396aa1717cb60adaebcf745d",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 26.375000016367924,
+            "probabilities": [
+              1.7482341258239636e-13,
+              1.0,
+              6.914400150527522e-13,
+              3.511422055901825e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "54bfe065729978c27da71fcdc2a06062ed6dd3b6575e256fc0a496ef217d327e",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.224186784223093e-08,
+              1.0,
+              4.508755348242577e-12,
+              7.835042293777295e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "55b40f40fd4226afd55db839bc887e21484476e1793be24a0ddeb46a246dec8e",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 7.500553002032479,
+            "probabilities": [
+              4.506262984288467e-12,
+              0.9994471669197083,
+              0.000552778597921133,
+              7.987541877918503e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "5c3d68a53422bfab695e11c3c048fdaa2a1387e8643c7dafb33412b2ac4fc197",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.62611098224923e-14,
+              1.3887944613766301e-11,
+              5.6756852093598625e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "62c1ee37e4a8aaffe0cd4c0e3998f0d7c443156a134799a74d6628d0bd2b8bc4",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 0.00026128128903387624,
+            "probabilities": [
+              3.97792302569977e-12,
+              0.00026119028916582465,
+              0.9997387528419495,
+              4.8461023388624014e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "721fd907430a2cbb27655fd682c39a59a75faddbb160f85265b2dc590bbcb4a4",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 0.001928638374934183,
+            "probabilities": [
+              5.099244811124226e-12,
+              0.0019267346942797303,
+              0.9980732202529907,
+              3.7678610231850485e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "7375085fbf71f23cd1f9a6b2843c51bfce3e8ae928b799b8da6a39dc12f232df",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              2.789468100949932e-10,
+              1.7482341258239636e-13,
+              3.0379751448858516e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "7a80a95e3a2e5b6a0ed7942eaab99359ef845341238bcd354e7a3af9dccc5410",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 0.00247564135204867,
+            "probabilities": [
+              0.9975274205207825,
+              0.0024726232513785362,
+              1.2225762936746154e-11,
+              3.502739764904561e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "85eed571ff9b0afa58adea76c1cf37cdbcc4da671483a3c2517d38d3789a9ae6",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": 3.695494804406732e-06,
+            "probabilities": [
+              3.7266393064783188e-06,
+              0.9999963045120239,
+              9.2374161653197e-09,
+              7.194106643737541e-09
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "8f2bdb9f5dd9a7d3f95ca7767e5edc1606365aa6862cc358375d65890f1aaa1f",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 0.31326174314981614,
+            "probabilities": [
+              4.015550045255445e-11,
+              0.2689414322376251,
+              0.7310585379600525,
+              4.891941296492064e-10
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "924294d88eedae84696be8c534e950bab0b5bd17cb0906f256e42e506865e5cc",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 3.695494804406732e-06,
+            "probabilities": [
+              1.0060355326579895e-12,
+              3.7266393064783188e-06,
+              0.9999963045120239,
+              5.10906985121129e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "9a9a297008220fb1babc849f770886e2bbb292fa76050ec2a1e309719e4c020a",
+            "family": "trec",
+            "target": 0,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 5.504078350598534,
+            "probabilities": [
+              0.004070138093084097,
+              0.9959298968315125,
+              2.5840492939854798e-11,
+              8.389179975698546e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "9eb631b07169e74bad25b4a6af50558e4ff746631df14f5caafe2ccbb16f4f09",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              4.420228560345768e-14,
+              9.736200734522527e-10,
+              3.7010116651046976e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "a3d633fc590c85e897e0754979c5ad32855db1eae1e3df856641054fafa4ce3d",
+            "family": "trec",
+            "target": 0,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 11.500010208398688,
+            "probabilities": [
+              1.012999018712435e-05,
+              0.9999898672103882,
+              3.098787719479912e-12,
+              3.266098600341466e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "a5951b18e49cde462dd700abfe66737cc8981ba863abea080bc860e974c315cc",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 21.00000003858577,
+            "probabilities": [
+              1.0815941892117209e-11,
+              1.0,
+              1.6586784029604118e-12,
+              7.582560135332983e-10
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "ad73bc7ac216ff8920df2112d9411fa8a5a2755742b435044bc8777fbf11de81",
+            "family": "trec",
+            "target": 1,
+            "prediction": 0,
+            "correct": 0,
+            "nll": 1.3132616471093126,
+            "probabilities": [
+              0.7310585379600525,
+              0.2689414322376251,
+              6.620522879918767e-11,
+              1.6739302652335475e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "b0f785e6c378196d549d3b9055c773d12876f70bd5a4f4736848788e2c013134",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.9810088085995409e-13,
+              1.0,
+              2.882350662401084e-13,
+              5.6756852093598625e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "b83557773b3dcac50b8c01af22f499851dee01da46da51b0d022979b4f40d438",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 4.264163493583446,
+            "probabilities": [
+              2.2575328759155688e-11,
+              0.9859364032745361,
+              0.014063626527786255,
+              1.8902092391304137e-10
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "db8388c58c5ae37f15f659c081d25fcd51d46f935afe1f03bfb477197986d656",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 25.625000035649833,
+            "probabilities": [
+              1.2256066821147993e-11,
+              1.0,
+              1.3176514046531196e-10,
+              7.433680407342713e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "de6ead5a135a48f3f72fd0c28296f27fac83290f7ac6fdb1871acb84b4e0aa4d",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              2.940077695190446e-11,
+              3.7010116651046976e-13,
+              1.0603575851565739e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "e16206952d84199f2a136d5a8591d331dd7c716fd1f347d31e5ab66f3c0dfaa8",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 8.344653750216029e-07,
+            "probabilities": [
+              0.9999991655349731,
+              8.315280410897685e-07,
+              2.5436635220019155e-13,
+              8.258066404092865e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "ea9b3c8950fed20ec4c6ea9ab5ba61530e2ef813a8097a1c7370f456b3d96fea",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              9.545034901359273e-12,
+              1.0,
+              3.978962558742749e-12,
+              5.384939998250016e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f03fbf24fd2de1d4afcbe3889d3433c7e91661c603dc6e6330a59371e4456a04",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 2.8610270419527142e-06,
+            "probabilities": [
+              0.9999971389770508,
+              2.9023121896898374e-06,
+              7.835020067632759e-13,
+              2.2447708026163832e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f2f1ac622065c1c280b11b5c3ff452769f9f602dce38cb5cd3bd4823b50d2b69",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.008774495965547e-14,
+              2.734698101650168e-12,
+              5.6756852093598625e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f8112df50a3e92fe815ca0092881572905e044fecb5aa1d9771ca3cbba123b61",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": 4.768372718899988e-07,
+            "probabilities": [
+              5.043474402555148e-07,
+              0.9999995231628418,
+              3.0988176434598724e-12,
+              6.101934279037491e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "fdf78d1017a0dd6acfb42c1a9b1eab0d2a906c2590a81e60141245cc8d907d97",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.5436656904062604e-13,
+              1.0,
+              7.835042293777295e-13,
+              2.882350662401084e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          }
+        ]
+      },
+      {
+        "step": 8,
+        "records": [
+          {
+            "identity": "0330a2461bc62b54ab625741bb2018a19a81203251036430bb78210660cff1d2",
+            "family": "trec",
+            "target": 1,
+            "prediction": 0,
+            "correct": 0,
+            "nll": 3.52975042184608,
+            "probabilities": [
+              0.970687747001648,
+              0.02931223064661026,
+              7.75769795624548e-11,
+              1.5275813600168497e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "062d643ac09f938f02410577c279815c70cbcd335019b264bde3c55000b5c80a",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 18.749999964031144,
+            "probabilities": [
+              1.006039218945376e-12,
+              1.0,
+              7.194133289090132e-09,
+              5.1090889331695255e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "06dd6e249de540eb5e0a965d3cf1a928553e6d24d90a649ac2357d58041f9822",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 26.375000016367924,
+            "probabilities": [
+              1.006039218945376e-12,
+              1.0,
+              1.1399918552548738e-12,
+              3.511422055901825e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "104944b88b03848b9fb82679d8c97db7597b8c09c8fd44fc94c69e9eaa4f57f6",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 17.500000040866144,
+            "probabilities": [
+              5.008774495965547e-14,
+              1.0,
+              2.510999053129126e-08,
+              5.7893564074651405e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "19787b6bf547f81f52bcb9cac33091028e8e0644c7d572e30f6d7a2d65677b04",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 25.499999949112695,
+            "probabilities": [
+              3.9008374438584403e-14,
+              1.0,
+              3.266131668507727e-13,
+              8.423464183116014e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "42e90fbc4475fa8a8066078caad96cb863a9218acd540fd60fcebb55d15e35cc",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 1.668943980503511e-05,
+            "probabilities": [
+              0.9999833106994629,
+              1.6701422282494605e-05,
+              1.879497208909231e-12,
+              4.1937257160874764e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "4db3d6cc44e4aad8d393d67a5de3201546a88caa396aa1717cb60adaebcf745d",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 27.625000059975733,
+            "probabilities": [
+              1.5428111533547645e-13,
+              1.0,
+              4.1937956471276017e-13,
+              1.006039218945376e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "54bfe065729978c27da71fcdc2a06062ed6dd3b6575e256fc0a496ef217d327e",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              2.510999053129126e-08,
+              1.0,
+              2.734698101650168e-12,
+              5.384939998250016e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "55b40f40fd4226afd55db839bc887e21484476e1793be24a0ddeb46a246dec8e",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 13.750001042679708,
+            "probabilities": [
+              7.835033620159915e-13,
+              0.999998927116394,
+              1.0677028967620572e-06,
+              9.545024493018417e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "5c3d68a53422bfab695e11c3c048fdaa2a1387e8643c7dafb33412b2ac4fc197",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.4350379676339627e-14,
+              2.940077695190446e-11,
+              4.420228560345768e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "62c1ee37e4a8aaffe0cd4c0e3998f0d7c443156a134799a74d6628d0bd2b8bc4",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 0.1269280671697696,
+            "probabilities": [
+              4.838032058307462e-11,
+              0.11920291930437088,
+              0.8807970285415649,
+              5.893929233558026e-10
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "721fd907430a2cbb27655fd682c39a59a75faddbb160f85265b2dc590bbcb4a4",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 0.2014133204996026,
+            "probabilities": [
+              2.403732421440985e-11,
+              0.18242551386356354,
+              0.8175744414329529,
+              2.0126204869352904e-10
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "7375085fbf71f23cd1f9a6b2843c51bfce3e8ae928b799b8da6a39dc12f232df",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              6.224144116773189e-11,
+              8.258073180356443e-14,
+              1.62611098224923e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "7a80a95e3a2e5b6a0ed7942eaab99359ef845341238bcd354e7a3af9dccc5410",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 3.5405785774017967e-05,
+            "probabilities": [
+              0.9999645948410034,
+              3.535625000949949e-05,
+              1.658619639202663e-12,
+              5.384749178667658e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "85eed571ff9b0afa58adea76c1cf37cdbcc4da671483a3c2517d38d3789a9ae6",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": 3.695494804406732e-06,
+            "probabilities": [
+              3.7266393064783188e-06,
+              0.9999963045120239,
+              1.605222066380918e-09,
+              1.605222066380918e-09
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "8f2bdb9f5dd9a7d3f95ca7767e5edc1606365aa6862cc358375d65890f1aaa1f",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 4.511047644854572,
+            "probabilities": [
+              7.352007024008511e-12,
+              0.9890130758285522,
+              0.01098694372922182,
+              1.3031745127456418e-10
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "924294d88eedae84696be8c534e950bab0b5bd17cb0906f256e42e506865e5cc",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 9.608730361503259e-05,
+            "probabilities": [
+              2.413130893025306e-12,
+              9.610241977497935e-05,
+              0.9999039173126221,
+              1.3886610611413275e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "9a9a297008220fb1babc849f770886e2bbb292fa76050ec2a1e309719e4c020a",
+            "family": "trec",
+            "target": 0,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 1.9102241784483436,
+            "probabilities": [
+              0.14804719388484955,
+              0.851952850818634,
+              6.008721298300657e-11,
+              2.2104850935789067e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "9eb631b07169e74bad25b4a6af50558e4ff746631df14f5caafe2ccbb16f4f09",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.4424770840998584e-14,
+              5.602796449011294e-09,
+              2.882350662401084e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "a3d633fc590c85e897e0754979c5ad32855db1eae1e3df856641054fafa4ce3d",
+            "family": "trec",
+            "target": 0,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 9.25009606254458,
+            "probabilities": [
+              9.610241977497935e-05,
+              0.9999039173126221,
+              3.0985214394263494e-12,
+              3.7006560467921223e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "a5951b18e49cde462dd700abfe66737cc8981ba863abea080bc860e974c315cc",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 23.25000000266353,
+            "probabilities": [
+              7.433680407342713e-12,
+              1.0,
+              8.878265418850451e-13,
+              7.99195987166712e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "ad73bc7ac216ff8920df2112d9411fa8a5a2755742b435044bc8777fbf11de81",
+            "family": "trec",
+            "target": 1,
+            "prediction": 0,
+            "correct": 0,
+            "nll": 5.2552337595635645,
+            "probabilities": [
+              0.9947799444198608,
+              0.005220125894993544,
+              5.082418860768989e-12,
+              1.456137402496005e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "b0f785e6c378196d549d3b9055c773d12876f70bd5a4f4736848788e2c013134",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.3615260449021532e-13,
+              1.0,
+              1.7482341258239636e-13,
+              3.4424770840998584e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "b83557773b3dcac50b8c01af22f499851dee01da46da51b0d022979b4f40d438",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 10.750021451364026,
+            "probabilities": [
+              1.8794883184514166e-12,
+              0.9999785423278809,
+              2.1444948288262822e-05,
+              1.3887646241328433e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "db8388c58c5ae37f15f659c081d25fcd51d46f935afe1f03bfb477197986d656",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 27.000000088195964,
+            "probabilities": [
+              3.511422055901825e-12,
+              1.0,
+              1.2256066821147993e-11,
+              1.879528650772233e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "de6ead5a135a48f3f72fd0c28296f27fac83290f7ac6fdb1871acb84b4e0aa4d",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.0815941892117209e-11,
+              1.7482341258239636e-13,
+              6.431393774746635e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "e16206952d84199f2a136d5a8591d331dd7c716fd1f347d31e5ab66f3c0dfaa8",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              3.224186784223093e-08,
+              8.258073180356443e-14,
+              3.0379751448858516e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "ea9b3c8950fed20ec4c6ea9ab5ba61530e2ef813a8097a1c7370f456b3d96fea",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              4.508755348242577e-12,
+              1.0,
+              1.4637784257268138e-12,
+              2.2447771723041465e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f03fbf24fd2de1d4afcbe3889d3433c7e91661c603dc6e6330a59371e4456a04",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              3.224186784223093e-08,
+              1.5428111533547645e-13,
+              5.008774495965547e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f2f1ac622065c1c280b11b5c3ff452769f9f602dce38cb5cd3bd4823b50d2b69",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              3.9008374438584403e-14,
+              2.4133626954497833e-12,
+              3.9008374438584403e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f8112df50a3e92fe815ca0092881572905e044fecb5aa1d9771ca3cbba123b61",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": 1.78814094198478e-06,
+            "probabilities": [
+              1.760343138812459e-06,
+              0.9999982118606567,
+              2.4133583586410934e-12,
+              4.75218443155706e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "fdf78d1017a0dd6acfb42c1a9b1eab0d2a906c2590a81e60141245cc8d907d97",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.3615260449021532e-13,
+              1.0,
+              3.7010116651046976e-13,
+              1.3615260449021532e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          }
+        ]
+      },
+      {
+        "step": 32,
+        "records": [
+          {
+            "identity": "0330a2461bc62b54ab625741bb2018a19a81203251036430bb78210660cff1d2",
+            "family": "trec",
+            "target": 1,
+            "prediction": 0,
+            "correct": 0,
+            "nll": 4.758614574256432,
+            "probabilities": [
+              0.9914224743843079,
+              0.008577484637498856,
+              2.914858979186086e-11,
+              5.739698213241828e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "062d643ac09f938f02410577c279815c70cbcd335019b264bde3c55000b5c80a",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 18.749999964031144,
+            "probabilities": [
+              3.7010116651046976e-13,
+              1.0,
+              7.194133289090132e-09,
+              2.734698101650168e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "06dd6e249de540eb5e0a965d3cf1a928553e6d24d90a649ac2357d58041f9822",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 27.499999998060936,
+            "probabilities": [
+              2.882350662401084e-13,
+              1.0,
+              4.75219310517444e-13,
+              1.1399918552548738e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "104944b88b03848b9fb82679d8c97db7597b8c09c8fd44fc94c69e9eaa4f57f6",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 17.249999985433114,
+            "probabilities": [
+              3.0379751448858516e-14,
+              1.0,
+              3.224186784223093e-08,
+              3.098819161342914e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "19787b6bf547f81f52bcb9cac33091028e8e0644c7d572e30f6d7a2d65677b04",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 26.87499994859964,
+            "probabilities": [
+              1.1176086437054457e-14,
+              1.0,
+              1.0603575851565739e-13,
+              2.1297852804275097e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "42e90fbc4475fa8a8066078caad96cb863a9218acd540fd60fcebb55d15e35cc",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 5.960466253896608e-07,
+            "probabilities": [
+              0.9999994039535522,
+              6.475948453044111e-07,
+              3.7010094967003526e-13,
+              7.28772036749821e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "4db3d6cc44e4aad8d393d67a5de3201546a88caa396aa1717cb60adaebcf745d",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 28.749999900273373,
+            "probabilities": [
+              3.9008374438584403e-14,
+              1.0,
+              1.2015425275829078e-13,
+              3.266131668507727e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "54bfe065729978c27da71fcdc2a06062ed6dd3b6575e256fc0a496ef217d327e",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.602796449011294e-09,
+              1.0,
+              7.835042293777295e-13,
+              1.5428111533547645e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "55b40f40fd4226afd55db839bc887e21484476e1793be24a0ddeb46a246dec8e",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 12.000006206100874,
+            "probabilities": [
+              8.878210124539654e-13,
+              0.9999938011169434,
+              6.144174221844878e-06,
+              1.0815875105263384e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "5c3d68a53422bfab695e11c3c048fdaa2a1387e8643c7dafb33412b2ac4fc197",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              4.658885768355414e-15,
+              3.511422055901825e-12,
+              1.842625309061638e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "62c1ee37e4a8aaffe0cd4c0e3998f0d7c443156a134799a74d6628d0bd2b8bc4",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 0.0040784085819753815,
+            "probabilities": [
+              5.0882943691821225e-12,
+              0.004070138093084097,
+              0.9959298968315125,
+              7.959431724824384e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "721fd907430a2cbb27655fd682c39a59a75faddbb160f85265b2dc590bbcb4a4",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 0.008614524311971813,
+            "probabilities": [
+              3.944832741714643e-12,
+              0.008577484637498856,
+              0.9914224743843079,
+              3.3029679685769864e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "7375085fbf71f23cd1f9a6b2843c51bfce3e8ae928b799b8da6a39dc12f232df",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              6.5602007333354084e-12,
+              2.0879678940140776e-14,
+              4.658885768355414e-15
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "7a80a95e3a2e5b6a0ed7942eaab99359ef845341238bcd354e7a3af9dccc5410",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 2.3841860752327643e-07,
+            "probabilities": [
+              0.9999997615814209,
+              1.855391076333035e-07,
+              1.5428107467789498e-13,
+              5.0087731407128314e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "85eed571ff9b0afa58adea76c1cf37cdbcc4da671483a3c2517d38d3789a9ae6",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": 1.0728841814970589e-06,
+            "probabilities": [
+              1.0677028967620572e-06,
+              0.999998927116394,
+              7.582551808660298e-10,
+              5.905297917330188e-10
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "8f2bdb9f5dd9a7d3f95ca7767e5edc1606365aa6862cc358375d65890f1aaa1f",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 2.350206601485254,
+            "probabilities": [
+              1.4236578062265526e-11,
+              0.9046505093574524,
+              0.09534946084022522,
+              1.96529889584518e-10
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "924294d88eedae84696be8c534e950bab0b5bd17cb0906f256e42e506865e5cc",
+            "family": "trec",
+            "target": 2,
+            "prediction": 2,
+            "correct": 1,
+            "nll": 7.86784406175548e-06,
+            "probabilities": [
+              6.914345940418898e-13,
+              7.889262633398175e-06,
+              0.9999921321868896,
+              3.511394517166644e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "9a9a297008220fb1babc849f770886e2bbb292fa76050ec2a1e309719e4c020a",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": 0.04858734417216312,
+            "probabilities": [
+              0.9525741338729858,
+              0.04742587357759476,
+              2.181142245982759e-11,
+              8.023973846471577e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "9eb631b07169e74bad25b4a6af50558e4ff746631df14f5caafe2ccbb16f4f09",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.4350379676339627e-14,
+              5.905304023556823e-10,
+              1.3615260449021532e-13,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "a3d633fc590c85e897e0754979c5ad32855db1eae1e3df856641054fafa4ce3d",
+            "family": "trec",
+            "target": 0,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 7.750430627274969,
+            "probabilities": [
+              0.0004305570910219103,
+              0.9995694756507874,
+              3.0974851589898877e-12,
+              3.69941843001223e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "a5951b18e49cde462dd700abfe66737cc8981ba863abea080bc860e974c315cc",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 24.49999997855679,
+            "probabilities": [
+              1.6586784029604118e-12,
+              1.0,
+              3.7010116651046976e-13,
+              2.2897348947448215e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "ad73bc7ac216ff8920df2112d9411fa8a5a2755742b435044bc8777fbf11de81",
+            "family": "trec",
+            "target": 1,
+            "prediction": 0,
+            "correct": 0,
+            "nll": 8.750158455453862,
+            "probabilities": [
+              0.999841570854187,
+              0.00015843621804378927,
+              6.913305106333312e-13,
+              1.980695067595878e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "b0f785e6c378196d549d3b9055c773d12876f70bd5a4f4736848788e2c013134",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              5.008774495965547e-14,
+              1.0,
+              8.258073180356443e-14,
+              1.4350379676339627e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "b83557773b3dcac50b8c01af22f499851dee01da46da51b0d022979b4f40d438",
+            "family": "trec",
+            "target": 2,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 9.25009606254458,
+            "probabilities": [
+              2.413130893025306e-12,
+              0.9999039173126221,
+              9.610241977497935e-05,
+              1.5735589914411818e-11
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "db8388c58c5ae37f15f659c081d25fcd51d46f935afe1f03bfb477197986d656",
+            "family": "trec",
+            "target": 3,
+            "prediction": 1,
+            "correct": 0,
+            "nll": 27.625000059975733,
+            "probabilities": [
+              2.1297852804275097e-12,
+              1.0,
+              9.545034901359273e-12,
+              1.006039218945376e-12
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "de6ead5a135a48f3f72fd0c28296f27fac83290f7ac6fdb1871acb84b4e0aa4d",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              1.29177994256241e-12,
+              3.9008374438584403e-14,
+              1.4350379676339627e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "e16206952d84199f2a136d5a8591d331dd7c716fd1f347d31e5ab66f3c0dfaa8",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              2.1724398668876432e-10,
+              1.4350379676339627e-14,
+              5.279209923760627e-15
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "ea9b3c8950fed20ec4c6ea9ab5ba61530e2ef813a8097a1c7370f456b3d96fea",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.4637784257268138e-12,
+              1.0,
+              6.101936989542922e-13,
+              9.357622912219837e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f03fbf24fd2de1d4afcbe3889d3433c7e91661c603dc6e6330a59371e4456a04",
+            "family": "trec",
+            "target": 0,
+            "prediction": 0,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.0,
+              9.736200734522527e-10,
+              3.9008374438584403e-14,
+              1.4350379676339627e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f2f1ac622065c1c280b11b5c3ff452769f9f602dce38cb5cd3bd4823b50d2b69",
+            "family": "trec",
+            "target": 3,
+            "prediction": 3,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              1.4350379676339627e-14,
+              6.101936989542922e-13,
+              1.62611098224923e-14,
+              1.0
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "f8112df50a3e92fe815ca0092881572905e044fecb5aa1d9771ca3cbba123b61",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": 1.4305124977918903e-06,
+            "probabilities": [
+              1.370957193103095e-06,
+              0.9999985694885254,
+              1.6586760177156323e-12,
+              3.266127060648494e-13
+            ],
+            "seed": 8201,
+            "episode": 6
+          },
+          {
+            "identity": "fdf78d1017a0dd6acfb42c1a9b1eab0d2a906c2590a81e60141245cc8d907d97",
+            "family": "trec",
+            "target": 1,
+            "prediction": 1,
+            "correct": 1,
+            "nll": -0.0,
+            "probabilities": [
+              6.431393774746635e-14,
+              1.0,
+              1.7482341258239636e-13,
+              5.6756852093598625e-14
+            ],
+            "seed": 8201,
+            "episode": 6
+          }
+        ]
+      }
+    ],
+    "frozen": [
+      {
+        "identity": "0330a2461bc62b54ab625741bb2018a19a81203251036430bb78210660cff1d2",
+        "family": "trec",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 2.578889790538251,
+        "probabilities": [
+          0.9241418242454529,
+          0.07585817575454712,
+          1.771738450395688e-10,
+          3.0788194910202904e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "062d643ac09f938f02410577c279815c70cbcd335019b264bde3c55000b5c80a",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 13.5000013809911,
+        "probabilities": [
+          4.508748843029542e-12,
+          0.9999985694885254,
+          1.370957193103095e-06,
+          2.940073531854104e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "06dd6e249de540eb5e0a965d3cf1a928553e6d24d90a649ac2357d58041f9822",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 24.87499996909088,
+        "probabilities": [
+          1.1399918552548738e-12,
+          1.0,
+          2.734698101650168e-12,
+          1.573710259328287e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "104944b88b03848b9fb82679d8c97db7597b8c09c8fd44fc94c69e9eaa4f57f6",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 12.000006206100874,
+        "probabilities": [
+          1.7482232838022388e-13,
+          0.9999938011169434,
+          6.144174221844878e-06,
+          3.331523598659736e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "19787b6bf547f81f52bcb9cac33091028e8e0644c7d572e30f6d7a2d65677b04",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 23.25000000266353,
+        "probabilities": [
+          5.008774495965547e-14,
+          1.0,
+          5.384939998250016e-13,
+          7.99195987166712e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "42e90fbc4475fa8a8066078caad96cb863a9218acd540fd60fcebb55d15e35cc",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.0011701871371203843,
+        "probabilities": [
+          0.9988304972648621,
+          0.0011695101857185364,
+          1.387170239786073e-11,
+          2.410540300354369e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "4db3d6cc44e4aad8d393d67a5de3201546a88caa396aa1717cb60adaebcf745d",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 26.375000016367924,
+        "probabilities": [
+          1.7482341258239636e-13,
+          1.0,
+          6.914400150527522e-13,
+          3.511422055901825e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "54bfe065729978c27da71fcdc2a06062ed6dd3b6575e256fc0a496ef217d327e",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          3.224186784223093e-08,
+          1.0,
+          4.508755348242577e-12,
+          7.835042293777295e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "55b40f40fd4226afd55db839bc887e21484476e1793be24a0ddeb46a246dec8e",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 7.500553002032479,
+        "probabilities": [
+          4.506262984288467e-12,
+          0.9994471669197083,
+          0.000552778597921133,
+          7.987541877918503e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "5c3d68a53422bfab695e11c3c048fdaa2a1387e8643c7dafb33412b2ac4fc197",
+        "family": "trec",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.62611098224923e-14,
+          1.3887944613766301e-11,
+          5.6756852093598625e-14,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "62c1ee37e4a8aaffe0cd4c0e3998f0d7c443156a134799a74d6628d0bd2b8bc4",
+        "family": "trec",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": 0.00026128128903387624,
+        "probabilities": [
+          3.97792302569977e-12,
+          0.00026119028916582465,
+          0.9997387528419495,
+          4.8461023388624014e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "721fd907430a2cbb27655fd682c39a59a75faddbb160f85265b2dc590bbcb4a4",
+        "family": "trec",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": 0.001928638374934183,
+        "probabilities": [
+          5.099244811124226e-12,
+          0.0019267346942797303,
+          0.9980732202529907,
+          3.7678610231850485e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "7375085fbf71f23cd1f9a6b2843c51bfce3e8ae928b799b8da6a39dc12f232df",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          2.789468100949932e-10,
+          1.7482341258239636e-13,
+          3.0379751448858516e-14
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "7a80a95e3a2e5b6a0ed7942eaab99359ef845341238bcd354e7a3af9dccc5410",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.00247564135204867,
+        "probabilities": [
+          0.9975274205207825,
+          0.0024726232513785362,
+          1.2225762936746154e-11,
+          3.502739764904561e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "85eed571ff9b0afa58adea76c1cf37cdbcc4da671483a3c2517d38d3789a9ae6",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 3.695494804406732e-06,
+        "probabilities": [
+          3.7266393064783188e-06,
+          0.9999963045120239,
+          9.2374161653197e-09,
+          7.194106643737541e-09
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "8f2bdb9f5dd9a7d3f95ca7767e5edc1606365aa6862cc358375d65890f1aaa1f",
+        "family": "trec",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": 0.31326174314981614,
+        "probabilities": [
+          4.015550045255445e-11,
+          0.2689414322376251,
+          0.7310585379600525,
+          4.891941296492064e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "924294d88eedae84696be8c534e950bab0b5bd17cb0906f256e42e506865e5cc",
+        "family": "trec",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": 3.695494804406732e-06,
+        "probabilities": [
+          1.0060355326579895e-12,
+          3.7266393064783188e-06,
+          0.9999963045120239,
+          5.10906985121129e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "9a9a297008220fb1babc849f770886e2bbb292fa76050ec2a1e309719e4c020a",
+        "family": "trec",
+        "target": 0,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 5.504078350598534,
+        "probabilities": [
+          0.004070138093084097,
+          0.9959298968315125,
+          2.5840492939854798e-11,
+          8.389179975698546e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "9eb631b07169e74bad25b4a6af50558e4ff746631df14f5caafe2ccbb16f4f09",
+        "family": "trec",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          4.420228560345768e-14,
+          9.736200734522527e-10,
+          3.7010116651046976e-13,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "a3d633fc590c85e897e0754979c5ad32855db1eae1e3df856641054fafa4ce3d",
+        "family": "trec",
+        "target": 0,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 11.500010208398688,
+        "probabilities": [
+          1.012999018712435e-05,
+          0.9999898672103882,
+          3.098787719479912e-12,
+          3.266098600341466e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "a5951b18e49cde462dd700abfe66737cc8981ba863abea080bc860e974c315cc",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 21.00000003858577,
+        "probabilities": [
+          1.0815941892117209e-11,
+          1.0,
+          1.6586784029604118e-12,
+          7.582560135332983e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "ad73bc7ac216ff8920df2112d9411fa8a5a2755742b435044bc8777fbf11de81",
+        "family": "trec",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 1.3132616471093126,
+        "probabilities": [
+          0.7310585379600525,
+          0.2689414322376251,
+          6.620522879918767e-11,
+          1.6739302652335475e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "b0f785e6c378196d549d3b9055c773d12876f70bd5a4f4736848788e2c013134",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.9810088085995409e-13,
+          1.0,
+          2.882350662401084e-13,
+          5.6756852093598625e-14
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "b83557773b3dcac50b8c01af22f499851dee01da46da51b0d022979b4f40d438",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 4.264163493583446,
+        "probabilities": [
+          2.2575328759155688e-11,
+          0.9859364032745361,
+          0.014063626527786255,
+          1.8902092391304137e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "db8388c58c5ae37f15f659c081d25fcd51d46f935afe1f03bfb477197986d656",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 25.625000035649833,
+        "probabilities": [
+          1.2256066821147993e-11,
+          1.0,
+          1.3176514046531196e-10,
+          7.433680407342713e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "de6ead5a135a48f3f72fd0c28296f27fac83290f7ac6fdb1871acb84b4e0aa4d",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          2.940077695190446e-11,
+          3.7010116651046976e-13,
+          1.0603575851565739e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "e16206952d84199f2a136d5a8591d331dd7c716fd1f347d31e5ab66f3c0dfaa8",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 8.344653750216029e-07,
+        "probabilities": [
+          0.9999991655349731,
+          8.315280410897685e-07,
+          2.5436635220019155e-13,
+          8.258066404092865e-14
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "ea9b3c8950fed20ec4c6ea9ab5ba61530e2ef813a8097a1c7370f456b3d96fea",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          9.545034901359273e-12,
+          1.0,
+          3.978962558742749e-12,
+          5.384939998250016e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "f03fbf24fd2de1d4afcbe3889d3433c7e91661c603dc6e6330a59371e4456a04",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 2.8610270419527142e-06,
+        "probabilities": [
+          0.9999971389770508,
+          2.9023121896898374e-06,
+          7.835020067632759e-13,
+          2.2447708026163832e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "f2f1ac622065c1c280b11b5c3ff452769f9f602dce38cb5cd3bd4823b50d2b69",
+        "family": "trec",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          5.008774495965547e-14,
+          2.734698101650168e-12,
+          5.6756852093598625e-14,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "f8112df50a3e92fe815ca0092881572905e044fecb5aa1d9771ca3cbba123b61",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 4.768372718899988e-07,
+        "probabilities": [
+          5.043474402555148e-07,
+          0.9999995231628418,
+          3.0988176434598724e-12,
+          6.101934279037491e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "fdf78d1017a0dd6acfb42c1a9b1eab0d2a906c2590a81e60141245cc8d907d97",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          2.5436656904062604e-13,
+          1.0,
+          7.835042293777295e-13,
+          2.882350662401084e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      }
+    ],
+    "context": [
+      {
+        "identity": "0330a2461bc62b54ab625741bb2018a19a81203251036430bb78210660cff1d2",
+        "family": "trec",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 17.249999985433114,
+        "probabilities": [
+          1.0,
+          3.224186784223093e-08,
+          6.5602007333354084e-12,
+          1.1399918552548738e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "062d643ac09f938f02410577c279815c70cbcd335019b264bde3c55000b5c80a",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 11.50001388948334,
+        "probabilities": [
+          3.726601562448195e-06,
+          0.9999861717224121,
+          1.0129952897841576e-05,
+          8.592048184041801e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "06dd6e249de540eb5e0a965d3cf1a928553e6d24d90a649ac2357d58041f9822",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 16.75000022100964,
+        "probabilities": [
+          2.3823690753488336e-07,
+          0.9999997615814209,
+          2.061153026033935e-09,
+          5.315784079584773e-08
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "104944b88b03848b9fb82679d8c97db7597b8c09c8fd44fc94c69e9eaa4f57f6",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 15.25000024855633,
+        "probabilities": [
+          1.9171711440613137e-10,
+          0.9999997615814209,
+          2.3823690753488336e-07,
+          3.331543721452057e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "19787b6bf547f81f52bcb9cac33091028e8e0644c7d572e30f6d7a2d65677b04",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 18.00033531198126,
+        "probabilities": [
+          0.00033535013790242374,
+          0.9996646642684937,
+          4.361999206281553e-09,
+          1.522487380611892e-08
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "42e90fbc4475fa8a8066078caad96cb863a9218acd540fd60fcebb55d15e35cc",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 0.0009114126010595383,
+        "probabilities": [
+          0.9990890026092529,
+          0.0009110512328334153,
+          7.046454392201085e-11,
+          5.10443467008348e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "4db3d6cc44e4aad8d393d67a5de3201546a88caa396aa1717cb60adaebcf745d",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 12.798590121928662,
+        "probabilities": [
+          0.04742573946714401,
+          0.952571451663971,
+          6.501875304820715e-08,
+          2.7646676699077943e-06
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "54bfe065729978c27da71fcdc2a06062ed6dd3b6575e256fc0a496ef217d327e",
+        "family": "trec",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 0.9740769603741207,
+        "probabilities": [
+          0.622459352016449,
+          0.3775406777858734,
+          2.00692511498346e-08,
+          6.867320045955694e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "55b40f40fd4226afd55db839bc887e21484476e1793be24a0ddeb46a246dec8e",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 16.749999953676493,
+        "probabilities": [
+          3.16088155649652e-10,
+          1.0,
+          5.315785500670245e-08,
+          4.2777878461741636e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "5c3d68a53422bfab695e11c3c048fdaa2a1387e8643c7dafb33412b2ac4fc197",
+        "family": "trec",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          4.5990555808117506e-10,
+          3.224186784223093e-08,
+          1.783247334519178e-11,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "62c1ee37e4a8aaffe0cd4c0e3998f0d7c443156a134799a74d6628d0bd2b8bc4",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 1.7014133324860525,
+        "probabilities": [
+          6.664883311913172e-09,
+          0.8175744414329529,
+          0.18242551386356354,
+          3.5674554421660787e-09
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "721fd907430a2cbb27655fd682c39a59a75faddbb160f85265b2dc590bbcb4a4",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 17.500000040866144,
+        "probabilities": [
+          2.061153470123145e-09,
+          1.0,
+          2.510999053129126e-08,
+          1.573710259328287e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "7375085fbf71f23cd1f9a6b2843c51bfce3e8ae928b799b8da6a39dc12f232df",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 1.1920929665620916e-07,
+        "probabilities": [
+          0.9999998807907104,
+          1.1253516163378663e-07,
+          7.433679539980975e-12,
+          7.835041209575122e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "7a80a95e3a2e5b6a0ed7942eaab99359ef845341238bcd354e7a3af9dccc5410",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 1.1920929665620916e-07,
+        "probabilities": [
+          0.9999998807907104,
+          8.764247638737288e-08,
+          6.5601998659736704e-12,
+          7.835041209575122e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "85eed571ff9b0afa58adea76c1cf37cdbcc4da671483a3c2517d38d3789a9ae6",
+        "family": "trec",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 7.750430627274969,
+        "probabilities": [
+          0.9995694756507874,
+          0.0004305570910219103,
+          4.361583982870343e-09,
+          1.6045368367301194e-09
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "8f2bdb9f5dd9a7d3f95ca7767e5edc1606365aa6862cc358375d65890f1aaa1f",
+        "family": "trec",
+        "target": 2,
+        "prediction": 2,
+        "correct": 1,
+        "nll": 0.00043061705142827445,
+        "probabilities": [
+          1.2496146339913139e-09,
+          0.0004305570910219103,
+          0.9995694756507874,
+          1.3170840806875361e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "924294d88eedae84696be8c534e950bab0b5bd17cb0906f256e42e506865e5cc",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 11.750007883316831,
+        "probabilities": [
+          4.0586201066616923e-10,
+          0.9999921321868896,
+          7.889262633398175e-06,
+          2.2897168536206713e-11
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "9a9a297008220fb1babc849f770886e2bbb292fa76050ec2a1e309719e4c020a",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 7.486623624461969e-05,
+        "probabilities": [
+          0.9999251365661621,
+          7.48462334740907e-05,
+          4.277467616220498e-11,
+          3.5111592452952145e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "9eb631b07169e74bad25b4a6af50558e4ff746631df14f5caafe2ccbb16f4f09",
+        "family": "trec",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": 1.0609683052507723e-05,
+        "probabilities": [
+          5.043423243478173e-07,
+          1.012998563965084e-05,
+          9.736097483781236e-10,
+          0.99998939037323
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "a3d633fc590c85e897e0754979c5ad32855db1eae1e3df856641054fafa4ce3d",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": 4.541977078102024e-05,
+        "probabilities": [
+          0.9999545812606812,
+          4.539786823443137e-05,
+          3.3313931474543423e-11,
+          2.129688569593724e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "a5951b18e49cde462dd700abfe66737cc8981ba863abea080bc860e974c315cc",
+        "family": "trec",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": 0.06196906602396541,
+        "probabilities": [
+          1.2885808473583893e-06,
+          0.060086559504270554,
+          1.7439046473555209e-07,
+          0.939911961555481
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "ad73bc7ac216ff8920df2112d9411fa8a5a2755742b435044bc8777fbf11de81",
+        "family": "trec",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 16.250000066258547,
+        "probabilities": [
+          0.9999998807907104,
+          8.764247638737288e-08,
+          5.1090884994886565e-12,
+          6.91439906632535e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "b0f785e6c378196d549d3b9055c773d12876f70bd5a4f4736848788e2c013134",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.023245446186877506,
+        "probabilities": [
+          0.022977370768785477,
+          0.977022647857666,
+          3.3201847937647244e-09,
+          1.6530227187061541e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "b83557773b3dcac50b8c01af22f499851dee01da46da51b0d022979b4f40d438",
+        "family": "trec",
+        "target": 2,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 13.250001802683114,
+        "probabilities": [
+          5.602786234959467e-09,
+          0.9999982118606567,
+          1.760343138812459e-06,
+          1.917168090947996e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "db8388c58c5ae37f15f659c081d25fcd51d46f935afe1f03bfb477197986d656",
+        "family": "trec",
+        "target": 3,
+        "prediction": 1,
+        "correct": 0,
+        "nll": 13.750001042679708,
+        "probabilities": [
+          5.315779816328359e-08,
+          0.999998927116394,
+          4.3634575952467e-09,
+          1.0677028967620572e-06
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "de6ead5a135a48f3f72fd0c28296f27fac83290f7ac6fdb1871acb84b4e0aa4d",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          1.1861120086109622e-08,
+          2.4133626954497833e-12,
+          6.914400150527522e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "e16206952d84199f2a136d5a8591d331dd7c716fd1f347d31e5ab66f3c0dfaa8",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          5.602796449011294e-09,
+          4.1937956471276017e-13,
+          7.287724433256357e-14
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "ea9b3c8950fed20ec4c6ea9ab5ba61530e2ef813a8097a1c7370f456b3d96fea",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 0.014163426181263913,
+        "probabilities": [
+          0.014063626527786255,
+          0.9859364032745361,
+          1.5015793053407833e-08,
+          3.5313757473787177e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "f03fbf24fd2de1d4afcbe3889d3433c7e91661c603dc6e6330a59371e4456a04",
+        "family": "trec",
+        "target": 0,
+        "prediction": 0,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          1.0,
+          2.646573848963385e-09,
+          1.1399918552548738e-12,
+          1.9810088085995409e-13
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "f2f1ac622065c1c280b11b5c3ff452769f9f602dce38cb5cd3bd4823b50d2b69",
+        "family": "trec",
+        "target": 3,
+        "prediction": 3,
+        "correct": 1,
+        "nll": -0.0,
+        "probabilities": [
+          9.736200734522527e-10,
+          9.736200734522527e-10,
+          7.433680407342713e-12,
+          1.0
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "f8112df50a3e92fe815ca0092881572905e044fecb5aa1d9771ca3cbba123b61",
+        "family": "trec",
+        "target": 1,
+        "prediction": 0,
+        "correct": 0,
+        "nll": 13.5000013809911,
+        "probabilities": [
+          0.9999985694885254,
+          1.370957193103095e-06,
+          3.775129167604696e-11,
+          3.098814824534224e-12
+        ],
+        "seed": 8201,
+        "episode": 6
+      },
+      {
+        "identity": "fdf78d1017a0dd6acfb42c1a9b1eab0d2a906c2590a81e60141245cc8d907d97",
+        "family": "trec",
+        "target": 1,
+        "prediction": 1,
+        "correct": 1,
+        "nll": 4.7683829507511625e-06,
+        "probabilities": [
+          4.7850949158601e-06,
+          0.999995231628418,
+          2.510987151538302e-08,
+          1.0261830274416184e-10
+        ],
+        "seed": 8201,
+        "episode": 6
+      }
+    ],
+    "cost": {
+      "text_input_tokens": 49084,
+      "image_tokens": 0,
+      "output_tokens": 176,
+      "samples": 0,
+      "verifier_calls": 0,
+      "forward_calls": 304,
+      "backward_calls": 128,
+      "optimizer_steps": 32,
+      "wall_seconds": 52.2507766764611,
+      "peak_allocated_mib": 7835.39697265625,
+      "peak_reserved_mib": 8304.0,
+      "process_gpu_mib": 8934.0,
+      "events": 337
+    }
+  },
+  "payload_sha256": "35422ca00b6c9553617d65ee934c269ecee188c70e4695871ef1da44872001f3"
+}

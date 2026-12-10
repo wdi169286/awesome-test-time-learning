@@ -1,20 +1,218 @@
 [
   {
-    "job": "e5a_vision_7201_verified",
-    "seed": 7201,
-    "feedback": "verified",
-    "units": 241,
-    "transfer_fits": 224,
-    "source_sha256": "5d398a72a0f6098c0c90f2a2b33ed6fa2e38ea27588321a2063ac194497cc5f6",
-    "protocol_sha256": "fbe337f4569c2f4548bc6244a56a2cc5424fa16dc97b210a2d7efb86f6565691"
+    "job": "B_language_8201_current_corrupted",
+    "modality": "language",
+    "seed": 8201,
+    "reference": "current",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
   },
   {
-    "job": "e5a_vision_7201_corrupted",
-    "seed": 7201,
+    "job": "B_language_8201_current_verified",
+    "modality": "language",
+    "seed": 8201,
+    "reference": "current",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8201_initial_corrupted",
+    "modality": "language",
+    "seed": 8201,
+    "reference": "initial",
     "feedback": "corrupted",
-    "units": 241,
-    "transfer_fits": 224,
-    "source_sha256": "5d398a72a0f6098c0c90f2a2b33ed6fa2e38ea27588321a2063ac194497cc5f6",
-    "protocol_sha256": "fbe337f4569c2f4548bc6244a56a2cc5424fa16dc97b210a2d7efb86f6565691"
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8201_initial_verified",
+    "modality": "language",
+    "seed": 8201,
+    "reference": "initial",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8202_current_corrupted",
+    "modality": "language",
+    "seed": 8202,
+    "reference": "current",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8202_current_verified",
+    "modality": "language",
+    "seed": 8202,
+    "reference": "current",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8202_initial_corrupted",
+    "modality": "language",
+    "seed": 8202,
+    "reference": "initial",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8202_initial_verified",
+    "modality": "language",
+    "seed": 8202,
+    "reference": "initial",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8203_current_corrupted",
+    "modality": "language",
+    "seed": 8203,
+    "reference": "current",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8203_current_verified",
+    "modality": "language",
+    "seed": 8203,
+    "reference": "current",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8203_initial_corrupted",
+    "modality": "language",
+    "seed": 8203,
+    "reference": "initial",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_language_8203_initial_verified",
+    "modality": "language",
+    "seed": 8203,
+    "reference": "initial",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8201_current_corrupted",
+    "modality": "vision",
+    "seed": 8201,
+    "reference": "current",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8201_current_verified",
+    "modality": "vision",
+    "seed": 8201,
+    "reference": "current",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8201_initial_corrupted",
+    "modality": "vision",
+    "seed": 8201,
+    "reference": "initial",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8201_initial_verified",
+    "modality": "vision",
+    "seed": 8201,
+    "reference": "initial",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8202_current_corrupted",
+    "modality": "vision",
+    "seed": 8202,
+    "reference": "current",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8202_current_verified",
+    "modality": "vision",
+    "seed": 8202,
+    "reference": "current",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8202_initial_corrupted",
+    "modality": "vision",
+    "seed": 8202,
+    "reference": "initial",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8202_initial_verified",
+    "modality": "vision",
+    "seed": 8202,
+    "reference": "initial",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8203_current_corrupted",
+    "modality": "vision",
+    "seed": 8203,
+    "reference": "current",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8203_current_verified",
+    "modality": "vision",
+    "seed": 8203,
+    "reference": "current",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8203_initial_corrupted",
+    "modality": "vision",
+    "seed": 8203,
+    "reference": "initial",
+    "feedback": "corrupted",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
+  },
+  {
+    "job": "B_vision_8203_initial_verified",
+    "modality": "vision",
+    "seed": 8203,
+    "reference": "initial",
+    "feedback": "verified",
+    "protocol_sha256": "fd293789d842a19564dc80b8c766391c3f2ef27eefc1eda97281f34dc4e9c332",
+    "source_sha256": "4e77aeefa9859d964db53758456e75faef92336f02faa697a83f1e18b9f1ae2e"
   }
 ]

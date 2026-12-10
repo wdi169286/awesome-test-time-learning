@@ -7,7 +7,7 @@ learning during deployment. The collection follows how models acquire task
 information, use an updated state and carry useful changes into later queries
 or interactions.
 
-**100 references** · **16 completed E1–E4 jobs** · **2 completed E5A lineages**
+**108 references** · **E1–E5A code and observations** · **Three-seed generator transfer**
 
 ## Start here
 
@@ -19,7 +19,7 @@ or interactions.
 | [Experiments](experiments/README.md) | E1–E5A designs, code, frozen settings and external assets |
 | [Results](results/README.md) | Quantitative summaries linked to complete observations and CPU replay |
 | [Evaluation guide](docs/evaluation.md) | Information access, references, state boundaries and uncertainty |
-| [Recursive learning](docs/recursive-learning.md) | Evidence recursion, producer transfer and identifying controls |
+| [Recursive learning](docs/recursive-learning.md) | Recursive evidence generation, learning mechanisms and transfer tests |
 
 ## Learning problems
 
@@ -97,9 +97,9 @@ completion are separate endpoints.
 
 ## Recursive self-improvement
 
-Recursive learning changes the evidence used by later updates or the producer
-that supplies those updates.
-Task improvement, evidence benefit, solver transfer, producer transfer and
+Recursive learning examines how updated models generate later learning evidence
+and how the mechanisms responsible for future updates evolve.
+Task improvement, evidence benefit, solver transfer, learning-mechanism transfer and
 sustained recursion require different comparisons. Source-trained controllers
 and fixed refinement procedures remain useful references.
 
@@ -122,10 +122,10 @@ also includes editable optimizers and research agents.
 | Study | Question | Released observations |
 | --- | --- | --- |
 | E1 · Preparation and use | How do source objectives and prediction reads affect deployment learning? | Three source seeds and paired recall/relation queries |
-| E2 · Evidence validity | How does adaptation depend on identifying support and preserved visual evidence? | Language support tasks and 500 visual identities per dataset/backbone |
+| E2 · Evidence validity | How does adaptation depend on identifying support and preserved visual evidence? | Three-seed AG News/VSR reliability crossing, relation tasks and 500 visual identities per dataset/backbone |
 | E3 · State applicability | When should a learner retain, reset or route its state? | Five stream orders, collection/codebook crossings and memory-read controls |
 | E4 · Feedback use | What does updating add to selection and experience reuse? | Static language/vision queries, 768 contextual predictions and 1,668 robot rollouts |
-| E5A · Producer transfer | Do evolved producers improve a common reset learner? | Vision seed 7201 under verified and corrupted feedback, with 448 student fits |
+| E5A · Evidence-generator transfer | Do evolved supervision generators improve reset learners? | Two model families, three seeds, 24 lineages and 1,152 learner fits |
 
 [Result tables](results/README.md) preserve negative and null outcomes alongside
 positive effects. [Published measurements](results/source_reported.csv) retain
@@ -137,11 +137,12 @@ their source-local metrics and references.
 python -m pip install -r requirements-replay.txt
 python scripts/validate_repository.py
 python scripts/replay_results.py
+python scripts/replay_reliability.py
 python scripts/replay_e5a.py
 ```
 
-CPU replay verifies 20 E1–E4 paired contrasts, 768 frozen-context predictions
-and all 482 released E5A result units. The [run guide](experiments/RUN.md)
+CPU replay verifies 20 E1–E4 paired contrasts, 768 frozen-context predictions,
+240 support-reliability units and all 1,368 E5A result units. The [run guide](experiments/RUN.md)
 covers model inference, adaptation and live robot execution. External source
 commits and model identities are pinned in the
 [implementation](experiments/official_sources.lock.json) and

@@ -63,10 +63,10 @@ without reinstalling the simulator.
 python scripts/serve_robot.py --robot-root /path/to/robot_environment --out runtime/robot_server --port 18444
 ```
 
-## E4 context and E5A
+## E4 context and the additional VSR cohort
 
 The `followup` package provides the E4 contextual reference and source admissions.
-The `followup_v2` package provides the E5A producer-transfer matrix. Choose the exact protocol from `experiments/protocols/`:
+The `followup_v2` package provides the additional seed-7201 VSR cohort. Its protocol is distinct from the three-seed AG News/TREC/VSR study:
 
 ```sh
 python scripts/run_followup.py --root runtime/e5a --protocol experiments/protocols/e5a_vision_selected.json -- tests
@@ -86,5 +86,23 @@ Source-development observations select candidates before protected evaluation.
 `code/ch8_study/analyze.py` can regenerate every grouped endpoint
 from `results/raw/main/`, using the frozen NumPy interval implementation. The
 default `scripts/replay_results.py` recomputes the principal paired contrasts
-and checks the frozen-context comparison. `scripts/replay_e5a.py` verifies the
-released E5A units and regenerates per-lineage endpoints and learning curves.
+and checks the frozen-context comparison. `scripts/replay_e5a.py` verifies the 24 registered generator lineages and all paired mean/SD estimates.
+`scripts/replay_reliability.py` verifies the six AG News/VSR reliability jobs and
+the NLL decomposition. The additional VSR cohort uses `scripts/replay_e5a_7201.py`.
+
+## Three-seed evidence reliability and generator transfer
+
+The exact implementations are in `code/registered_studies/supplement_v3/` and
+its pinned `followup_v2` dependency. The configuration is
+`experiments/protocols/evidence_reliability_and_generator_transfer.json`.
+The released observations use seeds 8201–8203, Qwen3-4B and Qwen2.5-VL-3B.
+
+`python -m supplement_v3 --root RUN_ROOT COMMAND` exposes preparation, official
+model verification, source-only calibration, reliability (`A`), generator
+evolution and transfer (`B`), and analysis. Add `code/registered_studies` to
+`PYTHONPATH`. The runtime root contains `protocol.json`, the prepared cohort,
+and official model asset manifests. Model and dataset revisions are pinned in
+the configuration, and the released `prepared/` records specify all identities
+and image hashes. Inference uses the original external datasets and weights.
+The [record inventory](../provenance/registered_results.json) binds the release
+to 240 reliability units and 1,368 generator-transfer units.

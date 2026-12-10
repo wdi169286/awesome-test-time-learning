@@ -1198,5 +1198,101 @@
     "code_url": "",
     "inspection_depth": "complete_scientific_main_text",
     "note": "Complementary review; consult its stated model and evaluation scope."
+  },
+  {
+    "id": "doctolora",
+    "title": "Doc-to-LoRA: Learning to Instantly Internalize Contexts",
+    "year": "2026",
+    "group": "llm",
+    "interface": "LLM",
+    "goals": "context assimilation",
+    "paper_url": "https://proceedings.mlr.press/v306/charakorn26a.html",
+    "code_url": "https://github.com/SakanaAI/doc-to-lora",
+    "inspection_depth": "targeted_primary_pages_or_sections",
+    "note": "Document-conditioned adapter generation through meta-learned context distillation."
+  },
+  {
+    "id": "texttolora",
+    "title": "Text-to-LoRA: Instant Transformer Adaption",
+    "year": "2025",
+    "group": "llm",
+    "interface": "LLM",
+    "goals": "task induction",
+    "paper_url": "https://proceedings.mlr.press/v267/charakorn25a.html",
+    "code_url": "https://github.com/SakanaAI/text-to-lora",
+    "inspection_depth": "targeted_primary_pages_or_sections",
+    "note": "Task-description-conditioned LoRA generation with reconstruction and supervised training variants."
+  },
+  {
+    "id": "dynamic_eval",
+    "title": "Dynamic Evaluation of Neural Sequence Models",
+    "year": "2018",
+    "group": "foundations",
+    "interface": "LLM",
+    "goals": "distribution adaptation",
+    "paper_url": "https://proceedings.mlr.press/v80/krause18a.html",
+    "code_url": "",
+    "inspection_depth": "targeted_primary_pages_or_sections",
+    "note": "Prediction-before-update adaptation to local sequence structure."
+  },
+  {
+    "id": "difftpt",
+    "title": "Diverse Data Augmentation with Diffusions for Effective Test-time Prompt Tuning",
+    "year": "2023",
+    "group": "vlm",
+    "interface": "Contrastive VLM",
+    "goals": "distribution adaptation",
+    "paper_url": "https://openaccess.thecvf.com/content/ICCV2023/html/Feng_Diverse_Data_Augmentation_with_Diffusions_for_Effective_Test-time_Prompt_Tuning_ICCV_2023_paper.html",
+    "code_url": "https://github.com/chunmeifeng/DiffTPT",
+    "inspection_depth": "targeted_primary_pages_or_sections",
+    "note": "Diffusion-generated adaptation views with similarity filtering and entropy-based prompt fitting."
+  },
+  {
+    "id": "promptalign",
+    "title": "Align Your Prompts: Test-Time Prompting with Distribution Alignment for Zero-Shot Generalization",
+    "year": "2023",
+    "group": "vlm",
+    "interface": "Contrastive VLM",
+    "goals": "distribution adaptation",
+    "paper_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fe8debfd5a36ada52e038c8b2078b2ce-Abstract-Conference.html",
+    "code_url": "https://jameelhassan.github.io/promptalign/",
+    "inspection_depth": "targeted_primary_pages_or_sections",
+    "note": "Multimodal prompt updates constrained by layerwise proxy-source token statistics."
+  },
+  {
+    "id": "dmn",
+    "title": "Dual Memory Networks: A Versatile Adaptation Approach for Vision-Language Models",
+    "year": "2024",
+    "group": "vlm",
+    "interface": "Contrastive VLM",
+    "goals": "distribution adaptation",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_Dual_Memory_Networks_A_Versatile_Adaptation_Approach_for_Vision-Language_Models_CVPR_2024_paper.html",
+    "code_url": "",
+    "inspection_depth": "targeted_primary_pages_or_sections",
+    "note": "Static labeled support and dynamic test history with distinct adaptation variants."
+  },
+  {
+    "id": "dpe",
+    "title": "Dual Prototype Evolving for Test-Time Generalization of Vision-Language Models",
+    "year": "2024",
+    "group": "vlm",
+    "interface": "Contrastive VLM",
+    "goals": "distribution adaptation",
+    "paper_url": "https://arxiv.org/abs/2410.12790v1",
+    "code_url": "https://github.com/zhangce01/DPE-CLIP",
+    "inspection_depth": "targeted_primary_pages_or_sections",
+    "note": "Persistent visual/text prototypes with sample-specific entropy and alignment residuals."
+  },
+  {
+    "id": "fgttl",
+    "title": "Future-Gain Guided Test-Time Learning for Large Language Models",
+    "year": "2026",
+    "group": "llm",
+    "interface": "LLM",
+    "goals": "distribution adaptation",
+    "paper_url": "https://proceedings.mlr.press/v306/bian26b.html",
+    "code_url": "https://github.com/BianLangyu/FG-TTL",
+    "inspection_depth": "targeted_primary_pages_or_sections",
+    "note": "Generated-token entropy adaptation with future-gain selection and uncertainty-dependent update strength."
   }
 ]

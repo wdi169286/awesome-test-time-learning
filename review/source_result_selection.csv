@@ -1,0 +1,31 @@
+display_row,method,method_paper,direct_source,extraction_record,model,benchmark,metric,reference,adapted,display_scale,page,locator
+1,TTT-NTP,tttntp,tttntp,1,Llama-3.1-8B,RULER Full-13,Acc.,55.8,59.7,1,8,Table 1
+2,TTT-NTP,tttntp,tttntp,4,Qwen3-0.6B,RULER Full-13,Acc.,68.55,71.43,1,8,Table 1
+3,TTT-E2E,ttte2e,ttte2e,5,3B,128K LM,Speed,1.0,2.7,1,1,Abstract and Figure 1
+4,Mem-TTT,memttt,memttt,6,GR00T N1.7,RMBench,Success,23.4,79.9,1,1,Abstract
+5,Mem-TTT,memttt,memttt,7,real robot,4-task mean,Success,33.5,77.8,1,1,Abstract
+6,RoboTTT,robottt,robottt,8,GR00T N1.7,3 assembly tasks,Score,42.0,79.0,1,7,"Section 4, main evaluation paragraph"
+7,Contextual TTT,fewshotttt,fewshotttt,9,Llama-3.1-8B,BBH,Acc.,50.5,57.8,1,7,Figure 8
+8,Shared TTT,fewshotttt,fewshotttt,12,Llama-3.1-8B,BBH,Acc.,50.5,59.8,1,7,Figure 8
+9,WAM-TTT,wamttt,wamttt,15,LDA / WAM,9 manipulation tasks,Progress,48.4,61.1,1,18,Table C.1
+10,WAM-TTT,wamttt,wamttt,16,LDA / WAM,9 manipulation tasks,Progress,7.1,46.2,1,18,Table C.1
+11,TPT,tpt,tda,17,CLIP RN50,ImageNet,Acc.,59.81,60.74,1,6,Table 1; cost from Table 2
+12,TPT,tpt,tda,18,CLIP RN50,ImageNet-A,Acc.,23.24,26.67,1,6,Table 1; cost from Table 2
+13,TPT,tpt,tda,27,CLIP ViT-B/16,ImageNet,Acc.,68.34,68.98,1,6,Table 1; cost from Table 2
+14,TPT,tpt,tda,28,CLIP ViT-B/16,ImageNet-A,Acc.,49.89,54.77,1,6,Table 1; cost from Table 2
+15,TDA,tda,tda,22,CLIP RN50,ImageNet,Acc.,59.81,61.35,1,6,Table 1; cost from Table 2
+16,TDA,tda,tda,23,CLIP RN50,ImageNet-A,Acc.,23.24,30.29,1,6,Table 1; cost from Table 2
+17,TDA,tda,tda,32,CLIP ViT-B/16,ImageNet,Acc.,68.34,69.51,1,6,Table 1; cost from Table 2
+18,TDA,tda,tda,33,CLIP ViT-B/16,ImageNet-A,Acc.,49.89,60.11,1,6,Table 1; cost from Table 2
+19,TLM,tlm,tlm,38,Llama3.2-3B,GSM8K,EM,0.7756,0.9096,100,7,Table 3
+20,PTA,pta,pta,37,CLIP ViT-B/16,10-dataset mean,Acc.,65.64,69.38,1,5,Table 1
+21,TTRL,ttrl,ttrl,39,Qwen2.5-Math-7B,AIME 2024,Pass@1,12.9,40.2,1,6,Table 1
+22,TTRL,ttrl,ttrl,42,Qwen2.5-Math-7B,GPQA,Pass@1,29.1,27.7,1,6,Table 1
+23,TTRSD,ttrsd,ttrsd,43,InternVL3-2B,MMMU,Acc.,35.79,49.32,1,1,Abstract
+24,TT-VLA,ttvla,ttvla,44,OpenVLA,unseen simulation,Success,39.83,41.93,1,6,"Table 1, Vision average"
+25,TT-RSI (first),ttrsi,ttrsi,45,Qwen3-1.7B,5-math mean,Avg@12,34.84,41.99,1,6,"Table 1, Avg."
+26,TT-RSI (refined),ttrsi,ttrsi,46,Qwen3-1.7B,5-math mean,Avg@12,39.73,50.48,1,6,"Table 1, Avg."
+27,TT-RSI (first),ttrsi,ttrsi,47,Qwen3-4B,5-math mean,Avg@12,55.76,61.9,1,6,"Table 1, Avg."
+28,TT-RSI (refined),ttrsi,ttrsi,48,Qwen3-4B,5-math mean,Avg@12,64.33,69.64,1,6,"Table 1, Avg."
+29,TT-RSI (first),ttrsi,ttrsi,49,Qwen3-8B,5-math mean,Avg@12,60.1,64.17,1,6,"Table 1, Avg."
+30,TT-RSI (refined),ttrsi,ttrsi,50,Qwen3-8B,5-math mean,Avg@12,66.31,72.24,1,6,"Table 1, Avg."

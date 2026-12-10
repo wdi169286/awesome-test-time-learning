@@ -49,7 +49,7 @@ within a paper. Each variant has its own evidence record.
 
 | Record | Contents |
 | --- | --- |
-| [Literature index](../data/papers.csv) | 100 references with titles, primary links, official code links and navigation groups |
+| [Literature index](../data/papers.csv) | 108 references with titles, primary links, official code links and navigation groups |
 | [Source inspection](sources.csv) | Inspected source versions, coverage and available PDF hashes |
 | [Learning goals](task_goals.csv) | Variant-level evidence, writable state, prediction use and task tests |
 | [Recursive mechanisms](recursive_evidence.csv) | Retained artifacts, producer roles and source or deployment phases |
@@ -62,3 +62,13 @@ Inspection depth distinguishes complete scientific main texts, selected
 sections, benchmark metadata and background records. Paper identifiers join
 the catalog and source ledger. Variant and measurement records retain the
 units needed for their respective comparisons.
+
+## Quantitative selection
+
+Thirteen directly consulted papers supply 50 result pairs spanning G1–G4 and
+language, vision–language and action models. Selection uses identifiable
+within-paper adapted/reference comparisons. The [30 displayed comparisons](source_result_selection.csv)
+retain the direct source separately from the method's original paper. TPT
+entries are extracted from TDA's common comparison, using the handcrafted
+CLIP prompt-ensemble reference. TLM's 0–1 exact-match scores use a recorded
+factor of 100 for percentage display.

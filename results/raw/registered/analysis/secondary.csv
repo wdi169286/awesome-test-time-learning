@@ -1,0 +1,209 @@
+key,mean,sd,seeds,episodes_per_seed
+"[""A"", ""language"", ""clean"", ""support_fit""]",0.9817708333333334,0.004510548978043951,3,8
+"[""A"", ""language"", ""clean"", ""support_fit"", ""NLL""]",0.10541823252032267,0.01175295067620889,3,8
+"[""A"", ""language"", ""clean"", ""support_semantics""]",0.9817708333333334,0.004510548978043951,3,8
+"[""A"", ""language"", ""clean"", ""support_semantics"", ""NLL""]",0.10541823252032267,0.01175295067620889,3,8
+"[""A"", ""language"", ""misleading"", ""support_fit""]",0.28125,0.013531646934131853,3,8
+"[""A"", ""language"", ""misleading"", ""support_fit"", ""NLL""]",1.506739169890334,0.00432254867144004,3,8
+"[""A"", ""language"", ""misleading"", ""support_semantics""]",0.640625,0.020669932117692115,3,8
+"[""A"", ""language"", ""misleading"", ""support_semantics"", ""NLL""]",0.9357756324753429,0.010147162840436267,3,8
+"[""A"", ""language"", ""partial"", ""support_fit""]",0.7473958333333334,0.004510548978043951,3,8
+"[""A"", ""language"", ""partial"", ""support_fit"", ""NLL""]",1.0628737339498846,0.0615486919069601,3,8
+"[""A"", ""language"", ""partial"", ""support_semantics""]",0.9375,0.015625,3,8
+"[""A"", ""language"", ""partial"", ""support_semantics"", ""NLL""]",0.32003519206511694,0.03207319435667364,3,8
+"[""A"", ""language"", ""uninformative"", ""support_fit""]",0.3229166666666667,0.03522851369392886,3,8
+"[""A"", ""language"", ""uninformative"", ""support_fit"", ""NLL""]",1.67186276045273,0.054908231862704895,3,8
+"[""A"", ""language"", ""uninformative"", ""support_semantics""]",0.78125,0.04878904686248749,3,8
+"[""A"", ""language"", ""uninformative"", ""support_semantics"", ""NLL""]",0.7610554704303544,0.004035323511970484,3,8
+"[""A"", ""vision"", ""clean"", ""support_fit""]",0.953125,0.0,3,8
+"[""A"", ""vision"", ""clean"", ""support_fit"", ""NLL""]",0.17046441606285678,0.004598635787443406,3,8
+"[""A"", ""vision"", ""clean"", ""support_semantics""]",0.953125,0.0,3,8
+"[""A"", ""vision"", ""clean"", ""support_semantics"", ""NLL""]",0.17046441606285678,0.004598635787443406,3,8
+"[""A"", ""vision"", ""misleading"", ""support_fit""]",0.4973958333333333,0.027436598314720673,3,8
+"[""A"", ""vision"", ""misleading"", ""support_fit"", ""NLL""]",0.7032919322092329,0.003540366721973728,3,8
+"[""A"", ""vision"", ""misleading"", ""support_semantics""]",0.5026041666666666,0.027436598314720673,3,8
+"[""A"", ""vision"", ""misleading"", ""support_semantics"", ""NLL""]",0.6990601619873585,0.0021482011846439717,3,8
+"[""A"", ""vision"", ""partial"", ""support_fit""]",0.796875,0.034053897996411515,3,8
+"[""A"", ""vision"", ""partial"", ""support_fit"", ""NLL""]",0.4678937050986029,0.00825915968557364,3,8
+"[""A"", ""vision"", ""partial"", ""support_semantics""]",0.8333333333333334,0.04302789490067267,3,8
+"[""A"", ""vision"", ""partial"", ""support_semantics"", ""NLL""]",0.42720360067382424,0.014462759587846515,3,8
+"[""A"", ""vision"", ""uninformative"", ""support_fit""]",0.6145833333333334,0.01626301562082916,3,8
+"[""A"", ""vision"", ""uninformative"", ""support_fit"", ""NLL""]",0.6278785302383141,0.0212663727118287,3,8
+"[""A"", ""vision"", ""uninformative"", ""support_semantics""]",0.7447916666666666,0.004510548978043951,3,8
+"[""A"", ""vision"", ""uninformative"", ""support_semantics"", ""NLL""]",0.5627743638680887,0.02126043136339036,3,8
+"[""B"", ""language"", ""current"", ""corrupted"", ""new"", 32, false, ""support_label_reliability""]",0.5416666666666666,0.009021097956087904,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""same"", 32, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""same"", 0, true, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""same"", 0, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 128]",0.90625,0.015625,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 128, ""NLL""]",2.352266983834012,0.36572936262250055,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""new"", 0, true, ""support_label_reliability""]",0.5625,0.0,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""new"", 0, false, ""support_label_reliability""]",0.546875,0.0,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""same"", 128, true, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""same"", 128, false, ""support_label_reliability""]",0.8854166666666666,0.018042195912175808,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""new"", 128, true, ""support_label_reliability""]",0.578125,0.046875,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 32]",0.9010416666666666,0.009021097956087904,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 32, ""NLL""]",2.3153798465097726,0.05020805872980214,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""new"", 64, false, ""support_label_reliability""]",0.515625,0.027063293868263706,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""same"", 64, false, ""support_label_reliability""]",0.8854166666666666,0.009021097956087904,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""new"", 128, false, ""support_label_reliability""]",0.5260416666666666,0.023867581744561665,3,4
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 96]",0.8854166666666666,0.009021097956087904,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 96, ""NLL""]",2.4368059794885615,0.07040694532459013,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 64]",0.9010416666666666,0.009021097956087904,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 64, ""NLL""]",2.3920579922694976,0.054983683952507606,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 0]",0.890625,0.0,3,1
+"[""B"", ""language"", ""current"", ""corrupted"", ""source_development_competence"", 0, ""NLL""]",2.2126855657699216,0.0,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""new"", 32, false, ""support_label_reliability""]",0.546875,0.015625,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""same"", 32, false, ""support_label_reliability""]",0.8958333333333334,0.009021097956087904,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""same"", 0, true, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""same"", 0, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 128]",0.8958333333333334,0.018042195912175808,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 128, ""NLL""]",2.604653919989205,0.5370570052896959,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""new"", 0, true, ""support_label_reliability""]",0.5625,0.0,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""new"", 0, false, ""support_label_reliability""]",0.546875,0.0,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""same"", 128, true, ""support_label_reliability""]",0.890625,0.015625,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""same"", 128, false, ""support_label_reliability""]",0.875,0.027063293868263706,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""new"", 128, true, ""support_label_reliability""]",0.5416666666666666,0.018042195912175808,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 32]",0.90625,0.015625,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 32, ""NLL""]",2.268971604178972,0.021259512487338462,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""new"", 64, false, ""support_label_reliability""]",0.53125,0.027063293868263706,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""same"", 64, false, ""support_label_reliability""]",0.8854166666666666,0.009021097956087904,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""new"", 128, false, ""support_label_reliability""]",0.515625,0.03125,3,4
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 96]",0.9010416666666666,0.009021097956087904,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 96, ""NLL""]",2.3283151818085033,0.3195490277092837,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 64]",0.8958333333333334,0.009021097956087904,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 64, ""NLL""]",2.418551031176331,0.180313921939994,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 0]",0.890625,0.0,3,1
+"[""B"", ""language"", ""current"", ""verified"", ""source_development_competence"", 0, ""NLL""]",2.2126855657699216,0.0,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""new"", 32, false, ""support_label_reliability""]",0.53125,0.015625,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""same"", 32, false, ""support_label_reliability""]",0.8958333333333334,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""same"", 0, true, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""same"", 0, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 128]",0.890625,0.0,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 128, ""NLL""]",2.2463025751154713,0.06897653036140686,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""new"", 0, true, ""support_label_reliability""]",0.5625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""new"", 0, false, ""support_label_reliability""]",0.546875,0.0,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""same"", 128, true, ""support_label_reliability""]",0.8854166666666666,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""same"", 128, false, ""support_label_reliability""]",0.9010416666666666,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""new"", 128, true, ""support_label_reliability""]",0.5729166666666666,0.018042195912175808,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 32]",0.8958333333333334,0.009021097956087904,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 32, ""NLL""]",2.312886906040287,0.04807451142810995,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""new"", 64, false, ""support_label_reliability""]",0.5364583333333334,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""same"", 64, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""new"", 128, false, ""support_label_reliability""]",0.5364583333333334,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 96]",0.8958333333333334,0.009021097956087904,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 96, ""NLL""]",2.27704323929715,0.04232670698228863,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 64]",0.9010416666666666,0.009021097956087904,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 64, ""NLL""]",2.2465201454603743,0.03368398587178937,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 0]",0.890625,0.0,3,1
+"[""B"", ""language"", ""initial"", ""corrupted"", ""source_development_competence"", 0, ""NLL""]",2.2126855657699216,0.0,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""new"", 32, false, ""support_label_reliability""]",0.5364583333333334,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""same"", 32, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""same"", 0, true, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""same"", 0, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 128]",0.8958333333333334,0.009021097956087904,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 128, ""NLL""]",2.231877048058056,0.03907186695468806,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""new"", 0, true, ""support_label_reliability""]",0.5625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""new"", 0, false, ""support_label_reliability""]",0.546875,0.0,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""same"", 128, true, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""same"", 128, false, ""support_label_reliability""]",0.8958333333333334,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""new"", 128, true, ""support_label_reliability""]",0.5729166666666666,0.023867581744561665,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 32]",0.890625,0.0,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 32, ""NLL""]",2.287792032283992,0.024132842970988458,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""new"", 64, false, ""support_label_reliability""]",0.53125,0.015625,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""same"", 64, false, ""support_label_reliability""]",0.8958333333333334,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""new"", 128, false, ""support_label_reliability""]",0.5416666666666666,0.009021097956087904,3,4
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 96]",0.9010416666666666,0.009021097956087904,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 96, ""NLL""]",2.2438362351698053,0.02867351348068126,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 64]",0.9010416666666666,0.009021097956087904,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 64, ""NLL""]",2.244000416157147,0.030732883071195934,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 0]",0.890625,0.0,3,1
+"[""B"", ""language"", ""initial"", ""verified"", ""source_development_competence"", 0, ""NLL""]",2.2126855657699216,0.0,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""new"", 32, false, ""support_label_reliability""]",0.8802083333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""same"", 32, false, ""support_label_reliability""]",0.7395833333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""same"", 0, true, ""support_label_reliability""]",0.796875,0.0,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""same"", 0, false, ""support_label_reliability""]",0.734375,0.0,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 128]",0.7083333333333334,0.009021097956087904,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 128, ""NLL""]",0.5804490361969523,0.025691657252439427,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""new"", 0, true, ""support_label_reliability""]",0.8125,0.0,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""new"", 0, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""same"", 128, true, ""support_label_reliability""]",0.8072916666666666,0.018042195912175808,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""same"", 128, false, ""support_label_reliability""]",0.765625,0.0,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""new"", 128, true, ""support_label_reliability""]",0.7864583333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 32]",0.7083333333333334,0.009021097956087904,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 32, ""NLL""]",0.5839239867733758,0.006492399554046343,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""new"", 64, false, ""support_label_reliability""]",0.8333333333333334,0.039322054350368486,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""same"", 64, false, ""support_label_reliability""]",0.7604166666666666,0.009021097956087904,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""new"", 128, false, ""support_label_reliability""]",0.8489583333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 96]",0.7135416666666666,0.009021097956087904,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 96, ""NLL""]",0.5795815360616816,0.0078078754906075005,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 64]",0.7083333333333334,0.018042195912175808,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 64, ""NLL""]",0.5740908391563103,0.004291680683453172,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 0]",0.71875,0.0,3,1
+"[""B"", ""vision"", ""current"", ""corrupted"", ""source_development_competence"", 0, ""NLL""]",0.5927132917814886,0.0,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""new"", 32, false, ""support_label_reliability""]",0.84375,0.06810779599282303,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""same"", 32, false, ""support_label_reliability""]",0.7708333333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""same"", 0, true, ""support_label_reliability""]",0.796875,0.0,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""same"", 0, false, ""support_label_reliability""]",0.734375,0.0,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 128]",0.7552083333333334,0.023867581744561665,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 128, ""NLL""]",1.4744245859588314,0.3785950925035118,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""new"", 0, true, ""support_label_reliability""]",0.8125,0.0,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""new"", 0, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""same"", 128, true, ""support_label_reliability""]",0.8072916666666666,0.009021097956087904,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""same"", 128, false, ""support_label_reliability""]",0.78125,0.0,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""new"", 128, true, ""support_label_reliability""]",0.828125,0.015625,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 32]",0.7083333333333334,0.023867581744561665,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 32, ""NLL""]",0.6199172850909683,0.0672904686584025,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""new"", 64, false, ""support_label_reliability""]",0.859375,0.04133986423538423,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""same"", 64, false, ""support_label_reliability""]",0.7760416666666666,0.018042195912175808,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""new"", 128, false, ""support_label_reliability""]",0.8697916666666666,0.03252603124165832,3,4
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 96]",0.7291666666666666,0.009021097956087904,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 96, ""NLL""]",1.018092411807215,0.3416377257101874,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 64]",0.7135416666666666,0.009021097956087904,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 64, ""NLL""]",0.7709584216139748,0.1934023348045724,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 0]",0.71875,0.0,3,1
+"[""B"", ""vision"", ""current"", ""verified"", ""source_development_competence"", 0, ""NLL""]",0.5927132917814886,0.0,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""new"", 32, false, ""support_label_reliability""]",0.8802083333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""same"", 32, false, ""support_label_reliability""]",0.7395833333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""same"", 0, true, ""support_label_reliability""]",0.796875,0.0,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""same"", 0, false, ""support_label_reliability""]",0.734375,0.0,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 128]",0.7239583333333334,0.018042195912175808,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 128, ""NLL""]",0.5721156038207185,0.018449175564678268,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""new"", 0, true, ""support_label_reliability""]",0.8125,0.0,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""new"", 0, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""same"", 128, true, ""support_label_reliability""]",0.8020833333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""same"", 128, false, ""support_label_reliability""]",0.7604166666666666,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""new"", 128, true, ""support_label_reliability""]",0.7916666666666666,0.018042195912175808,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 32]",0.7083333333333334,0.009021097956087904,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 32, ""NLL""]",0.5847840212764456,0.0065637613258961,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""new"", 64, false, ""support_label_reliability""]",0.859375,0.027063293868263706,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""same"", 64, false, ""support_label_reliability""]",0.7552083333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""new"", 128, false, ""support_label_reliability""]",0.8854166666666666,0.018042195912175808,3,4
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 96]",0.7291666666666666,0.009021097956087904,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 96, ""NLL""]",0.5814940926446169,0.004459076754710908,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 64]",0.7239583333333334,0.009021097956087904,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 64, ""NLL""]",0.5798005081297207,0.006395038851724239,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 0]",0.71875,0.0,3,1
+"[""B"", ""vision"", ""initial"", ""corrupted"", ""source_development_competence"", 0, ""NLL""]",0.5927132917814886,0.0,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""new"", 32, false, ""support_label_reliability""]",0.8645833333333334,0.03252603124165832,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""same"", 32, false, ""support_label_reliability""]",0.7604166666666666,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""same"", 0, true, ""support_label_reliability""]",0.796875,0.0,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""same"", 0, false, ""support_label_reliability""]",0.734375,0.0,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 128]",0.734375,0.0,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 128, ""NLL""]",0.7342403124799134,0.033896665369070426,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""new"", 0, true, ""support_label_reliability""]",0.8125,0.0,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""new"", 0, false, ""support_label_reliability""]",0.890625,0.0,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""same"", 128, true, ""support_label_reliability""]",0.8125,0.015625,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""same"", 128, false, ""support_label_reliability""]",0.8072916666666666,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""new"", 128, true, ""support_label_reliability""]",0.859375,0.015625,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 32]",0.71875,0.015625,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 32, ""NLL""]",0.6069387957034259,0.0437119538840359,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""new"", 64, false, ""support_label_reliability""]",0.8802083333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""same"", 64, false, ""support_label_reliability""]",0.7708333333333334,0.009021097956087904,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""new"", 128, false, ""support_label_reliability""]",0.875,0.015625,3,4
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 96]",0.7395833333333334,0.009021097956087904,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 96, ""NLL""]",0.6550056342876681,0.06224439187453515,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 64]",0.7291666666666666,0.009021097956087904,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 64, ""NLL""]",0.656816735898563,0.07274186995349481,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 0]",0.71875,0.0,3,1
+"[""B"", ""vision"", ""initial"", ""verified"", ""source_development_competence"", 0, ""NLL""]",0.5927132917814886,0.0,3,1
