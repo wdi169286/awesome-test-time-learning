@@ -5,6 +5,22 @@ reuse, feedback learning and evidence-generator transfer. Replicated summaries
 report mean ± sample SD across independent seeds or stream orders. Paired effects
 are formed within each replicate before computing SD.
 
+## Released coverage
+
+| Resource | Public coverage | Record |
+| --- | --- | --- |
+| Literature catalog | 108 references | [Catalog](../data/papers.csv) |
+| E5A evolution seeds | 3, with IDs 8201, 8202 and 8203 | [Seed and replay summary](e5a/summary.json) |
+| Complete E5A lineages | 24 | [Lineage inventory](../provenance/e5a_completed_lineages.json) |
+| E5A reset-learner fits | 1,152 | [Replayed fit count](e5a/summary.json) |
+
+The E5A inventory crosses two model families, two reference sources, two feedback
+conditions and three evolution seeds. Its 1,368 result units contain 1,152 learner
+fits and the associated generator and context evaluations. The
+[additional VSR cohort](e5a/cohort7201/) contains two seed-7201 lineages and 448
+learner fits under its own protocol. The table above identifies the three-seed
+experiment reported here.
+
 ## Observations
 
 | Resource | Coverage |
@@ -46,6 +62,14 @@ seeds. Robot memory-read interventions use 50 paired starts per task.
 | E4 robot | PickHighlight | Residual update − frozen-centered search | -4.00 ± 4.00 |
 | E4 visual | Fresh queries · verified feedback | Updated − frozen context | +4.69 ± 3.58 |
 | E4 visual | Shifted queries · verified feedback | Updated − frozen context | +14.84 ± 6.39 |
+
+In the constrained-answer language experiment, agreement and verifier updates
+select A on all 128 fresh queries under each of the three seeds, giving
+31/128 = 24.22% accuracy. Agreement also selects A on every shifted query, where
+44/128 = 34.38% equals the frequency of A. Different training trajectories and
+answer probabilities reach the same discrete endpoint. The
+[feedback diagnostic](feedback/diagnostic.json) records answer distributions,
+gold-label counts, probability losses and training-trace fingerprints.
 
 ## Support reliability
 
@@ -113,6 +137,7 @@ python scripts/validate_repository.py
 python scripts/replay_results.py
 python scripts/replay_reliability.py
 python scripts/replay_e5a.py
+python scripts/diagnose_feedback.py
 ```
 
 Replay uses completed observations on CPU. Model revisions, dataset revisions,

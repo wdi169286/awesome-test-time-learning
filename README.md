@@ -9,6 +9,11 @@ or interactions.
 
 **108 references** · **E1–E5A code and observations** · **Three-seed generator transfer**
 
+[Snapshot v0.3.1](https://github.com/wdi169286/awesome-test-time-learning/tree/v0.3.1)
+contains 24 complete E5A lineages and 1,152 reset-learner fits.
+[Released coverage](results/README.md#released-coverage) links these counts to
+the catalog, seed inventory and replayed observations.
+
 ## Start here
 
 | Resource | Contents |

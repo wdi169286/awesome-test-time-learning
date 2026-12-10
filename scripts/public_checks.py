@@ -190,6 +190,8 @@ def check_e5a_inventory():
     require(release['completed_e5a_lineages'] == 24 and release['e5a_producer_seeds'] == 3
             and release['e5a_transfer_fits'] == result['transfer_fits'] == 1152,
             'E5A released cohort scope differs')
+    require(release['e5a_evolution_seed_ids'] == result['seeds'] == [8201, 8202, 8203],
+            'E5A released seed identities differ')
     return 24, 1368, len(result['estimates'])
 
 
@@ -217,6 +219,14 @@ def check_reliability_inventory():
     return len(jobs), 240, result['query_records_checked']
 
 
+def check_feedback_inventory():
+    from diagnose_feedback import analyze
+    result = analyze()
+    expected = json.loads((ROOT / 'results/feedback/diagnostic.json').read_text(encoding='utf-8'))
+    require(result == expected, 'E4 answer distributions or seed traces differ')
+    return result['query_records_checked']
+
+
 def validate(check_manifest=True):
     files = public_files()
     scanned = check_boundary(files)
@@ -236,6 +246,11 @@ def validate(check_manifest=True):
     jobs, units, source_rows = check_experiment_inventory()
     e5a_lineages, e5a_units, e5a_curves = check_e5a_inventory()
     reliability_jobs, reliability_units, reliability_records = check_reliability_inventory()
+    feedback_records = check_feedback_inventory()
+    release = json.loads((ROOT / 'release.json').read_text(encoding='utf-8'))
+    require(release['catalog_references'] == references, 'Catalog/release count differs')
+    require(f"version: {release['version']}" in (ROOT / 'CITATION.cff').read_text(encoding='utf-8'),
+            'Citation/release version differs')
     local_links = check_markdown_links(files)
     history_paths = check_git_history()
     return {
@@ -244,6 +259,7 @@ def validate(check_manifest=True):
         'e5a_lineages': e5a_lineages, 'e5a_units': e5a_units, 'e5a_curve_cells': e5a_curves,
         'reliability_jobs': reliability_jobs, 'reliability_units': reliability_units,
         'reliability_query_records_checked': reliability_records,
+        'e4_query_records_checked': feedback_records,
         'python_files': syntax_files, 'local_links_checked': local_links,
         'scanned_uncompressed_bytes': scanned, 'git_history_paths_checked': history_paths,
         'unpublished_manuscript_included': False,
